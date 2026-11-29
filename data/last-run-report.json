@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-11-28T14:03:09.019Z",
+ "startedAt": "2026-11-29T14:04:11.731Z",
  "employers": [
   {
    "employer": "Glossier",
@@ -133,7 +133,7 @@
    "employer": "Alo Yoga",
    "key": "greenhouse:aloyoga",
    "ok": true,
-   "jobsOnBoard": 728,
+   "jobsOnBoard": 724,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -255,7 +255,7 @@
    "employer": "Brex",
    "key": "greenhouse:brex",
    "ok": true,
-   "jobsOnBoard": 266,
+   "jobsOnBoard": 262,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -396,7 +396,7 @@
    "employer": "Galaxy",
    "key": "greenhouse:galaxydigitalservices",
    "ok": true,
-   "jobsOnBoard": 53,
+   "jobsOnBoard": 51,
    "matched": [
     "2027 Sales and Trading Internships - NYC"
    ],
@@ -411,7 +411,6 @@
      "2027 Finance (Internal Audit) Intern - NYC — [\"New York\"]",
      "2027 Finance (Treasury) Intern - NYC — [\"New York\"]",
      "2027 FP&A Intern - NYC — [\"New York\"]",
-     "2027 Research Intern - NYC — [\"New York\"]",
      "2027 Ventures Intern - NYC — [\"New York\"]"
     ]
    }
@@ -460,7 +459,7 @@
    "employer": "Payoneer",
    "key": "greenhouse:payoneer",
    "ok": true,
-   "jobsOnBoard": 94,
+   "jobsOnBoard": 96,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1071,7 +1070,7 @@
    "employer": "Hearst",
    "key": "greenhouse:hearst",
    "ok": true,
-   "jobsOnBoard": 404,
+   "jobsOnBoard": 400,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1410,7 +1409,7 @@
    "employer": "Yext",
    "key": "greenhouse:yext",
    "ok": true,
-   "jobsOnBoard": 35,
+   "jobsOnBoard": 36,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1426,7 +1425,7 @@
    "employer": "Pinterest",
    "key": "greenhouse:pinterest",
    "ok": true,
-   "jobsOnBoard": 165,
+   "jobsOnBoard": 164,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1551,7 +1550,7 @@
    "employer": "Zocdoc",
    "key": "greenhouse:zocdoc",
    "ok": true,
-   "jobsOnBoard": 63,
+   "jobsOnBoard": 62,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1582,7 +1581,7 @@
    "employer": "HelloFresh",
    "key": "greenhouse:hellofresh",
    "ok": true,
-   "jobsOnBoard": 354,
+   "jobsOnBoard": 355,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1637,7 +1636,7 @@
    "employer": "Equinox",
    "key": "smartrecruiters:Equinox",
    "ok": true,
-   "jobsOnBoard": 790,
+   "jobsOnBoard": 789,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1810,5 +1809,5 @@
    }
   }
  ],
- "finishedAt": "2026-11-28T14:03:22.775Z"
+ "finishedAt": "2026-11-29T14:04:26.293Z"
 }
