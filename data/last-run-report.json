@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-11-29T14:04:11.731Z",
+ "startedAt": "2026-11-30T13:09:33.237Z",
  "employers": [
   {
    "employer": "Glossier",
@@ -37,7 +37,7 @@
    "employer": "Billie",
    "key": "ashby:billie",
    "ok": true,
-   "jobsOnBoard": 1,
+   "jobsOnBoard": 2,
    "matched": [],
    "skippedInternships": {}
   },
@@ -53,7 +53,7 @@
    "employer": "Reformation",
    "key": "greenhouse:reformation",
    "ok": true,
-   "jobsOnBoard": 142,
+   "jobsOnBoard": 140,
    "matched": [],
    "skippedInternships": {}
   },
@@ -133,7 +133,7 @@
    "employer": "Alo Yoga",
    "key": "greenhouse:aloyoga",
    "ok": true,
-   "jobsOnBoard": 724,
+   "jobsOnBoard": 720,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -176,7 +176,7 @@
    "employer": "Hypebeast",
    "key": "lever:hypebeast",
    "ok": true,
-   "jobsOnBoard": 19,
+   "jobsOnBoard": 18,
    "matched": [
     "Social Intern"
    ],
@@ -224,6 +224,9 @@
    "jobsOnBoard": 771,
    "matched": [],
    "skippedInternships": {
+    "not a marketing / social / brand / sales role": [
+     "Data Analyst, Intern — [\"New York, Seattle, South San Francisco HQ\"]"
+    ],
     "outside allowed locations or unverifiable": [
      "Data Analyst, Intern — [\"Toronto\"]",
      "Financial Data Analyst Intern, Technical Operations — [\"Singapore\"]",
@@ -231,15 +234,12 @@
      "Integration Reliability Engineer Intern, Technical Operations — [\"Singapore\"]",
      "Product Design Intern — [\"San Francisco, Seattle, New York City\"]",
      "Product Design Intern — [\"Toronto\"]",
-     "Software Engineer, Intern — [\"London\"]",
      "Software Engineer, Intern — [\"Singapore\"]",
+     "Software Engineer, Intern — [\"London\"]",
      "Software Engineer, Intern — [\"Bucharest\"]",
      "Software Engineer, Intern (Summer) — [\"Toronto\"]",
      "Software Engineer, Intern (Summer) — [\"San Francisco, Seattle, New York City\"]",
      "Software Engineer, Intern (Summer or Winter) — [\"Dublin\"]"
-    ],
-    "not a marketing / social / brand / sales role": [
-     "Data Analyst, Intern — [\"New York, Seattle, South San Francisco HQ\"]"
     ],
     "graduate students only": [
      "Master's Machine Learning Engineer, Intern — [\"Toronto\"]",
@@ -305,7 +305,7 @@
    "employer": "Point72",
    "key": "greenhouse:point72",
    "ok": true,
-   "jobsOnBoard": 200,
+   "jobsOnBoard": 201,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -363,8 +363,8 @@
      "2027 Equity Middle Office Intern — [\"Hong Kong, Hong Kong\"]",
      "2027 Index Rebalancing Quantitative Research Intern — [\"Hong Kong, Hong Kong\"]",
      "2027 Quantitative C++ Developer Intern — [\"Hong Kong, Hong Kong\"]",
-     "2027 Software Engineering Intern — [\"Singapore, Central, Singapore\"]",
      "2027 Software Engineering Intern — [\"Hong Kong, Hong Kong\"]",
+     "2027 Software Engineering Intern — [\"Singapore, Central, Singapore\"]",
      "2027 Systematic COO Intern — [\"Hong Kong, Hong Kong\"]"
     ],
     "not a marketing / social / brand / sales role": [
@@ -459,7 +459,7 @@
    "employer": "Payoneer",
    "key": "greenhouse:payoneer",
    "ok": true,
-   "jobsOnBoard": 96,
+   "jobsOnBoard": 98,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -473,7 +473,7 @@
    "employer": "AQR Capital Management",
    "key": "greenhouse:aqr",
    "ok": true,
-   "jobsOnBoard": 44,
+   "jobsOnBoard": 43,
    "matched": [],
    "skippedInternships": {}
   },
@@ -481,7 +481,7 @@
    "employer": "Jane Street",
    "key": "greenhouse:janestreet",
    "ok": true,
-   "jobsOnBoard": 219,
+   "jobsOnBoard": 220,
    "matched": [
     "Sales and Trading"
    ],
@@ -491,7 +491,7 @@
    "employer": "Clear Street",
    "key": "greenhouse:clearstreet",
    "ok": true,
-   "jobsOnBoard": 31,
+   "jobsOnBoard": 28,
    "matched": [],
    "skippedInternships": {}
   },
@@ -577,7 +577,7 @@
    "employer": "VaynerMedia",
    "key": "greenhouse:vaynermedia",
    "ok": true,
-   "jobsOnBoard": 95,
+   "jobsOnBoard": 93,
    "matched": [],
    "skippedInternships": {}
   },
@@ -609,7 +609,7 @@
    "employer": "Monks",
    "key": "greenhouse:monks",
    "ok": true,
-   "jobsOnBoard": 322,
+   "jobsOnBoard": 318,
    "matched": [],
    "skippedInternships": {}
   },
@@ -617,7 +617,7 @@
    "employer": "DEPT",
    "key": "greenhouse:dept",
    "ok": true,
-   "jobsOnBoard": 204,
+   "jobsOnBoard": 206,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -635,7 +635,7 @@
    "employer": "Weber Shandwick",
    "key": "greenhouse:webershandwick",
    "ok": true,
-   "jobsOnBoard": 21,
+   "jobsOnBoard": 22,
    "matched": [],
    "skippedInternships": {}
   },
@@ -648,7 +648,7 @@
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
      "WPP SSC MY | Internship - Accounting Finance & Masterdata — [\"Petaling Jaya, Selangor, Malaysia\"]",
-     "WPP SSC MY | Internship - HR & Admin — [\"Petaling Jaya, Selangor, Malaysia\"]"
+     "WPP SSC MY | Internship - Accounting Finance & Masterdata — [\"Petaling Jaya, Selangor, Malaysia\"]"
     ]
    }
   },
@@ -709,8 +709,8 @@
      "Design Intern — [\"Shanghai\"]",
      "Springboard Internship - Architecture — [\"Mumbai\"]",
      "Springboard Internship - Client Services — [\"Delhi\"]",
-     "Springboard Internship - Creative 2D — [\"Mumbai\"]",
      "Springboard Internship - Creative 2D — [\"Delhi\"]",
+     "Springboard Internship - Creative 2D — [\"Mumbai\"]",
      "Springboard Internship - Strategy — [\"Mumbai\"]",
      "Strategy Intern — [\"Shanghai\"]"
     ]
@@ -732,7 +732,7 @@
    "employer": "RAPP",
    "key": "greenhouse:rapp",
    "ok": true,
-   "jobsOnBoard": 7,
+   "jobsOnBoard": 8,
    "matched": [],
    "skippedInternships": {}
   },
@@ -797,7 +797,7 @@
    "employer": "Power Digital",
    "key": "greenhouse:powerdigitalmarketing",
    "ok": true,
-   "jobsOnBoard": 230,
+   "jobsOnBoard": 229,
    "matched": [
     "Public Relations Intern, Spring 2027"
    ],
@@ -871,7 +871,7 @@
    "employer": "NBCUniversal",
    "key": "smartrecruiters:NBCUniversal3",
    "ok": true,
-   "jobsOnBoard": 539,
+   "jobsOnBoard": 537,
    "matched": [
     "NBC Local Production, Editorial, and Marketing News Internships – Summer 2027",
     "Advertising & Partnerships: Ad Products Internships – Summer 2027",
@@ -882,6 +882,9 @@
     "Advertising & Program Standards Internships – Summer 2027"
    ],
    "skippedInternships": {
+    "graduate students only": [
+     "Legal Intern, Legal IP (Shanghai) — [{\"city\":\"Shanghai\",\"state\":\"Shanghai\",\"remote\":false,\"hybrid\":false,\"text\":\"Sha"
+    ],
     "outside allowed locations or unverifiable": [
      "Universal Studios Hollywood, Entertainment Creative Development, Audio & Video Design Internship – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CALIFORNIA\",\"remote\":false,\"hybrid\":false,\"te",
      "Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CALIFORNIA\",\"remote\":false,\"hybrid\":false,\"te",
@@ -958,7 +961,6 @@
      "NBCUniversal International Strategy & Ad Sales Internships – Summer 2027 — [{\"city\":\"Miami\",\"state\":\"FL\",\"remote\":false,\"hybrid\":false,\"text\":\"Miami, FL, U",
      "NBC Sports Olympic Digital & Production Internships – Summer 2027 — [{\"city\":\"Stamford\",\"state\":\"CT\",\"remote\":false,\"hybrid\":false,\"text\":\"Stamford,",
      "Universal Television Entertainment Digital, Creative & Design Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Universal Television Entertainment Production, Development & Programming Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
      "NBC Sports Bay Area & California - Sales & Digital Media Intern - Summer 2027 — [{\"city\":\"San Francisco\",\"state\":\"CALIFORNIA\",\"remote\":false,\"hybrid\":true,\"text",
      "NBC Sports Bay Area & California - Marketing Intern - Summer 2027 — [{\"city\":\"San Francisco\",\"state\":\"CALIFORNIA\",\"remote\":false,\"hybrid\":true,\"text",
      "NBC Sports Bay Area & California - Finance Intern - Summer 2027 — [{\"city\":\"San Francisco\",\"state\":\"CALIFORNIA\",\"remote\":false,\"hybrid\":false,\"tex",
@@ -1015,8 +1017,7 @@
      "Media Tech: Data, AI & Machine Learning Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
      "Media Tech: Product & Engineering Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
      "Global Security & Intelligence Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Universal Television Entertainment Digital, Creative & Design Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Universal Television Entertainment Production, Development & Programming Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,"
+     "Universal Television Entertainment Digital, Creative & Design Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,"
     ]
    }
   },
@@ -1137,7 +1138,7 @@
    "employer": "Roku",
    "key": "greenhouse:roku",
    "ok": true,
-   "jobsOnBoard": 88,
+   "jobsOnBoard": 89,
    "matched": [
     "Ad Sales and Revenue Solutions Intern"
    ],
@@ -1159,7 +1160,7 @@
    "employer": "Roblox",
    "key": "greenhouse:roblox",
    "ok": true,
-   "jobsOnBoard": 257,
+   "jobsOnBoard": 256,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -1184,9 +1185,9 @@
      "Engine Programmer Intern — [\"Cary,North Carolina,United States\"]",
      "Level Design Intern — [\"Cary,North Carolina,United States\"]",
      "Level Design Intern — [\"Cary,North Carolina,United States\"]",
-     "Machine Learning Intern — [\"London,England,United Kingdom\"]",
-     "Machine Learning Intern — [\"Montreal,Quebec,Canada\"]",
      "Machine Learning Intern — [\"BLANK,BLANK,Multiple Locations\"]",
+     "Machine Learning Intern — [\"Montreal,Quebec,Canada\"]",
+     "Machine Learning Intern — [\"London,England,United Kingdom\"]",
      "SDET Intern — [\"Cary,North Carolina,United States\"]",
      "Tools Programmer Intern — [\"Cary,North Carolina,United States\"]",
      "Tools Programmer Intern (Graphics) — [\"Cary,North Carolina,United States\"]"
@@ -1201,7 +1202,7 @@
    "employer": "Riot Games",
    "key": "greenhouse:riotgames",
    "ok": true,
-   "jobsOnBoard": 198,
+   "jobsOnBoard": 197,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1245,7 +1246,7 @@
    "employer": "Fever",
    "key": "greenhouse:feverup",
    "ok": true,
-   "jobsOnBoard": 599,
+   "jobsOnBoard": 594,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1336,7 +1337,7 @@
    "employer": "MongoDB",
    "key": "greenhouse:mongodb",
    "ok": true,
-   "jobsOnBoard": 424,
+   "jobsOnBoard": 423,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1355,7 +1356,7 @@
    "employer": "Datadog",
    "key": "greenhouse:datadog",
    "ok": true,
-   "jobsOnBoard": 392,
+   "jobsOnBoard": 390,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1409,7 +1410,7 @@
    "employer": "Yext",
    "key": "greenhouse:yext",
    "ok": true,
-   "jobsOnBoard": 36,
+   "jobsOnBoard": 37,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1425,7 +1426,7 @@
    "employer": "Pinterest",
    "key": "greenhouse:pinterest",
    "ok": true,
-   "jobsOnBoard": 164,
+   "jobsOnBoard": 165,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1471,7 +1472,7 @@
    "employer": "Figma",
    "key": "greenhouse:figma",
    "ok": true,
-   "jobsOnBoard": 140,
+   "jobsOnBoard": 138,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1531,7 +1532,7 @@
    "employer": "Airbnb",
    "key": "greenhouse:airbnb",
    "ok": true,
-   "jobsOnBoard": 200,
+   "jobsOnBoard": 198,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1550,7 +1551,7 @@
    "employer": "Zocdoc",
    "key": "greenhouse:zocdoc",
    "ok": true,
-   "jobsOnBoard": 62,
+   "jobsOnBoard": 59,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1581,7 +1582,7 @@
    "employer": "HelloFresh",
    "key": "greenhouse:hellofresh",
    "ok": true,
-   "jobsOnBoard": 355,
+   "jobsOnBoard": 359,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1636,7 +1637,7 @@
    "employer": "Equinox",
    "key": "smartrecruiters:Equinox",
    "ok": true,
-   "jobsOnBoard": 789,
+   "jobsOnBoard": 782,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1672,12 +1673,11 @@
    "employer": "Notion",
    "key": "ashby:notion",
    "ok": true,
-   "jobsOnBoard": 174,
+   "jobsOnBoard": 173,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
      "Software Engineer Intern (Summer 2027) — [{\"city\":\"San Francisco\",\"state\":\"California\",\"text\":\"San Francisco, California\"",
-     "Software Engineer Intern, Mobile (Winter 2027) — [{\"city\":\"San Francisco\",\"state\":\"California\",\"text\":\"San Francisco, California\"",
      "Software Engineering Intern, Frontend (Summer 2027) — [{\"city\":\"New York\",\"state\":\"New York\",\"text\":\"New York, New York\"},{\"city\":\"San",
      "Software Engineering Intern, iOS (Summer 2027) — [{\"city\":\"New York\",\"state\":\"New York\",\"text\":\"New York, New York\"}]",
      "Product Design Intern (Summer 2027) — [{\"city\":\"New York\",\"state\":\"New York\",\"text\":\"New York, New York\"}]"
@@ -1688,7 +1688,7 @@
    "employer": "Palantir",
    "key": "lever:palantir",
    "ok": true,
-   "jobsOnBoard": 305,
+   "jobsOnBoard": 301,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1809,5 +1809,5 @@
    }
   }
  ],
- "finishedAt": "2026-11-29T14:04:26.293Z"
+ "finishedAt": "2026-11-30T13:09:48.111Z"
 }
