@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-11-30T13:09:33.237Z",
+ "startedAt": "2026-12-01T14:00:33.659Z",
  "employers": [
   {
    "employer": "Glossier",
@@ -13,7 +13,7 @@
    "employer": "Sol de Janeiro",
    "key": "greenhouse:soldejaneiro",
    "ok": true,
-   "jobsOnBoard": 46,
+   "jobsOnBoard": 47,
    "matched": [],
    "skippedInternships": {}
   },
@@ -21,7 +21,7 @@
    "employer": "Supergoop!",
    "key": "greenhouse:supergoop",
    "ok": true,
-   "jobsOnBoard": 7,
+   "jobsOnBoard": 8,
    "matched": [],
    "skippedInternships": {}
   },
@@ -29,7 +29,7 @@
    "employer": "Harry's",
    "key": "greenhouse:harrys",
    "ok": true,
-   "jobsOnBoard": 15,
+   "jobsOnBoard": 14,
    "matched": [],
    "skippedInternships": {}
   },
@@ -45,7 +45,7 @@
    "employer": "Rent the Runway",
    "key": "greenhouse:renttherunway",
    "ok": true,
-   "jobsOnBoard": 25,
+   "jobsOnBoard": 26,
    "matched": [],
    "skippedInternships": {}
   },
@@ -53,7 +53,7 @@
    "employer": "Reformation",
    "key": "greenhouse:reformation",
    "ok": true,
-   "jobsOnBoard": 140,
+   "jobsOnBoard": 139,
    "matched": [],
    "skippedInternships": {}
   },
@@ -69,7 +69,7 @@
    "employer": "Aimé Leon Dore",
    "key": "greenhouse:aimeleondore",
    "ok": true,
-   "jobsOnBoard": 11,
+   "jobsOnBoard": 12,
    "matched": [],
    "skippedInternships": {}
   },
@@ -77,7 +77,7 @@
    "employer": "Veronica Beard",
    "key": "greenhouse:veronicabeard",
    "ok": true,
-   "jobsOnBoard": 72,
+   "jobsOnBoard": 74,
    "matched": [],
    "skippedInternships": {}
   },
@@ -85,7 +85,7 @@
    "employer": "ThirdLove",
    "key": "greenhouse:thirdlove",
    "ok": true,
-   "jobsOnBoard": 15,
+   "jobsOnBoard": 16,
    "matched": [],
    "skippedInternships": {}
   },
@@ -101,7 +101,7 @@
    "employer": "Mejuri",
    "key": "greenhouse:mejuri",
    "ok": true,
-   "jobsOnBoard": 181,
+   "jobsOnBoard": 179,
    "matched": [],
    "skippedInternships": {}
   },
@@ -109,7 +109,7 @@
    "employer": "BaubleBar",
    "key": "greenhouse:baublebar",
    "ok": true,
-   "jobsOnBoard": 10,
+   "jobsOnBoard": 11,
    "matched": [],
    "skippedInternships": {}
   },
@@ -125,7 +125,7 @@
    "employer": "StockX",
    "key": "greenhouse:stockx",
    "ok": true,
-   "jobsOnBoard": 24,
+   "jobsOnBoard": 22,
    "matched": [],
    "skippedInternships": {}
   },
@@ -133,7 +133,7 @@
    "employer": "Alo Yoga",
    "key": "greenhouse:aloyoga",
    "ok": true,
-   "jobsOnBoard": 720,
+   "jobsOnBoard": 737,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -197,7 +197,7 @@
    "employer": "Poshmark",
    "key": "ashby:poshmark",
    "ok": true,
-   "jobsOnBoard": 21,
+   "jobsOnBoard": 20,
    "matched": [],
    "skippedInternships": {}
   },
@@ -205,15 +205,33 @@
    "employer": "Robinhood",
    "key": "greenhouse:robinhood",
    "ok": true,
-   "jobsOnBoard": 162,
+   "jobsOnBoard": 179,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
-     "Corporate Finance Intern (Summer 2027) — [\"New York, NY\"]"
+     "Capital Markets Intern (Summer 2027) — [\"New York, NY\"]",
+     "Corporate Finance Intern (Summer 2027) — [\"New York, NY\"]",
+     "Crypto Compliance Intern (Summer 2027) — [\"New York, NY\"]",
+     "External Affairs Intern (Summer 2027) — [\"New York, NY; Washington, DC\"]",
+     "Investor Relations Intern (Summer 2027) — [\"New York, NY\"]",
+     "Product Design Intern (Summer 2027) — [\"New York, NY\"]",
+     "Product Regulatory and Privacy Intern (Summer 2027) — [\"New York, NY; Washington, DC\"]"
     ],
     "graduate students only": [
+     "Corporate and Commercial Legal Intern (Summer 2027) — [\"Washington, DC\"]",
+     "Corporate Systems Intern (Summer 2027) — [\"Menlo Park, CA\"]",
+     "Corporate Treasury Operations Intern (Summer 2027) — [\"New York, NY; Washington, DC\"]",
+     "Crypto Legal Intern (Summer 2027) — [\"Washington, DC\"]",
+     "Enterprise Risk Management Intern (Summer 2027) — [\"Washington, DC\"]",
+     "Enterprise Security Intern (Summer 2027) — [\"Menlo Park, CA\"]",
+     "Finance and Strategy Intern — [\"Menlo Park, CA; New York, NY\"]",
      "Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027) — [\"Menlo Park, CA\"]",
      "People Partner Intern (Summer 2027) — [\"New York, NY\"]"
+    ],
+    "outside allowed locations or unverifiable": [
+     "Government Affairs Intern (Summer 2027) — [\"Washington, DC\"]",
+     "Internal Audit Intern (Summer 2027) — [\"Chicago, IL; Menlo Park, CA\"]",
+     "Software Engineering Intern, iOS (Summer 2027) — [\"Menlo Park, CA\"]"
     ]
    }
   },
@@ -221,12 +239,9 @@
    "employer": "Stripe",
    "key": "greenhouse:stripe",
    "ok": true,
-   "jobsOnBoard": 771,
+   "jobsOnBoard": 764,
    "matched": [],
    "skippedInternships": {
-    "not a marketing / social / brand / sales role": [
-     "Data Analyst, Intern — [\"New York, Seattle, South San Francisco HQ\"]"
-    ],
     "outside allowed locations or unverifiable": [
      "Data Analyst, Intern — [\"Toronto\"]",
      "Financial Data Analyst Intern, Technical Operations — [\"Singapore\"]",
@@ -234,20 +249,23 @@
      "Integration Reliability Engineer Intern, Technical Operations — [\"Singapore\"]",
      "Product Design Intern — [\"San Francisco, Seattle, New York City\"]",
      "Product Design Intern — [\"Toronto\"]",
-     "Software Engineer, Intern — [\"Singapore\"]",
      "Software Engineer, Intern — [\"London\"]",
+     "Software Engineer, Intern — [\"Singapore\"]",
      "Software Engineer, Intern — [\"Bucharest\"]",
      "Software Engineer, Intern (Summer) — [\"Toronto\"]",
      "Software Engineer, Intern (Summer) — [\"San Francisco, Seattle, New York City\"]",
      "Software Engineer, Intern (Summer or Winter) — [\"Dublin\"]"
+    ],
+    "not a marketing / social / brand / sales role": [
+     "Data Analyst, Intern — [\"New York, Seattle, South San Francisco HQ\"]"
     ],
     "graduate students only": [
      "Master's Machine Learning Engineer, Intern — [\"Toronto\"]",
      "Master's Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]",
      "PhD Data Scientist, Intern — [\"Toronto\"]",
      "PhD Data Scientist, Intern — [\"New York, Seattle, South San Francisco HQ\"]",
-     "PhD Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]",
-     "PhD Machine Learning Engineer, Intern — [\"Toronto\"]"
+     "PhD Machine Learning Engineer, Intern — [\"Toronto\"]",
+     "PhD Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]"
     ]
    }
   },
@@ -255,7 +273,7 @@
    "employer": "Brex",
    "key": "greenhouse:brex",
    "ok": true,
-   "jobsOnBoard": 262,
+   "jobsOnBoard": 271,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -268,7 +286,7 @@
    "employer": "Affirm",
    "key": "greenhouse:affirm",
    "ok": true,
-   "jobsOnBoard": 218,
+   "jobsOnBoard": 214,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -281,7 +299,7 @@
    "employer": "Chime",
    "key": "greenhouse:chime",
    "ok": true,
-   "jobsOnBoard": 76,
+   "jobsOnBoard": 78,
    "matched": [],
    "skippedInternships": {}
   },
@@ -289,7 +307,7 @@
    "employer": "SoFi",
    "key": "greenhouse:sofi",
    "ok": true,
-   "jobsOnBoard": 57,
+   "jobsOnBoard": 61,
    "matched": [],
    "skippedInternships": {}
   },
@@ -305,7 +323,7 @@
    "employer": "Point72",
    "key": "greenhouse:point72",
    "ok": true,
-   "jobsOnBoard": 201,
+   "jobsOnBoard": 203,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -353,7 +371,7 @@
    "employer": "Schonfeld",
    "key": "greenhouse:schonfeld",
    "ok": true,
-   "jobsOnBoard": 66,
+   "jobsOnBoard": 67,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -396,7 +414,7 @@
    "employer": "Galaxy",
    "key": "greenhouse:galaxydigitalservices",
    "ok": true,
-   "jobsOnBoard": 51,
+   "jobsOnBoard": 50,
    "matched": [
     "2027 Sales and Trading Internships - NYC"
    ],
@@ -410,7 +428,6 @@
      "2027 Digital Infrastructure Intern - NYC — [\"New York\"]",
      "2027 Finance (Internal Audit) Intern - NYC — [\"New York\"]",
      "2027 Finance (Treasury) Intern - NYC — [\"New York\"]",
-     "2027 FP&A Intern - NYC — [\"New York\"]",
      "2027 Ventures Intern - NYC — [\"New York\"]"
     ]
    }
@@ -451,7 +468,7 @@
    "employer": "Mercury",
    "key": "greenhouse:mercury",
    "ok": true,
-   "jobsOnBoard": 67,
+   "jobsOnBoard": 66,
    "matched": [],
    "skippedInternships": {}
   },
@@ -459,11 +476,10 @@
    "employer": "Payoneer",
    "key": "greenhouse:payoneer",
    "ok": true,
-   "jobsOnBoard": 98,
+   "jobsOnBoard": 97,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
-     "Digital Marketing Intern — [\"Shanghai, China\"]",
      "Green Channel Operations Intern — [\"Shanghai, China\"]",
      "Sales Intern - Business Development Team — [\"Shenzhen, China\"]"
     ]
@@ -473,7 +489,7 @@
    "employer": "AQR Capital Management",
    "key": "greenhouse:aqr",
    "ok": true,
-   "jobsOnBoard": 43,
+   "jobsOnBoard": 45,
    "matched": [],
    "skippedInternships": {}
   },
@@ -481,17 +497,15 @@
    "employer": "Jane Street",
    "key": "greenhouse:janestreet",
    "ok": true,
-   "jobsOnBoard": 220,
-   "matched": [
-    "Sales and Trading"
-   ],
+   "jobsOnBoard": 218,
+   "matched": [],
    "skippedInternships": {}
   },
   {
    "employer": "Clear Street",
    "key": "greenhouse:clearstreet",
    "ok": true,
-   "jobsOnBoard": 28,
+   "jobsOnBoard": 30,
    "matched": [],
    "skippedInternships": {}
   },
@@ -512,7 +526,7 @@
    "employer": "Public.com",
    "key": "greenhouse:public",
    "ok": true,
-   "jobsOnBoard": 4,
+   "jobsOnBoard": 5,
    "matched": [],
    "skippedInternships": {}
   },
@@ -520,7 +534,7 @@
    "employer": "Wealthfront",
    "key": "lever:wealthfront",
    "ok": true,
-   "jobsOnBoard": 19,
+   "jobsOnBoard": 18,
    "matched": [],
    "skippedInternships": {}
   },
@@ -528,7 +542,7 @@
    "employer": "Ramp",
    "key": "ashby:ramp",
    "ok": true,
-   "jobsOnBoard": 183,
+   "jobsOnBoard": 181,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -545,7 +559,7 @@
    "employer": "Plaid",
    "key": "ashby:plaid",
    "ok": true,
-   "jobsOnBoard": 144,
+   "jobsOnBoard": 143,
    "matched": [],
    "skippedInternships": {}
   },
@@ -577,7 +591,7 @@
    "employer": "VaynerMedia",
    "key": "greenhouse:vaynermedia",
    "ok": true,
-   "jobsOnBoard": 93,
+   "jobsOnBoard": 91,
    "matched": [],
    "skippedInternships": {}
   },
@@ -585,7 +599,7 @@
    "employer": "Code and Theory",
    "key": "greenhouse:codeandtheory",
    "ok": true,
-   "jobsOnBoard": 47,
+   "jobsOnBoard": 46,
    "matched": [],
    "skippedInternships": {}
   },
@@ -609,7 +623,7 @@
    "employer": "Monks",
    "key": "greenhouse:monks",
    "ok": true,
-   "jobsOnBoard": 318,
+   "jobsOnBoard": 323,
    "matched": [],
    "skippedInternships": {}
   },
@@ -617,7 +631,7 @@
    "employer": "DEPT",
    "key": "greenhouse:dept",
    "ok": true,
-   "jobsOnBoard": 206,
+   "jobsOnBoard": 196,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -643,11 +657,10 @@
    "employer": "WPP",
    "key": "greenhouse:wpp",
    "ok": true,
-   "jobsOnBoard": 203,
+   "jobsOnBoard": 200,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
-     "WPP SSC MY | Internship - Accounting Finance & Masterdata — [\"Petaling Jaya, Selangor, Malaysia\"]",
      "WPP SSC MY | Internship - Accounting Finance & Masterdata — [\"Petaling Jaya, Selangor, Malaysia\"]"
     ]
    }
@@ -709,8 +722,8 @@
      "Design Intern — [\"Shanghai\"]",
      "Springboard Internship - Architecture — [\"Mumbai\"]",
      "Springboard Internship - Client Services — [\"Delhi\"]",
-     "Springboard Internship - Creative 2D — [\"Delhi\"]",
      "Springboard Internship - Creative 2D — [\"Mumbai\"]",
+     "Springboard Internship - Creative 2D — [\"Delhi\"]",
      "Springboard Internship - Strategy — [\"Mumbai\"]",
      "Strategy Intern — [\"Shanghai\"]"
     ]
@@ -720,11 +733,14 @@
    "employer": "AKQA",
    "key": "greenhouse:akqa",
    "ok": true,
-   "jobsOnBoard": 45,
+   "jobsOnBoard": 44,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
      "Client Services Intern — [\"Amsterdam\"]"
+    ],
+    "senior / staff role": [
+     "Product Manager Intern — [\"Paris \"]"
     ]
    }
   },
@@ -797,14 +813,13 @@
    "employer": "Power Digital",
    "key": "greenhouse:powerdigitalmarketing",
    "ok": true,
-   "jobsOnBoard": 229,
+   "jobsOnBoard": 218,
    "matched": [
     "Public Relations Intern, Spring 2027"
    ],
    "skippedInternships": {
     "fully remote": [
      "Analytics Reporting Intern — [\"Remote - Colombia\"]",
-     "Business Administration Intern — [\"Remote - Colombia\"]",
      "Creators (UGC) Intern, Spring 2027 — [\"Remote - United States\"]",
      "Digital Marketing Intern — [\"Remote - Colombia\"]",
      "Digital Marketing Intern — [\"Remote - Colombia\"]",
@@ -829,7 +844,7 @@
    "employer": "Whalar",
    "key": "greenhouse:whalar",
    "ok": true,
-   "jobsOnBoard": 10,
+   "jobsOnBoard": 9,
    "matched": [],
    "skippedInternships": {}
   },
@@ -837,7 +852,7 @@
    "employer": "Ekimetrics",
    "key": "lever:ekimetrics",
    "ok": true,
-   "jobsOnBoard": 27,
+   "jobsOnBoard": 26,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -871,7 +886,7 @@
    "employer": "NBCUniversal",
    "key": "smartrecruiters:NBCUniversal3",
    "ok": true,
-   "jobsOnBoard": 537,
+   "jobsOnBoard": 536,
    "matched": [
     "NBC Local Production, Editorial, and Marketing News Internships – Summer 2027",
     "Advertising & Partnerships: Ad Products Internships – Summer 2027",
@@ -1025,7 +1040,7 @@
    "employer": "The New York Times",
    "key": "greenhouse:thenewyorktimes",
    "ok": true,
-   "jobsOnBoard": 119,
+   "jobsOnBoard": 121,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1037,7 +1052,7 @@
    "employer": "Vox Media",
    "key": "greenhouse:voxmedia",
    "ok": true,
-   "jobsOnBoard": 23,
+   "jobsOnBoard": 22,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1045,7 +1060,7 @@
    "employer": "BuzzFeed",
    "key": "greenhouse:buzzfeed",
    "ok": true,
-   "jobsOnBoard": 4,
+   "jobsOnBoard": 3,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1053,7 +1068,7 @@
    "employer": "A24",
    "key": "greenhouse:a24",
    "ok": true,
-   "jobsOnBoard": 9,
+   "jobsOnBoard": 10,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1061,7 +1076,7 @@
    "employer": "Insider",
    "key": "greenhouse:insider",
    "ok": true,
-   "jobsOnBoard": 7,
+   "jobsOnBoard": 6,
    "matched": [
     "Audience Fellowship (January 2027)"
    ],
@@ -1071,7 +1086,7 @@
    "employer": "Hearst",
    "key": "greenhouse:hearst",
    "ok": true,
-   "jobsOnBoard": 400,
+   "jobsOnBoard": 397,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1097,7 +1112,7 @@
    "employer": "Penske Media",
    "key": "greenhouse:pmc",
    "ok": true,
-   "jobsOnBoard": 27,
+   "jobsOnBoard": 25,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1105,7 +1120,7 @@
    "employer": "Axios",
    "key": "greenhouse:axios",
    "ok": true,
-   "jobsOnBoard": 29,
+   "jobsOnBoard": 28,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1113,7 +1128,7 @@
    "employer": "Barstool Sports",
    "key": "greenhouse:barstoolsports",
    "ok": true,
-   "jobsOnBoard": 5,
+   "jobsOnBoard": 4,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1138,7 +1153,7 @@
    "employer": "Roku",
    "key": "greenhouse:roku",
    "ok": true,
-   "jobsOnBoard": 89,
+   "jobsOnBoard": 88,
    "matched": [
     "Ad Sales and Revenue Solutions Intern"
    ],
@@ -1152,7 +1167,7 @@
    "employer": "Fubo",
    "key": "greenhouse:fubotv",
    "ok": true,
-   "jobsOnBoard": 5,
+   "jobsOnBoard": 6,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1160,7 +1175,7 @@
    "employer": "Roblox",
    "key": "greenhouse:roblox",
    "ok": true,
-   "jobsOnBoard": 256,
+   "jobsOnBoard": 260,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -1176,25 +1191,21 @@
    "employer": "Epic Games",
    "key": "greenhouse:epicgames",
    "ok": true,
-   "jobsOnBoard": 138,
+   "jobsOnBoard": 134,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
      "AI Programmer Intern — [\"Cary,North Carolina,United States\"]",
-     "Communications Intern — [\"Cary,North Carolina,United States\"]",
      "Engine Programmer Intern — [\"Cary,North Carolina,United States\"]",
      "Level Design Intern — [\"Cary,North Carolina,United States\"]",
      "Level Design Intern — [\"Cary,North Carolina,United States\"]",
-     "Machine Learning Intern — [\"BLANK,BLANK,Multiple Locations\"]",
-     "Machine Learning Intern — [\"Montreal,Quebec,Canada\"]",
      "Machine Learning Intern — [\"London,England,United Kingdom\"]",
-     "SDET Intern — [\"Cary,North Carolina,United States\"]",
-     "Tools Programmer Intern — [\"Cary,North Carolina,United States\"]",
-     "Tools Programmer Intern (Graphics) — [\"Cary,North Carolina,United States\"]"
+     "Machine Learning Intern — [\"Montreal,Quebec,Canada\"]",
+     "Machine Learning Intern — [\"BLANK,BLANK,Multiple Locations\"]",
+     "Tools Programmer Intern — [\"Cary,North Carolina,United States\"]"
     ],
     "graduate students only": [
-     "Player Marketing Intern (MBA) — [\"Cary,North Carolina,United States\"]",
-     "Product Management Intern — [\"Cary,North Carolina,United States\"]"
+     "Player Marketing Intern (MBA) — [\"Cary,North Carolina,United States\"]"
     ]
    }
   },
@@ -1202,7 +1213,7 @@
    "employer": "Riot Games",
    "key": "greenhouse:riotgames",
    "ok": true,
-   "jobsOnBoard": 197,
+   "jobsOnBoard": 193,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1230,7 +1241,7 @@
    "employer": "Take-Two Interactive",
    "key": "greenhouse:taketwo",
    "ok": true,
-   "jobsOnBoard": 33,
+   "jobsOnBoard": 32,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1238,7 +1249,7 @@
    "employer": "FanDuel",
    "key": "greenhouse:fanduel",
    "ok": true,
-   "jobsOnBoard": 109,
+   "jobsOnBoard": 108,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1246,7 +1257,7 @@
    "employer": "Fever",
    "key": "greenhouse:feverup",
    "ok": true,
-   "jobsOnBoard": 594,
+   "jobsOnBoard": 601,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1267,7 +1278,7 @@
    "employer": "Spotify",
    "key": "lever:spotify",
    "ok": true,
-   "jobsOnBoard": 98,
+   "jobsOnBoard": 103,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1275,7 +1286,7 @@
    "employer": "Complex",
    "key": "lever:Complex",
    "ok": true,
-   "jobsOnBoard": 30,
+   "jobsOnBoard": 29,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1283,7 +1294,7 @@
    "employer": "The Athletic",
    "key": "lever:theathletic",
    "ok": true,
-   "jobsOnBoard": 8,
+   "jobsOnBoard": 7,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1295,7 +1306,7 @@
    "employer": "Morning Brew",
    "key": "lever:morningbrew",
    "ok": true,
-   "jobsOnBoard": 9,
+   "jobsOnBoard": 8,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1303,7 +1314,7 @@
    "employer": "Patreon",
    "key": "ashby:patreon",
    "ok": true,
-   "jobsOnBoard": 21,
+   "jobsOnBoard": 20,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1337,7 +1348,7 @@
    "employer": "MongoDB",
    "key": "greenhouse:mongodb",
    "ok": true,
-   "jobsOnBoard": 423,
+   "jobsOnBoard": 421,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1356,17 +1367,18 @@
    "employer": "Datadog",
    "key": "greenhouse:datadog",
    "ok": true,
-   "jobsOnBoard": 390,
+   "jobsOnBoard": 389,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
      "Applied Science Intern — [\"Paris, France\"]",
      "IT Support Technician Intern — [\"Paris, France\"]",
-     "Software Engineering Intern — [\"Madrid, Spain\"]",
-     "Software Engineering Intern — [\"Paris, France\"]"
+     "Software Engineering Intern — [\"Paris, France\"]",
+     "Software Engineering Intern — [\"Madrid, Spain\"]"
     ],
     "graduate students only": [
-     "Research Science Intern (PhD) — [\"New York, New York, USA; Pittsburgh, Pennsylvania, USA\"]"
+     "Research Science Intern (PhD) — [\"New York, New York, USA; Pittsburgh, Pennsylvania, USA\"]",
+     "Research Science Intern (PhD) — [\"New York, New York, USA\"]"
     ]
    }
   },
@@ -1374,7 +1386,7 @@
    "employer": "Braze",
    "key": "greenhouse:braze",
    "ok": true,
-   "jobsOnBoard": 357,
+   "jobsOnBoard": 358,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1386,7 +1398,7 @@
    "employer": "Attentive",
    "key": "greenhouse:attentive",
    "ok": true,
-   "jobsOnBoard": 29,
+   "jobsOnBoard": 28,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1402,7 +1414,7 @@
    "employer": "Justworks",
    "key": "greenhouse:justworks",
    "ok": true,
-   "jobsOnBoard": 100,
+   "jobsOnBoard": 98,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1410,7 +1422,7 @@
    "employer": "Yext",
    "key": "greenhouse:yext",
    "ok": true,
-   "jobsOnBoard": 37,
+   "jobsOnBoard": 36,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1426,7 +1438,7 @@
    "employer": "Pinterest",
    "key": "greenhouse:pinterest",
    "ok": true,
-   "jobsOnBoard": 165,
+   "jobsOnBoard": 158,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1456,7 +1468,7 @@
    "employer": "Reddit",
    "key": "greenhouse:reddit",
    "ok": true,
-   "jobsOnBoard": 149,
+   "jobsOnBoard": 150,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1464,7 +1476,7 @@
    "employer": "Discord",
    "key": "greenhouse:discord",
    "ok": true,
-   "jobsOnBoard": 30,
+   "jobsOnBoard": 29,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1520,7 +1532,7 @@
    "employer": "ZipRecruiter",
    "key": "greenhouse:ziprecruiter",
    "ok": true,
-   "jobsOnBoard": 52,
+   "jobsOnBoard": 51,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1532,7 +1544,7 @@
    "employer": "Airbnb",
    "key": "greenhouse:airbnb",
    "ok": true,
-   "jobsOnBoard": 198,
+   "jobsOnBoard": 192,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1544,6 +1556,9 @@
      "Sales Development Intern, Services, Italy — [\"Milan, Italy\"]",
      "Sales Development Intern, Services, Spain — [\"Barcelona, Spain\"]",
      "Software Engineering Intern (BS/MS) — [\"San Francisco, California\"]"
+    ],
+    "graduate students only": [
+     "Legal Intern, Tax — [\"United States\"]"
     ]
    }
   },
@@ -1551,7 +1566,7 @@
    "employer": "Zocdoc",
    "key": "greenhouse:zocdoc",
    "ok": true,
-   "jobsOnBoard": 59,
+   "jobsOnBoard": 58,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1559,7 +1574,7 @@
    "employer": "Oscar Health",
    "key": "greenhouse:oscar",
    "ok": true,
-   "jobsOnBoard": 178,
+   "jobsOnBoard": 181,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -1582,7 +1597,7 @@
    "employer": "HelloFresh",
    "key": "greenhouse:hellofresh",
    "ok": true,
-   "jobsOnBoard": 359,
+   "jobsOnBoard": 350,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1597,7 +1612,7 @@
    "employer": "Sweetgreen",
    "key": "greenhouse:sweetgreen",
    "ok": true,
-   "jobsOnBoard": 70,
+   "jobsOnBoard": 68,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1605,7 +1620,7 @@
    "employer": "Olipop",
    "key": "greenhouse:olipop",
    "ok": true,
-   "jobsOnBoard": 15,
+   "jobsOnBoard": 16,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1613,7 +1628,7 @@
    "employer": "Misfits Market",
    "key": "greenhouse:misfitsmarket",
    "ok": true,
-   "jobsOnBoard": 43,
+   "jobsOnBoard": 42,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1621,7 +1636,7 @@
    "employer": "Instacart",
    "key": "greenhouse:instacart",
    "ok": true,
-   "jobsOnBoard": 97,
+   "jobsOnBoard": 94,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1629,7 +1644,7 @@
    "employer": "Peloton",
    "key": "greenhouse:peloton",
    "ok": true,
-   "jobsOnBoard": 40,
+   "jobsOnBoard": 41,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1637,7 +1652,7 @@
    "employer": "Equinox",
    "key": "smartrecruiters:Equinox",
    "ok": true,
-   "jobsOnBoard": 782,
+   "jobsOnBoard": 776,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1657,7 +1672,7 @@
    "employer": "Away",
    "key": "ashby:away",
    "ok": true,
-   "jobsOnBoard": 26,
+   "jobsOnBoard": 25,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1673,7 +1688,7 @@
    "employer": "Notion",
    "key": "ashby:notion",
    "ok": true,
-   "jobsOnBoard": 173,
+   "jobsOnBoard": 177,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1688,7 +1703,7 @@
    "employer": "Palantir",
    "key": "lever:palantir",
    "ok": true,
-   "jobsOnBoard": 301,
+   "jobsOnBoard": 299,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1746,7 +1761,7 @@
    "employer": "Stand Together",
    "key": "lever:standtogether",
    "ok": true,
-   "jobsOnBoard": 129,
+   "jobsOnBoard": 126,
    "matched": [],
    "skippedInternships": {
     "fully remote": [
@@ -1756,13 +1771,11 @@
      "KIP Spring 2027 - Associate Policy Analyst Intern - National Taxpayers Union Foundation — [\"Washington, DC\"]",
      "KIP Spring 2027 - Coalitions Intern - Pacific Legal Foundation — [\"Arlington, Virginia\"]",
      "KIP Spring 2027 - Communications & Operations Intern - James G. Martin Center for Academic Renewal — [\"North Carolina\"]",
-     "KIP Spring 2027 - Communications Intern - Empire Center for Public Policy — [\"New York\"]",
      "KIP Spring 2027 - Communications Intern - Sutherland Institute — [\"Salt Lake City, Utah\"]",
      "KIP Spring 2027 - Development Intern - Grassroot Institute of Hawaii — [\"Honolulu, Hawaii\"]",
      "KIP Spring 2027 - Digital Communications Intern - R Street Institute — [\"Washington, DC\"]",
      "KIP Spring 2027 - Education Entrepreneurship Lab Intern - Foundation for Economic Education — [\"Georgia\"]",
      "KIP Spring 2027 - Legislative Intern - Citizens Against Government Waste — [\"Washington, DC\"]",
-     "KIP Spring 2027 - Policy Data Analyst Intern - Empire Center for Public Policy — [\"New York\"]",
      "KIP Spring 2027 - Policy Intern - Grassroot Institute of Hawaii — [\"Honolulu, Hawaii\"]",
      "KIP Spring 2027 - Policy Research & TikTok Content Intern - Sutherland Institute — [\"Salt Lake City, Utah\"]",
      "KIP Spring 2027 - Programs Logistics Intern - Foundation for Economic Education — [\"Atlanta, Georgia\"]",
@@ -1809,5 +1822,5 @@
    }
   }
  ],
- "finishedAt": "2026-11-30T13:09:48.111Z"
+ "finishedAt": "2026-12-01T14:01:03.427Z"
 }
