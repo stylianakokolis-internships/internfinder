@@ -9,7 +9,8 @@ morning at **8 AM Eastern** on GitHub's servers, so it keeps running when your l
 - Industry filters: **Beauty · Fashion · Banking & Financial Services · Agencies · Entertainment**.
   Industry comes from the employer, and filters combine with sections. Internships from other
   industries still show under **All industries**.
-- Location and term filters, plus search by company or keyword.
+- Only **Summer 2027** internships (set in `config/terms.mjs`; postings for other terms, or with no term stated, are left out).
+- Location filter, plus search by company or keyword.
 - Each listing shows title, company, location (with a hybrid note when given), role and industry tags,
   term, posting date (or "First found …" when the source gives no date), pay and eligibility when
   stated, and a direct **Apply** link to the employer's posting.
@@ -70,6 +71,8 @@ The browser build of the Anthropic SDK lives in `site/vendor/anthropic-sdk.js`. 
 updating the package: `npm install && npm run build:sdk`.
 
 ## Change things
+
+- **Which terms to show:** edit `TARGET_TERMS` in `config/terms.mjs` (e.g. add `'Fall 2027'`). A term picker appears automatically when there's more than one.
 
 | To change… | Edit |
 |---|---|

@@ -137,6 +137,10 @@ function buildControls() {
   const terms = [...new Set(data.listings.map(l => l.term))].sort((a, b) => termRank(a) - termRank(b) || a.localeCompare(b));
   for (const t of terms) els.term.add(new Option(t, t));
   if (filters.term && !terms.includes(filters.term)) filters.term = '';
+  // Only one term on the site (e.g. just Summer 2027): no need for a term picker.
+  document.getElementById('termLabel').hidden = terms.length <= 1;
+  const target = data.config?.targetTerms || [];
+  if (target.length) document.getElementById('dek').textContent = `${target.join(' & ')} marketing, social, brand & sales internships, edited daily.`;
 
   // Sources summary
   const src = Object.values(data.sources || {});

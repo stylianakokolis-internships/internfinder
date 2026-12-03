@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "lastSuccessfulRefresh": "2026-12-03T13:51:26.589Z",
- "lastRunStartedAt": "2026-12-03T13:51:06.915Z",
+ "lastSuccessfulRefresh": "2026-12-03T13:55:43.854Z",
+ "lastRunStartedAt": "2026-12-03T13:55:27.027Z",
  "sourcesOk": 164,
  "sourcesTotal": 164,
  "config": {
@@ -31,14 +31,17 @@
     "id": "nj",
     "label": "New Jersey"
    }
+  ],
+  "targetTerms": [
+   "Summer 2027"
   ]
  },
  "sources": {
   "greenhouse:glossier": {
    "employer": "Glossier",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 15,
    "matched": 0,
    "error": null
@@ -46,8 +49,8 @@
   "greenhouse:soldejaneiro": {
    "employer": "Sol de Janeiro",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 47,
    "matched": 0,
    "error": null
@@ -55,8 +58,8 @@
   "greenhouse:supergoop": {
    "employer": "Supergoop!",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 8,
    "matched": 0,
    "error": null
@@ -64,8 +67,8 @@
   "greenhouse:harrys": {
    "employer": "Harry's",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 13,
    "matched": 0,
    "error": null
@@ -73,8 +76,8 @@
   "ashby:billie": {
    "employer": "Billie",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 2,
    "matched": 0,
    "error": null
@@ -82,8 +85,8 @@
   "greenhouse:renttherunway": {
    "employer": "Rent the Runway",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 25,
    "matched": 0,
    "error": null
@@ -91,8 +94,8 @@
   "greenhouse:reformation": {
    "employer": "Reformation",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 141,
    "matched": 0,
    "error": null
@@ -100,8 +103,8 @@
   "greenhouse:everlane": {
    "employer": "Everlane",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 30,
    "matched": 0,
    "error": null
@@ -109,8 +112,8 @@
   "greenhouse:aimeleondore": {
    "employer": "Aimé Leon Dore",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 12,
    "matched": 0,
    "error": null
@@ -118,8 +121,8 @@
   "greenhouse:veronicabeard": {
    "employer": "Veronica Beard",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 73,
    "matched": 0,
    "error": null
@@ -127,8 +130,8 @@
   "greenhouse:thirdlove": {
    "employer": "ThirdLove",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 16,
    "matched": 0,
    "error": null
@@ -136,8 +139,8 @@
   "greenhouse:cuyana": {
    "employer": "Cuyana",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 1,
    "matched": 0,
    "error": null
@@ -145,8 +148,8 @@
   "greenhouse:mejuri": {
    "employer": "Mejuri",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 179,
    "matched": 0,
    "error": null
@@ -154,8 +157,8 @@
   "greenhouse:baublebar": {
    "employer": "BaubleBar",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 11,
    "matched": 0,
    "error": null
@@ -163,8 +166,8 @@
   "greenhouse:rebag": {
    "employer": "Rebag",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 15,
    "matched": 0,
    "error": null
@@ -172,8 +175,8 @@
   "greenhouse:stockx": {
    "employer": "StockX",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 21,
    "matched": 0,
    "error": null
@@ -181,8 +184,8 @@
   "greenhouse:aloyoga": {
    "employer": "Alo Yoga",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 727,
    "matched": 0,
    "error": null
@@ -190,8 +193,8 @@
   "greenhouse:businessoffashion": {
    "employer": "The Business of Fashion",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 5,
    "matched": 0,
    "error": null
@@ -199,8 +202,8 @@
   "lever:goodamerican": {
    "employer": "Good American",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 6,
    "matched": 0,
    "error": null
@@ -208,8 +211,8 @@
   "lever:vestiairecollective": {
    "employer": "Vestiaire Collective",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 12,
    "matched": 0,
    "error": null
@@ -217,17 +220,17 @@
   "lever:hypebeast": {
    "employer": "Hypebeast",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 20,
-   "matched": 1,
+   "matched": 0,
    "error": null
   },
   "ashby:poshmark": {
    "employer": "Poshmark",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 26,
    "matched": 0,
    "error": null
@@ -235,8 +238,8 @@
   "greenhouse:robinhood": {
    "employer": "Robinhood",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 180,
    "matched": 1,
    "error": null
@@ -244,8 +247,8 @@
   "greenhouse:stripe": {
    "employer": "Stripe",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 758,
    "matched": 0,
    "error": null
@@ -253,8 +256,8 @@
   "greenhouse:brex": {
    "employer": "Brex",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 274,
    "matched": 0,
    "error": null
@@ -262,8 +265,8 @@
   "greenhouse:affirm": {
    "employer": "Affirm",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 217,
    "matched": 0,
    "error": null
@@ -271,8 +274,8 @@
   "greenhouse:chime": {
    "employer": "Chime",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 76,
    "matched": 0,
    "error": null
@@ -280,8 +283,8 @@
   "greenhouse:sofi": {
    "employer": "SoFi",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 58,
    "matched": 0,
    "error": null
@@ -289,8 +292,8 @@
   "greenhouse:betterment": {
    "employer": "Betterment",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 21,
    "matched": 0,
    "error": null
@@ -298,8 +301,8 @@
   "greenhouse:point72": {
    "employer": "Point72",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 204,
    "matched": 0,
    "error": null
@@ -307,8 +310,8 @@
   "greenhouse:bridgewater89": {
    "employer": "Bridgewater Associates",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 17,
    "matched": 0,
    "error": null
@@ -316,8 +319,8 @@
   "greenhouse:schonfeld": {
    "employer": "Schonfeld",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 65,
    "matched": 0,
    "error": null
@@ -325,8 +328,8 @@
   "greenhouse:gemini": {
    "employer": "Gemini",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 11,
    "matched": 0,
    "error": null
@@ -334,8 +337,8 @@
   "greenhouse:galaxydigitalservices": {
    "employer": "Galaxy",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 52,
    "matched": 1,
    "error": null
@@ -343,8 +346,8 @@
   "greenhouse:fiveringsllc": {
    "employer": "Five Rings",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 22,
    "matched": 0,
    "error": null
@@ -352,8 +355,8 @@
   "greenhouse:grahamcapitalmanagement": {
    "employer": "Graham Capital Management",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 13,
    "matched": 0,
    "error": null
@@ -361,8 +364,8 @@
   "greenhouse:mercury": {
    "employer": "Mercury",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 68,
    "matched": 0,
    "error": null
@@ -370,8 +373,8 @@
   "greenhouse:payoneer": {
    "employer": "Payoneer",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 94,
    "matched": 0,
    "error": null
@@ -379,8 +382,8 @@
   "greenhouse:aqr": {
    "employer": "AQR Capital Management",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 43,
    "matched": 0,
    "error": null
@@ -388,8 +391,8 @@
   "greenhouse:janestreet": {
    "employer": "Jane Street",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 221,
    "matched": 0,
    "error": null
@@ -397,8 +400,8 @@
   "greenhouse:clearstreet": {
    "employer": "Clear Street",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 30,
    "matched": 0,
    "error": null
@@ -406,8 +409,8 @@
   "greenhouse:carta": {
    "employer": "Carta",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 81,
    "matched": 0,
    "error": null
@@ -415,8 +418,8 @@
   "greenhouse:public": {
    "employer": "Public.com",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 7,
    "matched": 0,
    "error": null
@@ -424,8 +427,8 @@
   "lever:wealthfront": {
    "employer": "Wealthfront",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 17,
    "matched": 0,
    "error": null
@@ -433,8 +436,8 @@
   "ashby:ramp": {
    "employer": "Ramp",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 175,
    "matched": 0,
    "error": null
@@ -442,8 +445,8 @@
   "ashby:plaid": {
    "employer": "Plaid",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 141,
    "matched": 0,
    "error": null
@@ -451,8 +454,8 @@
   "ashby:paxos": {
    "employer": "Paxos",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 26,
    "matched": 0,
    "error": null
@@ -460,8 +463,8 @@
   "ashby:acorns": {
    "employer": "Acorns",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 8,
    "matched": 0,
    "error": null
@@ -469,8 +472,8 @@
   "ashby:nerdwallet": {
    "employer": "NerdWallet",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 27,
    "matched": 0,
    "error": null
@@ -478,8 +481,8 @@
   "greenhouse:vaynermedia": {
    "employer": "VaynerMedia",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 91,
    "matched": 0,
    "error": null
@@ -487,8 +490,8 @@
   "greenhouse:codeandtheory": {
    "employer": "Code and Theory",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 45,
    "matched": 0,
    "error": null
@@ -496,8 +499,8 @@
   "greenhouse:hugeinc": {
    "employer": "Huge",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 14,
    "matched": 0,
    "error": null
@@ -505,8 +508,8 @@
   "greenhouse:rga": {
    "employer": "R/GA",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 14,
    "matched": 0,
    "error": null
@@ -514,17 +517,17 @@
   "greenhouse:monks": {
    "employer": "Monks",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
-   "rawCount": 311,
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
+   "rawCount": 310,
    "matched": 0,
    "error": null
   },
   "greenhouse:dept": {
    "employer": "DEPT",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 201,
    "matched": 0,
    "error": null
@@ -532,8 +535,8 @@
   "greenhouse:webershandwick": {
    "employer": "Weber Shandwick",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 22,
    "matched": 0,
    "error": null
@@ -541,8 +544,8 @@
   "greenhouse:wpp": {
    "employer": "WPP",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 192,
    "matched": 0,
    "error": null
@@ -550,8 +553,8 @@
   "greenhouse:interbrand": {
    "employer": "Interbrand",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 16,
    "matched": 0,
    "error": null
@@ -559,8 +562,8 @@
   "greenhouse:fleishmanhillard": {
    "employer": "FleishmanHillard",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 2,
    "matched": 0,
    "error": null
@@ -568,8 +571,8 @@
   "greenhouse:prophet": {
    "employer": "Prophet",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 16,
    "matched": 0,
    "error": null
@@ -577,8 +580,8 @@
   "greenhouse:landor": {
    "employer": "Landor",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 59,
    "matched": 0,
    "error": null
@@ -586,8 +589,8 @@
   "greenhouse:akqa": {
    "employer": "AKQA",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 45,
    "matched": 0,
    "error": null
@@ -595,8 +598,8 @@
   "greenhouse:rapp": {
    "employer": "RAPP",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 8,
    "matched": 0,
    "error": null
@@ -604,8 +607,8 @@
   "greenhouse:5wpr": {
    "employer": "5WPR",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 5,
    "matched": 0,
    "error": null
@@ -613,8 +616,8 @@
   "greenhouse:berlinrosen": {
    "employer": "BerlinRosen",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 18,
    "matched": 0,
    "error": null
@@ -622,8 +625,8 @@
   "greenhouse:golin": {
    "employer": "Golin",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 5,
    "matched": 0,
    "error": null
@@ -631,8 +634,8 @@
   "greenhouse:mbooth": {
    "employer": "M Booth",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 11,
    "matched": 0,
    "error": null
@@ -640,8 +643,8 @@
   "greenhouse:octagon": {
    "employer": "Octagon",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 4,
    "matched": 0,
    "error": null
@@ -649,8 +652,8 @@
   "greenhouse:wk": {
    "employer": "Wieden+Kennedy",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 15,
    "matched": 0,
    "error": null
@@ -658,17 +661,17 @@
   "greenhouse:powerdigitalmarketing": {
    "employer": "Power Digital",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 212,
-   "matched": 1,
+   "matched": 0,
    "error": null
   },
   "greenhouse:whalar": {
    "employer": "Whalar",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 11,
    "matched": 0,
    "error": null
@@ -676,8 +679,8 @@
   "lever:ekimetrics": {
    "employer": "Ekimetrics",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 25,
    "matched": 0,
    "error": null
@@ -685,8 +688,8 @@
   "lever:anomaly": {
    "employer": "Anomaly",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 2,
    "matched": 0,
    "error": null
@@ -694,8 +697,8 @@
   "ashby:jellyfish": {
    "employer": "Jellyfish",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 6,
    "matched": 0,
    "error": null
@@ -703,17 +706,17 @@
   "smartrecruiters:NBCUniversal3": {
    "employer": "NBCUniversal",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
-   "rawCount": 540,
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
+   "rawCount": 538,
    "matched": 6,
    "error": null
   },
   "greenhouse:thenewyorktimes": {
    "employer": "The New York Times",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 117,
    "matched": 0,
    "error": null
@@ -721,8 +724,8 @@
   "greenhouse:voxmedia": {
    "employer": "Vox Media",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 22,
    "matched": 0,
    "error": null
@@ -730,8 +733,8 @@
   "greenhouse:buzzfeed": {
    "employer": "BuzzFeed",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 6,
    "matched": 0,
    "error": null
@@ -739,8 +742,8 @@
   "greenhouse:a24": {
    "employer": "A24",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 12,
    "matched": 0,
    "error": null
@@ -748,17 +751,17 @@
   "greenhouse:insider": {
    "employer": "Insider",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 5,
-   "matched": 1,
+   "matched": 0,
    "error": null
   },
   "greenhouse:hearst": {
    "employer": "Hearst",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 399,
    "matched": 0,
    "error": null
@@ -766,8 +769,8 @@
   "greenhouse:pmc": {
    "employer": "Penske Media",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 27,
    "matched": 0,
    "error": null
@@ -775,8 +778,8 @@
   "greenhouse:axios": {
    "employer": "Axios",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 27,
    "matched": 0,
    "error": null
@@ -784,8 +787,8 @@
   "greenhouse:barstoolsports": {
    "employer": "Barstool Sports",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 4,
    "matched": 0,
    "error": null
@@ -793,8 +796,8 @@
   "greenhouse:seatgeek": {
    "employer": "SeatGeek",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 37,
    "matched": 0,
    "error": null
@@ -802,8 +805,8 @@
   "greenhouse:roku": {
    "employer": "Roku",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 87,
    "matched": 0,
    "error": null
@@ -811,8 +814,8 @@
   "greenhouse:fubotv": {
    "employer": "Fubo",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 6,
    "matched": 0,
    "error": null
@@ -820,8 +823,8 @@
   "greenhouse:roblox": {
    "employer": "Roblox",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 262,
    "matched": 0,
    "error": null
@@ -829,8 +832,8 @@
   "greenhouse:epicgames": {
    "employer": "Epic Games",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 131,
    "matched": 0,
    "error": null
@@ -838,8 +841,8 @@
   "greenhouse:riotgames": {
    "employer": "Riot Games",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 196,
    "matched": 0,
    "error": null
@@ -847,8 +850,8 @@
   "greenhouse:taketwo": {
    "employer": "Take-Two Interactive",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 33,
    "matched": 0,
    "error": null
@@ -856,8 +859,8 @@
   "greenhouse:fanduel": {
    "employer": "FanDuel",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 106,
    "matched": 0,
    "error": null
@@ -865,8 +868,8 @@
   "greenhouse:feverup": {
    "employer": "Fever",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 603,
    "matched": 0,
    "error": null
@@ -874,8 +877,8 @@
   "greenhouse:philadelphiaeagles": {
    "employer": "Philadelphia Eagles",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 1,
    "matched": 0,
    "error": null
@@ -883,8 +886,8 @@
   "lever:spotify": {
    "employer": "Spotify",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 103,
    "matched": 0,
    "error": null
@@ -892,8 +895,8 @@
   "lever:Complex": {
    "employer": "Complex",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 31,
    "matched": 0,
    "error": null
@@ -901,8 +904,8 @@
   "lever:theathletic": {
    "employer": "The Athletic",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 7,
    "matched": 0,
    "error": null
@@ -910,8 +913,8 @@
   "lever:morningbrew": {
    "employer": "Morning Brew",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 6,
    "matched": 0,
    "error": null
@@ -919,8 +922,8 @@
   "ashby:patreon": {
    "employer": "Patreon",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 18,
    "matched": 0,
    "error": null
@@ -928,8 +931,8 @@
   "ashby:substack": {
    "employer": "Substack",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 21,
    "matched": 0,
    "error": null
@@ -937,8 +940,8 @@
   "greenhouse:sothebys": {
    "employer": "Sotheby's",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 68,
    "matched": 1,
    "error": null
@@ -946,8 +949,8 @@
   "greenhouse:mongodb": {
    "employer": "MongoDB",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 434,
    "matched": 0,
    "error": null
@@ -955,8 +958,8 @@
   "greenhouse:datadog": {
    "employer": "Datadog",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 387,
    "matched": 0,
    "error": null
@@ -964,8 +967,8 @@
   "greenhouse:braze": {
    "employer": "Braze",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 372,
    "matched": 0,
    "error": null
@@ -973,8 +976,8 @@
   "greenhouse:attentive": {
    "employer": "Attentive",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 28,
    "matched": 0,
    "error": null
@@ -982,8 +985,8 @@
   "greenhouse:klaviyo": {
    "employer": "Klaviyo",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 129,
    "matched": 0,
    "error": null
@@ -991,8 +994,8 @@
   "greenhouse:justworks": {
    "employer": "Justworks",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 96,
    "matched": 0,
    "error": null
@@ -1000,8 +1003,8 @@
   "greenhouse:yext": {
    "employer": "Yext",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 32,
    "matched": 0,
    "error": null
@@ -1009,8 +1012,8 @@
   "greenhouse:squarespace": {
    "employer": "Squarespace",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 18,
    "matched": 0,
    "error": null
@@ -1018,8 +1021,8 @@
   "greenhouse:pinterest": {
    "employer": "Pinterest",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 152,
    "matched": 0,
    "error": null
@@ -1027,8 +1030,8 @@
   "greenhouse:reddit": {
    "employer": "Reddit",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 159,
    "matched": 0,
    "error": null
@@ -1036,8 +1039,8 @@
   "greenhouse:discord": {
    "employer": "Discord",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 31,
    "matched": 0,
    "error": null
@@ -1045,8 +1048,8 @@
   "greenhouse:figma": {
    "employer": "Figma",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 136,
    "matched": 0,
    "error": null
@@ -1054,8 +1057,8 @@
   "greenhouse:duolingo": {
    "employer": "Duolingo",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 55,
    "matched": 0,
    "error": null
@@ -1063,8 +1066,8 @@
   "greenhouse:later": {
    "employer": "Later",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 35,
    "matched": 0,
    "error": null
@@ -1072,8 +1075,8 @@
   "greenhouse:ziprecruiter": {
    "employer": "ZipRecruiter",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 51,
    "matched": 0,
    "error": null
@@ -1081,8 +1084,8 @@
   "greenhouse:airbnb": {
    "employer": "Airbnb",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 187,
    "matched": 0,
    "error": null
@@ -1090,8 +1093,8 @@
   "greenhouse:zocdoc": {
    "employer": "Zocdoc",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 63,
    "matched": 0,
    "error": null
@@ -1099,8 +1102,8 @@
   "greenhouse:oscar": {
    "employer": "Oscar Health",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 183,
    "matched": 0,
    "error": null
@@ -1108,8 +1111,8 @@
   "greenhouse:flatironhealth": {
    "employer": "Flatiron Health",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 23,
    "matched": 0,
    "error": null
@@ -1117,8 +1120,8 @@
   "greenhouse:hellofresh": {
    "employer": "HelloFresh",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 354,
    "matched": 0,
    "error": null
@@ -1126,8 +1129,8 @@
   "greenhouse:sweetgreen": {
    "employer": "Sweetgreen",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 69,
    "matched": 0,
    "error": null
@@ -1135,8 +1138,8 @@
   "greenhouse:olipop": {
    "employer": "Olipop",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 15,
    "matched": 0,
    "error": null
@@ -1144,8 +1147,8 @@
   "greenhouse:misfitsmarket": {
    "employer": "Misfits Market",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 37,
    "matched": 0,
    "error": null
@@ -1153,8 +1156,8 @@
   "greenhouse:instacart": {
    "employer": "Instacart",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 95,
    "matched": 0,
    "error": null
@@ -1162,8 +1165,8 @@
   "greenhouse:peloton": {
    "employer": "Peloton",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 44,
    "matched": 0,
    "error": null
@@ -1171,8 +1174,8 @@
   "smartrecruiters:Equinox": {
    "employer": "Equinox",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 779,
    "matched": 0,
    "error": null
@@ -1180,8 +1183,8 @@
   "ashby:away": {
    "employer": "Away",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 19,
    "matched": 0,
    "error": null
@@ -1189,8 +1192,8 @@
   "ashby:brooklinen": {
    "employer": "Brooklinen",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 7,
    "matched": 0,
    "error": null
@@ -1198,8 +1201,8 @@
   "ashby:notion": {
    "employer": "Notion",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 178,
    "matched": 0,
    "error": null
@@ -1207,8 +1210,8 @@
   "lever:palantir": {
    "employer": "Palantir",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 304,
    "matched": 0,
    "error": null
@@ -1216,8 +1219,8 @@
   "lever:standtogether": {
    "employer": "Stand Together",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 125,
    "matched": 0,
    "error": null
@@ -1225,8 +1228,8 @@
   "greenhouse:revloncorporate": {
    "employer": "Revlon",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 82,
    "matched": 0,
    "error": null
@@ -1234,8 +1237,8 @@
   "greenhouse:bubbleskincare": {
    "employer": "Bubble Skincare",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 4,
    "matched": 0,
    "error": null
@@ -1243,17 +1246,17 @@
   "greenhouse:amorepacificusinc": {
    "employer": "Amorepacific US",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 36,
-   "matched": 5,
+   "matched": 0,
    "error": null
   },
   "lever:elfbeauty": {
    "employer": "e.l.f. Beauty",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 58,
    "matched": 0,
    "error": null
@@ -1261,17 +1264,17 @@
   "greenhouse:khaite": {
    "employer": "KHAITE",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 18,
-   "matched": 2,
+   "matched": 0,
    "error": null
   },
   "greenhouse:ringconcierge": {
    "employer": "Ring Concierge",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 7,
    "matched": 0,
    "error": null
@@ -1279,8 +1282,8 @@
   "greenhouse:brilliantearth": {
    "employer": "Brilliant Earth",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 76,
    "matched": 0,
    "error": null
@@ -1288,8 +1291,8 @@
   "ashby:rothys": {
    "employer": "Rothy's",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 71,
    "matched": 0,
    "error": null
@@ -1297,8 +1300,8 @@
   "greenhouse:financialtechnologypartners": {
    "employer": "Financial Technology Partners",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 24,
    "matched": 0,
    "error": null
@@ -1306,8 +1309,8 @@
   "greenhouse:ducerapartnerscampus": {
    "employer": "Ducera Partners",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 4,
    "matched": 0,
    "error": null
@@ -1315,8 +1318,8 @@
   "greenhouse:solomonpartnersstudentsgraduates": {
    "employer": "Solomon Partners",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 3,
    "matched": 0,
    "error": null
@@ -1324,8 +1327,8 @@
   "greenhouse:generalatlantic": {
    "employer": "General Atlantic",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 12,
    "matched": 0,
    "error": null
@@ -1333,8 +1336,8 @@
   "greenhouse:gacampus": {
    "employer": "General Atlantic (Campus)",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 5,
    "matched": 0,
    "error": null
@@ -1342,8 +1345,8 @@
   "greenhouse:jordanparkgroup": {
    "employer": "Jordan Park",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 9,
    "matched": 0,
    "error": null
@@ -1351,8 +1354,8 @@
   "greenhouse:addepar1": {
    "employer": "Addepar",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 115,
    "matched": 0,
    "error": null
@@ -1360,8 +1363,8 @@
   "greenhouse:perpay": {
    "employer": "Perpay",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 14,
    "matched": 0,
    "error": null
@@ -1369,8 +1372,8 @@
   "greenhouse:foundationriskpartners": {
    "employer": "Foundation Risk Partners",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 63,
    "matched": 1,
    "error": null
@@ -1378,8 +1381,8 @@
   "greenhouse:orchestra": {
    "employer": "Orchestra",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 53,
    "matched": 0,
    "error": null
@@ -1387,8 +1390,8 @@
   "greenhouse:dxacirca": {
    "employer": "IPG DXTRA (Circa)",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 1,
    "matched": 0,
    "error": null
@@ -1396,26 +1399,26 @@
   "greenhouse:caseagency": {
    "employer": "CASE Agency",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 4,
-   "matched": 1,
+   "matched": 0,
    "error": null
   },
   "greenhouse:matteprojects": {
    "employer": "MATTE Projects",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 11,
-   "matched": 1,
+   "matched": 0,
    "error": null
   },
   "greenhouse:adcouncil": {
    "employer": "Ad Council",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 2,
    "matched": 0,
    "error": null
@@ -1423,8 +1426,8 @@
   "greenhouse:sonymusicentertainment": {
    "employer": "Sony Music",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 126,
    "matched": 0,
    "error": null
@@ -1432,8 +1435,8 @@
   "greenhouse:sonymusicinternshipsus": {
    "employer": "Sony Music (Internships)",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 10,
    "matched": 0,
    "error": null
@@ -1441,8 +1444,8 @@
   "greenhouse:fanaticscollectibles": {
    "employer": "Fanatics Collectibles",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 219,
    "matched": 1,
    "error": null
@@ -1450,8 +1453,8 @@
   "greenhouse:fanaticsinc": {
    "employer": "Fanatics",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 39,
    "matched": 0,
    "error": null
@@ -1459,8 +1462,8 @@
   "greenhouse:excelsportsmanagement": {
    "employer": "Excel Sports Management",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 13,
    "matched": 0,
    "error": null
@@ -1468,17 +1471,17 @@
   "greenhouse:jomboymedia": {
    "employer": "Jomboy Media",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 10,
-   "matched": 6,
+   "matched": 3,
    "error": null
   },
   "lever:duetti": {
    "employer": "Duetti",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 10,
    "matched": 1,
    "error": null
@@ -1486,8 +1489,8 @@
   "greenhouse:flowcode": {
    "employer": "Flowcode",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 18,
    "matched": 0,
    "error": null
@@ -1495,8 +1498,8 @@
   "greenhouse:doordashusa": {
    "employer": "DoorDash",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 393,
    "matched": 0,
    "error": null
@@ -1504,65 +1507,14 @@
   "lever:farfetch": {
    "employer": "FARFETCH",
    "ok": true,
-   "lastAttempt": "2026-12-03T13:51:06.915Z",
-   "lastSuccess": "2026-12-03T13:51:06.915Z",
+   "lastAttempt": "2026-12-03T13:55:27.027Z",
+   "lastSuccess": "2026-12-03T13:55:27.027Z",
    "rawCount": 41,
    "matched": 0,
    "error": null
   }
  },
  "listings": [
-  {
-   "id": "01atzgf",
-   "company": "Jomboy Media",
-   "title": "E-commerce Strategy Internship- Spring 2027",
-   "industries": [
-    "Entertainment"
-   ],
-   "roles": [
-    "Marketing"
-   ],
-   "term": "Spring 2027",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "",
-   "postedAt": "2026-12-01T15:42:47.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/jomboymedia/jobs/4528678009",
-   "postingUrl": "https://job-boards.greenhouse.io/jomboymedia/jobs/4528678009",
-   "pay": null,
-   "eligibility": [
-    "Currently enrolled in a college or university and able to receive academic credit",
-    "Working for academic credit under the guidance of our E-commerce team, you’ll learn how a modern media brand builds its online store."
-   ],
-   "employmentType": "",
-   "description": "Title: E-commerce Strategy Internship\n\nWhen: Spring 2027\n\nJob description\n\nJomboy Media’s E-commerce Strategy Internship is a hands-on training program for students who want to learn how direct-to-consumer brands grow online in sports media. Working for academic credit under the guidance of our E-commerce team, you’ll learn how a modern media brand builds its online store. That covers the customer experience, paid social, email marketing and the website itself. This internship runs for the Spring 2027 semester and is based out of our NYC office.\n\n• Start date: January 19 2027\n\n• End date: May 14th 2027\n\n• Hours per week: 20-30, working around your university & class schedule\n\nWhat You'll Learn\n\n• How a creator-led media brand runs a Shopify store: merchandising, collections, product pages, and launches tied to real on-field moments\n\n• How to research paid social: using the Meta Ad Library, spotting creative trends, and turning what you find into briefs the team can act on\n\n• Email marketing in Klaviyo: campaigns, automated flows, segmentation, and A/B testing\n\n• How customer experience drives loyalty: how support tickets, reviews, and post-purchase touchpoints turn first-time buyers into repeat customers\n\n• How to measure what's working (conversion rate, AOV, CTR, open and click rates) and present findings to a team\n\n• How licensed sports merchandise comes together with league and players association partners such as MLB and the MLBPA\n\nRequirements\n\n• Currently enrolled in a college or university and able to receive academic credit\n\n• Pursuing a degree in Marketing, Business, Communications, or a related field\n\n• Strong familiarity with Jomboy Media content across all platforms\n\n• Understanding of Jomboy Media's brand, voice, and community\n\n• Knowledge of baseball and sports culture\n\n• Comfortable working in Google Sheets/Excel, and curious about what the numbers are saying\n\n• Strong attention to detail and eagerness to learn in a fast-paced, team-oriented environment\n\n• Organized, creative, a good communicator, and a team player\n\n• Able to work out of our NYC office 2-3 days a week\n\n• Bonus: experience with Shopify, Klaviyo, Meta Ads Manager, or Canva/Photoshop, or you've run your own store or social account\n\nResponsibilities\n\nCustomer Experience\n\n• Learn to spot patterns by reviewing support tickets and product reviews each week with a team member, and suggest fixes for recurring issues (shipping, sizing, returns)\n\n• Walk through the post-purchase journey (order confirmation, shipping updates, returns) and suggest improvements\n\n• Help draft updates to FAQ, sizing, and shipping info, reviewed by the team before they publish\n\nMeta Ad & Market Research\n\n• Track peer and competitor brands in the Meta Ad Library and build a weekly swipe file of standout creative\n\n• Summarize trends in creative, offers, and messaging into short briefs for the team\n\n• Watch sports moments and community conversation, and practice spotting merch and ad opportunities to bring back to the team\n\n• Help pull and organize ad performance data for weekly reporting, alongside a team member\n\nWebsite Optimization & Asset Management\n\n• Audit product pages for missing or outdated images, descriptions, sizing info, and tags, and flag findings to the team\n\n• Practice organizing product photography, mockups, and design files in Google Drive using consistent naming and folders\n\n• Learn the launch review process by checking collections, navigation, and new product launches on desktop and mobile with a team member\n\n• Learn product tagging and collection structure by working through a sample set of our catalog, with team review\n\nEmail Campaign Optimization\n\n• Learn Klaviyo by helping check campaigns (links, images, copy, segments) alongside a team member before they send\n\n• Help set up and track A/B tests on subject lines, send times, and content, under guidance\n\n• Pull campaign results and keep a running log of what works\n\n• Help audit automated flows (welcome, abandoned cart, browse abandonment, post-purchase) and share observations\n\nThis internship is a fixed-term learning experience with no expectation of continued employment. Strong performance may be considered for future openings, but a job is never guaranteed. Our internship program is currently unpaid. Candidates must receive school credit.",
-   "source": {
-    "key": "greenhouse:jomboymedia",
-    "jobId": "4528678009"
-   },
-   "key": "jomboy-media|e-commerce strategy internship- spring 2027|Spring 2027",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://job-boards.greenhouse.io/jomboymedia/jobs/4528678009"
-    }
-   ],
-   "sources": [
-    {
-     "key": "greenhouse:jomboymedia",
-     "jobId": "4528678009"
-    }
-   ],
-   "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
-  },
   {
    "id": "0bluzhx",
    "company": "Robinhood",
@@ -1607,7 +1559,7 @@
     }
    ],
    "firstSeenAt": "2026-12-02T14:03:31.569Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -1657,7 +1609,7 @@
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -1708,56 +1660,7 @@
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
-  },
-  {
-   "id": "06ucs6z",
-   "company": "Insider",
-   "title": "Audience Fellowship (January 2027)",
-   "industries": [
-    "Entertainment"
-   ],
-   "roles": [
-    "Marketing",
-    "Social Media"
-   ],
-   "term": "Spring 2027",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "",
-   "postedAt": "2026-11-18T20:01:49.000Z",
-   "applyUrl": "https://www.businessinsider.com/work-at-business-insider?gh_jid=6265512004",
-   "postingUrl": "https://www.businessinsider.com/work-at-business-insider?gh_jid=6265512004",
-   "pay": "$23 per hour",
-   "eligibility": [],
-   "employmentType": "Intern / Fellow",
-   "description": "Business Insider is hiring an audience fellow to distribute stories across various social networks.\n\nBusiness Insider is for people who are driven, optimistic, and always looking forward. Our mission is to inspire action through thought-provoking stories. We tell our audience what they need to know to improve their lives and the world with storytelling that is accessible, smart, sometimes unexpected, and always helpful. Our team members embody and uphold Business Insider’s three core values: we are all one team, we are effective, and we get better every day.\n\nThe Business Insider Fellowship Program is for early career journalists who want to spend six months learning from a newsroom full of passionate, dedicated journalists. Fellows are assigned to teams and become experts in digital storytelling. They produce real work that is distributed to our audience of millions, and by the end of six months, they are prepared for the next phase of their journalism careers. This paid role requires you to work for 40 hours a week. Fellowships can be hybrid, and we expect New York-based fellows to come into our office at least three times per week.\n\nApplications will be accepted until December 4.\n\nThe Role & Team:\n\nOur social media accounts are the face of our brands, and our audience fellows play an integral role by helping to run our growing network.\n\nThis role reports directly to the Audience Editor and sits on the Audience team.\n\nKey Responsibilities:\n\n• Manage posting schedules across social channels.\n\n• Help the audience team reach its goals on platforms including Facebook, X, Instagram, Reddit, LinkedIn, and other platforms. Help craft copy and visuals to promote our stories.\n\n• Pitch stories to our syndication partners, including Apple News, Yahoo, and MSN.\n\n• Analyze data, track statistics, and work collaboratively to develop our social strategies.\n\n• Package content from all verticals on the site and collaborate with the video team on multimedia projects.\n\n• Work with teams across the company in a fast-paced news environment.\n\n• Juggle multiple tasks and deadlines at once, pivoting from one task to the next without missing a beat.\n\n• Make the correct judgment calls based on what you've been trained on.\n\nThe ideal candidate has:\n\n• Work experience with one or more social media platforms\n\n• Experience working with breaking news\n\n• Experience working with editorial and journalism\n\n• Experience with content management systems\n\n• Experience with Photoshop/creating graphics\n\n• Interest in data collection and analysis\n\n• Comfort working in a fast-paced environment and juggling multiple daily responsibilities\n\nAdditionally, all of our editorial fellows should have:\n\n• A passion for digital storytelling and voracious reading habits\n\n• Familiarity with digital and social media\n\n• The ability to work quickly and collaboratively with a fast-paced team\n\n• Proofreading and copyediting skills\n\n• A love of Business Insider and our mission to serve readers with the information and inspiration they need in a way that’s accurate, fair, fast, and fun\n\nSalary & Benefits:\n\n• Fellows are paid $23 per hour (overtime when needed and approved)\n\n• PTO and paid holidays\n\n• Eligible for medical, dental, and vision benefits\n\nBusiness Insider is committed to providing equal employment opportunities and, when making employment decisions, does not discriminate based on race, ethnicity, gender, gender identity or expression, sex, sexual orientation, age, nationality or national origin, religion, disability, familial status, and military or veteran status. We encourage members of traditionally underrepresented groups to apply.\n\nBusiness Insider is a subsidiary of Axel Springer SE, a family-owned transatlantic media company headquartered in Berlin and New York. Axel Springer is dedicated to shaping the future of journalism in the free world, believing that a free and informed society is essential to democracy. The company’s guiding principles – first articulated as The Essentials by founder Axel Springer in the aftermath of World War II – remain a cornerstone of the company’s foundation today. Learn more about Axel Springer.\n\nAre you passionate about this opportunity, but worried that you don’t have 100% of the experience we’re looking for? We still want to hear from you! Apply online and let us know why you would make a great addition to Business Insider.\nEmployment Type: Intern / Fellow",
-   "source": {
-    "key": "greenhouse:insider",
-    "jobId": "6265512004"
-   },
-   "key": "insider|audience fellowship january 2027|Spring 2027",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://www.businessinsider.com/work-at-business-insider?gh_jid=6265512004"
-    }
-   ],
-   "sources": [
-    {
-     "key": "greenhouse:insider",
-     "jobId": "6265512004"
-    }
-   ],
-   "firstSeenAt": "2026-11-23T21:49:21.544Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -1913,7 +1816,7 @@
     }
    ],
    "firstSeenAt": "2026-11-23T21:47:40.592Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -1966,7 +1869,7 @@
     }
    ],
    "firstSeenAt": "2026-11-23T21:47:40.592Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -2019,7 +1922,7 @@
     }
    ],
    "firstSeenAt": "2026-11-23T21:47:40.592Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -2072,7 +1975,7 @@
     }
    ],
    "firstSeenAt": "2026-11-23T21:47:40.592Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -2125,7 +2028,7 @@
     }
    ],
    "firstSeenAt": "2026-11-23T21:47:40.592Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -2229,7 +2132,7 @@
     }
    ],
    "firstSeenAt": "2026-11-23T21:47:40.592Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -2288,55 +2191,6 @@
    "closedAt": "2026-11-28T14:03:09.019Z"
   },
   {
-   "id": "09s4ovb",
-   "company": "Hypebeast",
-   "title": "Social Intern",
-   "industries": [
-    "Fashion"
-   ],
-   "roles": [
-    "Marketing",
-    "Social Media"
-   ],
-   "term": "Term not stated",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "on-site",
-   "postedAt": "2026-11-04T01:44:30.257Z",
-   "applyUrl": "https://jobs.lever.co/hypebeast/cfd1f953-f6cd-4b07-934e-729dc14cb46a/apply",
-   "postingUrl": "https://jobs.lever.co/hypebeast/cfd1f953-f6cd-4b07-934e-729dc14cb46a",
-   "pay": "$19 – $20/hour",
-   "eligibility": [],
-   "employmentType": "Internship",
-   "description": "Hypebae is a global contemporary-culture media brand for women. Through news, features, interviews, original visual storytelling, and live events, Hypebae covers fashion, beauty, and the culture around them, bringing its audience closer to the voices, ideas, and movements shaping what comes next. \n \nHypebeast Media Network is Hypebeast Group's portfolio of editorial, social, and video brands across fashion, art, design, music, automotive, golf, sports, technology, and lifestyle. Led by Hypebeast and including Hypebae, Popbee, Hypegolf, and specialist titles, the network combines global reach with regional cultural knowledge to produce original reporting, curation, video, social storytelling and experiences.\n \n\nResponsibilities:\n• Support the Social Media team with daily reporting, email conversations and analytics.\n\n• Brainstorm and develop relevant ideas for Hypebae's social platforms, e.g. Twitter, Instagram, Pinterest, YouTube Shorts, TikTok and Facebook.\n\n• Create content around holidays, observances, events and news on a daily basis.\n\n• Handle daily posting on Hypebae's social platforms, i.e. Instagram and TikTok.\n\n• Assist in creating various assets for editorial and social channels, both static image and video.\n\n• Establish an eye for our aesthetics and writing for social media.\n\n• Attend external events on behalf of Hypebae for content capture.\nRequirements:\n• Highly proficient in spoken and written English.\n\n• Proficient in Reels edits, CapCut and Photoshop.\n\n• A team player but able to work independently.\n\n• Understands the visual identity of Hypebae.\n\n• Passionate about culture, fashion, sneakers, sport, beauty and content creation.\n\n• Proactive and willing to learn; positive attitude.\n\n• Available to work nights and weekends for events where relevant.\n\n• Ideally available to intern most days of the week in the NY office.\nIf you think you’ve got what it takes, please provide your portfolio/website, cover letter, CV and expected salary.\n \nThis position is based and located in New York. Candidate must be eligible to work in US.\n \nPersonal data collected is for recruitment purposes only.\n",
-   "source": {
-    "key": "lever:hypebeast",
-    "jobId": "cfd1f953-f6cd-4b07-934e-729dc14cb46a"
-   },
-   "key": "hypebeast|social intern|Term not stated",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://jobs.lever.co/hypebeast/cfd1f953-f6cd-4b07-934e-729dc14cb46a/apply"
-    }
-   ],
-   "sources": [
-    {
-     "key": "lever:hypebeast",
-     "jobId": "cfd1f953-f6cd-4b07-934e-729dc14cb46a"
-    }
-   ],
-   "firstSeenAt": "2026-11-23T21:47:40.592Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
-  },
-  {
    "id": "18btcit",
    "company": "Jomboy Media",
    "title": "Social Graphics Internship- Summer 2027",
@@ -2383,7 +2237,7 @@
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -2433,107 +2287,7 @@
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
-  },
-  {
-   "id": "1mr0of1",
-   "company": "Jomboy Media",
-   "title": "Content Research Intern- Spring 2027",
-   "industries": [
-    "Entertainment"
-   ],
-   "roles": [
-    "Marketing"
-   ],
-   "term": "Spring 2027",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "",
-   "postedAt": "2026-11-03T21:18:32.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/jomboymedia/jobs/4478123009",
-   "postingUrl": "https://job-boards.greenhouse.io/jomboymedia/jobs/4478123009",
-   "pay": null,
-   "eligibility": [
-    "This is a hands-on learning experience for individuals who are passionate about baseball, sports, and other related topics, working for academic credit alongside our content creators and producers."
-   ],
-   "employmentType": "",
-   "description": "Title: Content Research Intern\n\nWhen: Spring 2027\n\nJob description\n\nWe are looking for a motivated and detail-oriented Content Research Intern to join our team for our Spring Internship Program. This is a hands-on learning experience for individuals who are passionate about baseball, sports, and other related topics, working for academic credit alongside our content creators and producers. Under the guidance of our research and production team, you'll learn research methodology, sports data literacy, and editorial collaboration by helping gather information and compile data for a variety of content shows.\n\n•\nStart date: January 19 2027\n\n•\nEnd date: May 14th 2027\n\n• Hours per week: 20-30, working around your class schedule\n\nWhat you will learn:\n\n• Sports research methodology\n\n• Sports data/stats literacy\n\n• Editorial collaboration\n\n• Media Production\n\n• Excel-based tracking\n\nProjects you will work on:\n\nTalkin’ Baseball Research: Conduct thorough research for Series Recap Episodes, Topic Episodes, Free Agency Episodes, and Offseason Episodes.Gather relevant statistics, facts, and historical data related to baseball.\n\nThings You Missed: Locate and compile information on obscure sports to be featured in content episodes.\n\nJM Football: Perform research for JM Football shows and assist in the development of football-related content ideas.\n\nWarehouse Game Tracking & Warehouse Game Productions: Utilize Excel to track and enter data for future tournaments and events. Shadow the production team during live Warehouse Game events to learn real-time data tracking workflows, under supervision\n\nAny Other Content Show: Conduct research for a variety of content shows, including Talkin’ Yanks, Talkin’ Giants, JM Baseball Trivia, JM Football Trivia, Jolly Olive, Collaborate with content creators to provide valuable information and insights.\n\nRequirements:\n\n• A strong passion for and knowledge of baseball, sports, and related topics.\n\n• Fall will be focused on Football Stats, knowledge is preferred.\n\n• Excellent research and data gathering skills.\n\n• Proficiency in Microsoft Excel for data tracking and entry.\n\n• Detail-oriented with the ability to maintain accuracy and consistency in research.\n\n• Strong communication and teamwork skills to collaborate with content creators and producers.\n\n• Flexibility and adaptability to work on diverse projects and meet varying deadlines.\n\n• Self-motivated and capable of working independently.\n\n• Willingness to learn and adapt to new research tools and methods.\n\n• Prior experience in a research-related role is a plus but not mandatory.\n\nThis Research Internship provides an exceptional learning experience for individuals interested in sports and content creation. This is a fixed-term learning experience with no expectation of continued employment. Strong performance may be considered for future openings, but a job is never guaranteed. Our internship program is currently unpaid. Candidates must receive school credit.",
-   "source": {
-    "key": "greenhouse:jomboymedia",
-    "jobId": "4478123009"
-   },
-   "key": "jomboy-media|content research intern- spring 2027|Spring 2027",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://job-boards.greenhouse.io/jomboymedia/jobs/4478123009"
-    }
-   ],
-   "sources": [
-    {
-     "key": "greenhouse:jomboymedia",
-     "jobId": "4478123009"
-    }
-   ],
-   "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
-  },
-  {
-   "id": "0emg3et",
-   "company": "Jomboy Media",
-   "title": "Content Production Internship - Spring 2027",
-   "industries": [
-    "Entertainment"
-   ],
-   "roles": [
-    "Marketing"
-   ],
-   "term": "Spring 2027",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "",
-   "postedAt": "2026-11-03T21:18:12.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/jomboymedia/jobs/4478109009",
-   "postingUrl": "https://job-boards.greenhouse.io/jomboymedia/jobs/4478109009",
-   "pay": null,
-   "eligibility": [
-    "Working for academic credit, you'll shadow and assist our content creators, editors, and producers under direct supervision, with real exposure to our flagship shows: Warehouse Games, Talkin' Yanks, Talkin' Baseball, and Breakdowns."
-   ],
-   "employmentType": "",
-   "description": "Title: Content Internship - Spring 2027\n\nWhen: Spring 2027\n\nJob description\n\nJomboy Media's Content Internship is a hands-on training program for students who want to learn how sports media content actually gets made, from live events to studio shows to social media. Working for academic credit, you'll shadow and assist our content creators, editors, and producers under direct supervision, with real exposure to our flagship shows: Warehouse Games, Talkin' Yanks, Talkin' Baseball, and Breakdowns. This internship runs from January 19th - May 14th and is based out of our NYC office and Warehouse space in Jersey City.\n\n•\nStart date:January 19 2027\n\n•\nEnd date: May 14th 2027\n\n• Hours per week: 20-30, working around your class and university schedule\n\nWhat you will learn:\n\n• Content production workflows\n\n• Adobe Creative Suite (Photoshop & Premiere Pro)\n\n• Editorial collaboration\n\n• Live event & studio production\n\n• Social & community strategy\n\nRequirements\n\n• Strong familiarity with Jomboy Media content across all platforms.\n\n• Experience or coursework using Adobe Creative Suite, including Photoshop and Premiere Pro\n\n• Strong attention to detail and eagerness to learn across many parts of production.\n\n• Understanding of Jomboy Media’s brand, voice and audience.\n\n• Organized, creative, a good communicator, and a team player.\n\n• Able to work out of either our NYC office or Warehouse in Jersey City on assigned days.\n\nResponsibilities May Include\n\n• Learning the content creation cycle by assisting our content and production teams under supervision.\n\n• Shadowing producers on new and existing Jomboy Media brands.\n\n• Contributing creative ideas for engaging our community across content and social channels.\n\n• Assisting with research, show logistics, and analytics to support production.\n\n• Observing and assisting producers, editors, and the social team to learn how content aligns with brand strategy.\n\n• Gaining exposure to a range of productions, including live events, studio shows, run-and-gun content, and podcasts, always under the guidance of our team.\n\nThis internship is a fixed-term learning experience with no expectation of continued employment. Strong performance may be considered for future openings, but a job is never guaranteed. Our internship program is currently unpaid. Candidates must receive school credit.",
-   "source": {
-    "key": "greenhouse:jomboymedia",
-    "jobId": "4478109009"
-   },
-   "key": "jomboy-media|content production internship - spring 2027|Spring 2027",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://job-boards.greenhouse.io/jomboymedia/jobs/4478109009"
-    }
-   ],
-   "sources": [
-    {
-     "key": "greenhouse:jomboymedia",
-     "jobId": "4478109009"
-    }
-   ],
-   "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -2583,7 +2337,7 @@
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -2633,58 +2387,7 @@
     }
    ],
    "firstSeenAt": "2026-11-23T21:47:40.592Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
-  },
-  {
-   "id": "0kqvwot",
-   "company": "MATTE Projects",
-   "title": "Creative Content Intern - Winter/Spring 2027 (On-Site)",
-   "industries": [
-    "Agencies"
-   ],
-   "roles": [
-    "Marketing"
-   ],
-   "term": "Spring 2027",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "",
-   "postedAt": "2026-11-02T15:47:50.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/matteprojects/jobs/6240645004",
-   "postingUrl": "https://job-boards.greenhouse.io/matteprojects/jobs/6240645004",
-   "pay": null,
-   "eligibility": [
-    "Must be enrolled in a university undergraduate or master’s program.",
-    "Academic credit, subject to your school’s requirements and approval."
-   ],
-   "employmentType": "",
-   "description": "Who are we?\n\nMATTE is a 360° full-service creative studio at the convergence of hype, storytelling and design. We bring people together to inspire new ways of engaging, to provoke long term progress, and to entertain audiences around the world, while helping forward-thinking brands and institutions nimbly and truly do the same. Our studio capabilities range from strategic ideation and insights, creative development, branding and identity, experiential, web design and development, campaigns and content creation, all the way through full-scale production and execution.\n\nAbout this role:\n\nMATTE is looking for a curious, thoughtful Creative Content Intern who loves writing, digging into culture, and turning research into creative ideas. Working directly with a Creative Director, you’ll support copywriting, presentation development, and research across client projects and new business. You’ll also explore how AI tools can support the team’s writing, research, and deck workflows while learning how creative work moves from brief through delivery.\n\nResponsibilities & Learning Opportunities\n\n•\nDraft first-pass social captions, presentation copy, and short brand writing across client projects and new business opportunities.\n\n• Help develop presentations in Figma, including organizing layouts, sourcing imagery, and preparing files for creative reviews.\n\n• Support the development of AI-assisted deck workflows using Figma templates and Flora.\n\n• Research creative references, competitors, cultural trends, and category insights to inform concepts and pitches.\n\n• Contribute to MATTE’s own content and resources, including agency channels, case studies, templates, and onboarding materials.\n\n• Participate in creative reviews and learn how ideas are developed, presented, refined, and delivered.\n\nDesired Skills & Capabilities\n\n• Clear, engaging writing skills, with samples of social captions, short brand copy, or similar work. School and personal projects are welcome.\n\n• Working knowledge of Figma for presentation layout and file organization. A design portfolio is a plus.\n\n• Hands-on experience with AI tools such as Claude for writing and research, with an interest in building repeatable workflows. Flora experience is a plus.\n\n• Strong attention to detail and the ability to stay organized across multiple projects.\n\n• A curious, proactive approach and a willingness to share ideas, ask questions, and learn from feedback.\n\n• An interest in luxury, fashion, hospitality, and culture.\n\nAbout the Internship:\n\nGet a closer look at life inside MATTE, a creative studio working across culture, brands, and experiences. Our internship program offers opportunities to learn from experienced professionals, contribute to creative projects, and build skills that support your career goals.\n\nWhat You’ll Gain:\n\n• Hands-on learning in a collaborative creative environment.\n\n• Guidance and feedback from industry professionals.\n\n• Exposure to the creative process, from initial ideas through execution.\n\n• Opportunities to build your professional network and explore career paths.\n\n• Academic credit, subject to your school’s requirements and approval.\n\nProgram Details & Requirements:\n\n• Must be enrolled in a university undergraduate or master’s program.\n\n• Must be available for a minimum of 16 hours per week, working two days on-site at our New York City offices.\n\n• Must be available for the full program, from February 3 through May 12, 2027 . All internships begin February 3, 2027 .\n\nThis is an unpaid internship that may qualify for academic credit. Interns are not eligible for employee benefits.\n\nEveryone is welcome at MATTE - we’re passionate about building a team that reflects the diversity of our community and creating an environment where our differences are celebrated. MATTE provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state or local law. In addition, MATTE will provide reasonable accommodations for qualified individuals with disabilities.",
-   "source": {
-    "key": "greenhouse:matteprojects",
-    "jobId": "6240645004"
-   },
-   "key": "matte-projects|creative content intern - winter/spring 2027 on-site|Spring 2027",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://job-boards.greenhouse.io/matteprojects/jobs/6240645004"
-    }
-   ],
-   "sources": [
-    {
-     "key": "greenhouse:matteprojects",
-     "jobId": "6240645004"
-    }
-   ],
-   "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -2737,110 +2440,6 @@
    "closedAt": "2026-12-02T14:03:31.569Z"
   },
   {
-   "id": "11c4zeh",
-   "company": "KHAITE",
-   "title": "Digital Intern, Spring 2027",
-   "industries": [
-    "Fashion"
-   ],
-   "roles": [
-    "Marketing"
-   ],
-   "term": "Spring 2027",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "",
-   "postedAt": "2026-10-23T13:55:11.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/khaite/jobs/5462138008",
-   "postingUrl": "https://job-boards.greenhouse.io/khaite/jobs/5462138008",
-   "pay": null,
-   "eligibility": [
-    "Currently enrolled for a Bachelor's Degree; preferably in Marketing, Digital Marketing, Merchandising, Business Administration, etc.",
-    "This employer participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S."
-   ],
-   "employmentType": "",
-   "description": "ABOUT KHAITE\n\nKHAITE is a way of looking at the world. Shaped by formative encounters, cultural touchstones, and secret desires, this point of view comes to life through womenswear and accessories that find confidence in contrast. Each piece proposes a fresh balance of opposing elements- masculine and feminine, strength and softness, structure and fluidity- while embodying a signature sensuality and ease.\n\nFounded in 2016 by creative director Catherine Holstein and based in New York, KHAITE evolves with each season, building upon a foundation of robust yet polished items distinguished by exceptional materials, exquisite craftsmanship, and subtle yet striking details.\n\nABOUT THE OPPORTUNITY\n\nWe are looking for a Digital Intern to join the KHAITE team for this Spring Semester. This role will be based out of the NYC HQ offices. This internship is unpaid and for college credit only.\n\nESSENTIAL DUTIES & RESPONSIBILITIES\n\n• Learn and understand the world of the digital department at a luxury brand\n\n• Assist with day-to-day tasks within the department including:\n\n• Product set-up on direct and partner platforms\n\n• Assist with site visual merchandising based on selling performance\n\n• Support sample management for photo shoots during the season\n\n• Support site product and content asset management and organization\n\n• Assist with digital marketing asset trafficking, email marketing builds, and related QA\n\n• Collaboration with the Marketing, Logistics, Merchandising, Private Client, and Customer Service departments\n\n• Product set-up on direct (Shopify) and partner platforms\n\n• Assist with brainstorming, pitching initiatives, and conducting competitive analyses\n\n• Assist with site visual merchandising based on selling performance and seasonal messaging\n\n• Participate in cross-functional projects and discussions\n\n• Sample management for photo shoots\n\n• On-site for photoshoots\n\n• Regular website QA and testing\n\n• Manage and organize photo assets for the department on Google Drive\n\nSKILLS & REQUIREMENTS\n\nInterpersonal Skills:\n\n• Self-motivated, detail-oriented, hands-on, and a team player with keen attention to detail\n\n• Have a strong problem-solving attitude and ability to multitask\n\n• Be willing to take on any small and large tasks and keep a positive attitude\n\n• Interest in having an in-depth understanding of luxury fashion and an e-commerce business\n\nEducation/Experience:\n\n• Currently enrolled for a Bachelor's Degree; preferably in Marketing, Digital Marketing, Merchandising, Business Administration, etc.\n\n• Analytical and data-driven, with ability to work within tight timelines\n\n• Must have experience in Google Workplace and Microsoft Excel\n\nPlease note: This job description does not list all the duties of the job. Employees may be asked by management to perform other duties. The employer has the right to revise this job description at any time.\n\nOUR VALUES\n\n• Creativity ~ We are always imagining, never imitating.\n\n• Integrity ~ We do the right thing.\n\n• Kindness ~ We value people and their ideas, so we act and speak with compassion.\n\n• Agility ~ We move with intention, flexibility, and speed to stay ahead.\n\n• Tenacity ~ We are insatiable. Our drive is relentless.\n\nWE OFFER\n\nKHAITE is an equal opportunity employer. We want to offer an inclusive environment of mutual respect where we welcome diversity and all our employees feel included, developed, and heard. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. KHAITE recruits and recognizes all types of talent and singularities.\n\nReasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. The employee is regularly required to sit; use hands to finger, handle, or feel and talk or hear. The employee is occasionally required to stand; walk; reach with hands and arms; climb or balance; stoop, kneel, crouch, or crawl; and taste or smell. The employee must occasionally lift and/or move up to 30 pounds. Specific vision abilities required by this job include close vision. The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this job.\n\nThis employer participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S. If E-Verify cannot confirm that you are authorized to work, this employer is required to give you written instructions and an opportunity to contact Department of Homeland Security (DHS) or Social Security Administration (SSA) so you can begin to resolve the issue before the employer can take any action against you, including terminating your employment. Employers can only use E-Verify once you have accepted a job offer and completed the Form I-9.",
-   "source": {
-    "key": "greenhouse:khaite",
-    "jobId": "5462138008"
-   },
-   "key": "khaite|digital intern spring 2027|Spring 2027",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://job-boards.greenhouse.io/khaite/jobs/5462138008"
-    }
-   ],
-   "sources": [
-    {
-     "key": "greenhouse:khaite",
-     "jobId": "5462138008"
-    }
-   ],
-   "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
-  },
-  {
-   "id": "0pe9wav",
-   "company": "KHAITE",
-   "title": "PR Internship (Spring 2027)",
-   "industries": [
-    "Fashion"
-   ],
-   "roles": [
-    "Marketing",
-    "Social Media",
-    "Brand Marketing"
-   ],
-   "term": "Spring 2027",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "",
-   "postedAt": "2026-10-19T15:40:46.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/khaite/jobs/5456798008",
-   "postingUrl": "https://job-boards.greenhouse.io/khaite/jobs/5456798008",
-   "pay": null,
-   "eligibility": [
-    "Currently enrolled for a Bachelor’s Degree",
-    "This employer participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S."
-   ],
-   "employmentType": "",
-   "description": "ABOUT KHAITE\n\nKHAITE is a way of looking at the world. Shaped by formative encounters, cultural touchstones, and secret desires, this point of view comes to life through womenswear and accessories that find confidence in contrast. Each piece proposes a fresh balance of opposing elements- masculine and feminine, strength and softness, structure and fluidity- while embodying a signature sensuality and ease.\n\nFounded in 2016 by creative director Catherine Holstein and based in New York, KHAITE evolves with each season, building upon a foundation of robust yet polished items distinguished by exceptional materials, exquisite craftsmanship, and subtle yet striking details.\n\nABOUT THE OPPORTUNITY\n\nWe are looking for a PR Intern to join the KHAITE team for this Spring Semester. This role will report to the PR Manager and will be based out of the NYC HQ offices. This internship is unpaid and for college credit only.\n\nESSENTIAL DUTIES & RESPONSIBILITIES\n\n• Assist with all sample trafficking internally among different departments and externally among leading media outlets, industry stylists and brand influencers.\n\n• Coordinate all domestic and international shipping of samples as well as local couriers.\n\n• Monitor press and social media daily to search for KHAITE placements and compile all clips into an internal report.\n\n• Support the team in creating seasonal press assets, including lookbook documents and collection decks, and hi-res imagery for external distribution.\n\n• Conduct industry research for brand marketing, influencer seeding and partnerships.\n\n• Assist the larger team to plan and execute press events, including runway shows, re-see events, VIP fittings, brand dinners, etc.\n\n• Track event pickup on social and in media for recaps and compile clippings for post event recap reporting.\n\n• Consistently maintain and organize the sample closet, showroom and storage unit.\n\n• Order supplies to ensure KHAITE product is trafficked by luxury brand guidelines and standards.\n\n• Liaise with the retail and logistics team to coordinate any stock pulls/returns and manage inventory.\n\n• Strategize seasonal gifting initiatives with the PR team and track, analyze and catalogue the results across all social media.\n\nSKILLS & REQUIREMENTS\n\nInterpersonal Skills:\n\n• Must be organized and have a strong attention to detail\n\n• Demonstrated ability to work in a collaborative environment and dynamically align to changing business conditions\n\n• Keen interest for fashion and eagerness to immerse themselves in the industry\n\nEducation/Experience:\n\n• Currently enrolled for a Bachelor’s Degree\n\n• Proficiency in MS Office Applications, including Outlook, Excel, and PowerPoint as well as the Google Suite\n\nPlease note: This job description does not list all the duties of the job. Employees may be asked by management to perform other duties. The employer has the right to revise this job description at any time.\n\nOUR VALUES\n\n• Creativity ~ We are always imagining, never imitating.\n\n• Integrity ~ We do the right thing.\n\n• Kindness ~ We value people and their ideas, so we act and speak with compassion.\n\n• Agility ~ We move with intention, flexibility, and speed to stay ahead.\n\n• Tenacity ~ We are insatiable. Our drive is relentless.\n\nWE OFFER\n\nThis internship is unpaid and for college credit only.\n\nKHAITE is an equal opportunity employer. We want to offer an inclusive environment of mutual respect where we welcome diversity and all our employees feel included, developed, and heard. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. KHAITE recruits and recognizes all types of talent and singularities.\n\nReasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. The employee is regularly required to sit; use hands to finger, handle, or feel and talk or hear. The employee is occasionally required to stand; walk; reach with hands and arms; climb or balance; stoop, kneel, crouch, or crawl; and taste or smell. The employee must occasionally lift and/or move up to 30 pounds. Specific vision abilities required by this job include close vision. The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this job.\n\nThis employer participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S. If E-Verify cannot confirm that you are authorized to work, this employer is required to give you written instructions and an opportunity to contact Department of Homeland Security (DHS) or Social Security Administration (SSA) so you can begin to resolve the issue before the employer can take any action against you, including terminating your employment. Employers can only use E-Verify once you have accepted a job offer and completed the Form I-9.",
-   "source": {
-    "key": "greenhouse:khaite",
-    "jobId": "5456798008"
-   },
-   "key": "khaite|pr internship spring 2027|Spring 2027",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://job-boards.greenhouse.io/khaite/jobs/5456798008"
-    }
-   ],
-   "sources": [
-    {
-     "key": "greenhouse:khaite",
-     "jobId": "5456798008"
-    }
-   ],
-   "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
-  },
-  {
    "id": "045w9my",
    "company": "Sotheby's",
    "title": "2027 Summer Intern Program (New York)",
@@ -2888,104 +2487,7 @@
     }
    ],
    "firstSeenAt": "2026-11-23T21:49:21.544Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
-  },
-  {
-   "id": "030rz8w",
-   "company": "Amorepacific US",
-   "title": "Laneige Brand Marketing Intern",
-   "industries": [
-    "Beauty"
-   ],
-   "roles": [
-    "Marketing",
-    "Brand Marketing"
-   ],
-   "term": "Year-round / co-op",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "",
-   "postedAt": "2026-09-08T18:53:53.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4158278009",
-   "postingUrl": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4158278009",
-   "pay": null,
-   "eligibility": [],
-   "employmentType": "",
-   "description": "Location - Hybrid NYC Only\n\nFull-time 3-6-month Internship. Must be completed with school\n\nJob Summary\n\nTo support the Laneige Brand Marketing Team across all functions, from product to consumer to trade, with a majority focus on trade marketing.\n\nPrincipal Accountabilities\n\nMarketing Support:\n\n• Assist with Go-To-Market (GTM) launch plans\n\n• Coordinate support from US teams for PR and social media initiatives\n\n• Competitive deep dives\n\n• Communication & Collaboration:\n\n• Maintain clear communication with cross-functional teams.\n\n• Coordinate agendas, take meeting notes and distribute updates to relevant stakeholders.\n\n• Calendar Management:\n\n• Update and manage marketing calendars.\n\n• Project Coordination:\n\n• Help with creative asset requests from brief to delivery across partners.\n\n• Track creative materials, including event collateral and EDU resources working cross functional teams.\n\n• Support the execution of sampling and promo activities.\n\n• Visual Merchandising Assistance:\n\n• Monitor international VMD timelines and requirements.\n\n• Maintain assortments\n\n• Submit invoices and track expenses\n\nKey Experience and Skills\n\n• Strong interest in Beauty Marketing\n\n• Previous intern experience in Marketing preferable\n\n• Currently studying (or graduated with) a Marketing-adjacent degree\n\n• Available for hybrid office work week\n\nAMOREPACIFIC, US, INC is an equal opportunity and Affirmative Action employer. We actively seek to maintain a diverse work force, and AMOREPACIFIC US, INC therefore recruits qualified applicants without regard to race, color, religion, gender, national origin, age, disability, or Vietnam veteran status.\nBase Salary Range\n$18 — $21 USD",
-   "source": {
-    "key": "greenhouse:amorepacificusinc",
-    "jobId": "4158278009"
-   },
-   "key": "amorepacific-us|laneige brand marketing intern|Year-round / co-op",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4158278009"
-    }
-   ],
-   "sources": [
-    {
-     "key": "greenhouse:amorepacificusinc",
-     "jobId": "4158278009"
-    }
-   ],
-   "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
-  },
-  {
-   "id": "0a657ia",
-   "company": "Amorepacific US",
-   "title": "Laneige PR Intern",
-   "industries": [
-    "Beauty"
-   ],
-   "roles": [
-    "Marketing"
-   ],
-   "term": "Term not stated",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "",
-   "postedAt": "2026-09-04T19:27:49.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4158316009",
-   "postingUrl": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4158316009",
-   "pay": null,
-   "eligibility": [],
-   "employmentType": "",
-   "description": "Job Summary\n\nLANEIGE US is seeking an Intern to support the PR & Experiential Marketing team across a wide range of exciting projects, including influencer marketing, mailers, events, brand partnerships, and more. This role is ideal for someone looking to gain hands-on experience in beauty PR and influencer marketing within a fast-growing, best-in-class skincare brand. The PR Intern will assist with day-to-day team operations while learning the fundamentals of public relations, creator partnerships, event coordination, and brand communications. We are looking for a highly organized, detail-oriented, and enthusiastic individual with a strong knowledge in beauty, influencers, social media, and pop culture.\n\nPrincipal Accountabilities\n\n• Support daily functions of the PR & Experiential Marketing team, including influencer campaigns, product mailers, gifting, and event coordination\n• Assist with organizing influencer and media lists, trackers, and databases (e.g., Traackr, Meltwater)\n• Help identify emerging creators and monitor social trends for potential partnership opportunities\n• Support logistics for influencer mailers, paid campaigns, and affiliate programs\n• Assist in PR event preparation, including invite tracking, guest list management, and on-site support (as needed)\n• Conduct research on competitors, industry trends, and media coverage\n• Support administrative tasks such as product orders, shipment tracking, and invoice processing\n• Help compile reports and recap documents for campaigns and events\n\nKey Experience and Skills\n\n• Currently pursuing or recently completed a Bachelor’s Degree in Public Relations, Communications, Marketing, or a related field\n• Previous internship experience in PR, influencer marketing, beauty, or a related field is a plus\n• Strong interest and passion for beauty, skincare, influencers, social media and pop culture\n• Ability to multitask and manage time effectively in a fast-paced environment\n• Highly organized with strong attention to detail; proactive, resourceful, and eager to learn\n• Excellent written and verbal communication skills\n• Comfortable working both collaboratively and independently\n• Basic knowledge of influencer management tools is a plus\n• Ability to support events locally in NYC / Tri-State Area (as-needed)\n\nAMOREPACIFIC, US, INC is an equal opportunity and Affirmative Action employer. We actively seek to maintain a diverse work force, and AMOREPACIFIC US, INC therefore recruits qualified applicants without regard to race, color, religion, gender, national origin, age, disability, or Vietnam veteran status.\n\nBase Salary Range\n$18 — $21 USD",
-   "source": {
-    "key": "greenhouse:amorepacificusinc",
-    "jobId": "4158316009"
-   },
-   "key": "amorepacific-us|laneige pr intern|Term not stated",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4158316009"
-    }
-   ],
-   "sources": [
-    {
-     "key": "greenhouse:amorepacificusinc",
-     "jobId": "4158316009"
-    }
-   ],
-   "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -3046,154 +2548,7 @@
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
-  },
-  {
-   "id": "0ogggd9",
-   "company": "Amorepacific US",
-   "title": "Trade Marketing Intern",
-   "industries": [
-    "Beauty"
-   ],
-   "roles": [
-    "Marketing"
-   ],
-   "term": "Term not stated",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "",
-   "postedAt": "2026-06-05T17:34:52.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4273273009",
-   "postingUrl": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4273273009",
-   "pay": null,
-   "eligibility": [
-    "A recent graduate or currently a rising Junior/Senior enrolled in an undergraduate program"
-   ],
-   "employmentType": "",
-   "description": "Job Summary\n\nAbout the Brand\n\nNature Meets Korean Skin Science\n\nRooted in the volcanic island of Jeju, Innisfree combines naturally resilient botanicals with advanced Korean skin science to create effective, gentle skincare. Guided by its Precise Nature Science™ philosophy, the brand transforms island-grown ingredients into innovative formulas that support skin’s natural strength and promote healthy-looking, radiant skin.\n\nIn the US, Innisfree is officially distributed through Sephora, Sephora at Kohl’s, Sephora Mexico, Amazon and Innisfree.com\n\nWe are seeking a motivated, retail‑experienced intern with a passion for skincare and beauty who thrives in structured, creative environments. This role will support trade marketing initiatives across Sephora, Sephora at Kohl’s, Sephora Mexico and digital channels, including PDP support, asset creation, launches, reporting, and merchandising programs such as GWPs and sampling. Ideal candidates are highly organized, strong communicators with solid Excel skills and an interest in both creative execution and data analysis. This internship offers hands‑on exposure to cross‑functional retail marketing and an opportunity to immerse yourself in the Korean beauty industry while making a meaningful impact.\n\nPrincipal Accountabilities\n\nThe candidate would be responsible for tasks such as:\n\n• Support scalable retail marketing efforts to increase brand awareness, drive traffic and increase sales\n\n• Assist with Sephora PDP support, including copy updates, asset uploads, audits, and ongoing maintenance.\n\n• Conduct weekly audits and regular store checks to ensure in‑store and online assets are accurately represented, optimized, and aligned with brand standards across channels.\n\n• Support asset briefs, assisting with creative briefs and coordinating assets for Sephora, Sephora Mexico, DTC, and Amazon.\n\n• Assist with NPF and launch execution support, including tracker updates, deadline tracking, and coordination with cross‑functional partners.\n\n• Support Sephora sampling and GWPs through order placement assistance, inventory tracking, and coordination with logistics and operations teams.\n\n• Help maintain key trackers and files, including launch calendars, assortment files, and reporting documents.\n\n• Support Visual Merchandising updates by assisting with assortment file delivery, artwork uploads, and deadline tracking.\n\n• Assist in compiling channel recaps, reporting, and performance summaries to support monthly and HQ marketing updates.\n\n• Collaborate cross‑functionally with creative, product marketing, consumer marketing, influencer, and social teams\n\n• Maintain trade closet inventory and support merchant gifting, comps, and event needs.\n\n• Support product ordering for the Trade team and assist with invoice submission tracking.\n\n• Maintain a pulse on beauty retail and trade marketing best practices, trends, and competitive activity.\n\n• Support ad hoc projects and initiatives as business needs evolve.\n\nKey Experience And Skills\n\nQualification and Experience\n\n• A recent graduate or currently a rising Junior/Senior enrolled in an undergraduate program\n\n• Currently pursuing or obtained a degree in Marketing, Business, or a related field\n\n• Must be NYC-based and able to commute to the NYC office in a hybrid schedule\n\n• Passion for skincare, and beauty industry\n\n• Creative thinker with a proactive approach to identifying trends and opportunities\n\n• Strong Excel skills for trackers and reporting\n\n• Strong PowerPoint skills for clear, polished recaps\n\nSkills & Personal Attributes\n\n• Resourceful, motivated go-getter\n\n• Respected team player\n\n• Innovative problem solver\n\n• Attentive to detail\n\n• Multi-functional and project management skills\n\n• Able to work under pressure and tight schedule\n\n• Adapt to changes and environment quickly\n\n• Thinks innovatively and delivers new ideas\n\n• Ability to work independently/be a self-starter\n\n• Energizes and enables others",
-   "source": {
-    "key": "greenhouse:amorepacificusinc",
-    "jobId": "4273273009"
-   },
-   "key": "amorepacific-us|trade marketing intern|Term not stated",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4273273009"
-    }
-   ],
-   "sources": [
-    {
-     "key": "greenhouse:amorepacificusinc",
-     "jobId": "4273273009"
-    }
-   ],
-   "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
-  },
-  {
-   "id": "0dp4o49",
-   "company": "Amorepacific US",
-   "title": "Innisfree Social Media Intern",
-   "industries": [
-    "Beauty"
-   ],
-   "roles": [
-    "Marketing",
-    "Social Media"
-   ],
-   "term": "Term not stated",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "",
-   "postedAt": "2026-05-15T19:01:34.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4250136009",
-   "postingUrl": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4250136009",
-   "pay": null,
-   "eligibility": [],
-   "employmentType": "",
-   "description": "Social Media Community & Content Intern (Innisfree - Amorepacific US)\n\nAmorepacific US is seeking a creative and organized Social Media Community & Content Intern to join our dynamic in-house team supporting innisfree, a fast-growing K-beauty brand. This is an exciting opportunity to work on impactful social media strategies, brand partnerships, content creation, and community engagement. You’ll gain hands-on experience at the forefront of the beauty industry while contributing to a global brand that has been driving innovation for over 75 years.\n\nKey Responsibilities:\n\nContent Creation & Campaign Support:\n\n· Assist in brainstorming and creating unique, organic content for TikTok, Instagram Reels, and other priority platforms.\n\n· Develop creative concepts for content series and social-first campaigns with the social team.\n\n· Help design social assets using Canva for Instagram Stories, Reels, & Carousels.\n\n· Shoot and edit video content for social media, speaking to camera when needed.\n\nSocial Media Community Management:\n\n· Monitor and engage across all social touchpoints by liking and responding to comments, DMs, and tagged content, including ongoing review of recent and boosted posts\n\n· Proactively drive conversation by participating in relevant cultural moments, trends, and comment threads while authentically integrating the brand\n\n· Engage with creators, influencers, partners, and key retailers (e.g., Sephora, Sephora Squad) to strengthen brand visibility and relationships\n\n· Support community building by recognizing meaningful creator and audience milestones and high-impact content opportunities\n\n· Curate and obtain usage rights for user-generated content (UGC) to amplify brand storytelling.\n\n· Monitor social trends and pop culture moments to identify opportunities for dynamic brand content.\n\nReporting & Insights:\n\n· Pull weekly social media performance reports using Dash Hudson, identifying actionable insights.\n\n· Analyze campaign metrics to inform future content strategies and provide leadership with data-driven recommendations.\n\nLogistical & Organizational:\n\n· Manage closet inventory, including organization, tracking, and upkeep\n\n· Coordinate and fulfill creator product orders\n\n· Provide daily operational and administrative support as needed\n\nKey Qualifications:\n\n· Bachelor’s Degree (or pursuing one) in Communications, Marketing, or a related field.\n\n· 1-2 years of experience in social media, content creation, public relations, or marketing (beauty or lifestyle experience preferred).\n\n· Proficiency in Canva and video editing tools. Comfortable in front of the camera.\n\n· Strong understanding of the beauty industry and social media trends.\n\n· Excellent copywriting, organizational, and communication skills.\n\n· Ability to manage multiple tasks, meet deadlines, and thrive in a fast-paced environment.\n\n· Hands-on, collaborative team player with a positive attitude and “roll-up-your-sleeves” mentality.\n\n· Must be passionate about beauty and working in social media\n\n· This role offers a chance to gain real-world experience in social media strategy, providing the perfect foundation for a career in beauty and communications.\n\nOPTIONAL: Please provide a creative portfolio or examples of previous work\n\nAMOREPACIFIC, US, INC is an equal opportunity and Affirmative Action employer. We actively seek to maintain a diverse work force, and AMOREPACIFIC US, INC therefore recruits qualified applicants without regard to race, color, religion, gender, national origin, age, disability, or Vietnam veteran status.",
-   "source": {
-    "key": "greenhouse:amorepacificusinc",
-    "jobId": "4250136009"
-   },
-   "key": "amorepacific-us|innisfree social media intern|Term not stated",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4250136009"
-    }
-   ],
-   "sources": [
-    {
-     "key": "greenhouse:amorepacificusinc",
-     "jobId": "4250136009"
-    }
-   ],
-   "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
-  },
-  {
-   "id": "0ulcx9o",
-   "company": "Amorepacific US",
-   "title": "Amazon Content Operations Intern",
-   "industries": [
-    "Beauty"
-   ],
-   "roles": [
-    "Marketing"
-   ],
-   "term": "Term not stated",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "",
-   "postedAt": "2026-04-14T16:42:28.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4158338009",
-   "postingUrl": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4158338009",
-   "pay": null,
-   "eligibility": [],
-   "employmentType": "",
-   "description": "NYC - Hybrid Only\n\nJob Summary\n\nThe Amazon Content Operations Intern will support the end‑to‑end management, optimization, and execution of digital content across Amazon product detail pages (PDPs), A+ Content modules, Amazon media placements and Brand Stores for Amorepacific brands. This role is designed for recent graduates and early-career professionals looking to build expertise in eCommerce content strategy, digital merchandising, and customer experience optimization. Working closely with the Content Operations Manager and cross-functional business partners, the intern will take responsibility for managing content workflows, supporting new product launches, optimizing content performance through data and customer insights, and delivering high-quality customer experiences across Amazon. Successful candidates will have the opportunity to gain hands-on ownership of high-impact projects.\n\nPrinciple Accountabilities\n\n• Assist in day-to-day content operations to ensure accuracy, consistency, and timely updates across Amazon brand assets.\n\n• Manage the upload, publication, and maintenance of PDP imagery, A+ Content modules, media placements, and\n\n• Brand Store assets to support new product launches and ongoing optimization efforts.\n\n• Ensure content aligns with brand guidelines, Amazon policies, and customer experience best practices.\n\n• Partner with the Amazon Content Operations Manager to develop creative briefs and content recommendations for PDP, A+ Content, and Brand Store enhancements.\n\n• Conduct quality assurance audits ahead of seasonal moments, product launches, and promotional events to ensure all content meets brand and platform standards.\n\n• Coordinate with content, marketing, account management, and agency partners to track project timelines, approvals, and deliverables.\n\n• Participate in cross-functional meetings with content, marketing, and account management teams to learn and better workflow processes.\n\n• Analyze SEO performance data and keyword trends using Vendor Central and other tools to inform content optimization strategies and improve product discoverability.\n\n• Evaluate customer reviews, search behavior, and feedback trends to identify opportunities to enhance product content, answer customer questions, and improve conversion.\n\n• Prepare insights, recommendations, and performance summaries for cross-functional stakeholders, helping drive data-informed content decisions.\n\nKey Experience and Skills\n\n• Bachelor's degree in Marketing, Business, Communications, Digital Marketing, Merchandising, or a related field\n\n• Strong interest in eCommerce, digital marketing, content strategy, or retail media.\n\n• Previous internship experience is a plus but not a must\n\n• Exceptional attention to detail with the ability to manage multiple priorities and deadlines.\n\n• Excellent written and verbal communication skills.\n\n• Experience working collaboratively in team environments, including academic, internship, or extracurricular settings.\n\nAMOREPACIFIC, US, INC is an equal opportunity and Affirmative Action employer. We actively seek to maintain a diverse work force, and AMOREPACIFIC US, INC therefore recruits qualified applicants without regard to race, color, religion, gender, national origin, age, disability, or Vietnam veteran status.\nBase Salary Range\n$18 — $21 USD",
-   "source": {
-    "key": "greenhouse:amorepacificusinc",
-    "jobId": "4158338009"
-   },
-   "key": "amorepacific-us|amazon content operations intern|Term not stated",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://job-boards.greenhouse.io/amorepacificusinc/jobs/4158338009"
-    }
-   ],
-   "sources": [
-    {
-     "key": "greenhouse:amorepacificusinc",
-     "jobId": "4158338009"
-    }
-   ],
-   "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
+   "lastSeenAt": "2026-12-03T13:55:27.027Z",
    "status": "active",
    "closedAt": null
   },
@@ -3246,104 +2601,6 @@
    "lastSeenAt": "2026-11-30T13:09:33.237Z",
    "status": "closed",
    "closedAt": "2026-12-01T14:00:33.659Z"
-  },
-  {
-   "id": "0sssszn",
-   "company": "Power Digital",
-   "title": "Public Relations Intern, Spring 2027",
-   "industries": [
-    "Agencies"
-   ],
-   "roles": [
-    "Marketing"
-   ],
-   "term": "Spring 2027",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "",
-   "postedAt": "2024-04-10T16:21:15.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/4345830007",
-   "postingUrl": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/4345830007",
-   "pay": null,
-   "eligibility": [
-    "Compensation : College credit [MUST be enrolled in college course]"
-   ],
-   "employmentType": "Internship",
-   "description": "Who We Are:\n\nPower Digital is an AI-Native Growth Firm built at the intersection of world-class talent and proprietary technology. We help leading and emerging brands grow by combining deep vertical expertise, strategic thinking, and enterprise intelligence to drive measurable business outcomes.\n\nFor more than a decade, we have built our business around one belief: the best technology makes great people better. Our teams of strategists, creatives, analysts, and technologists use Omega, our AI operating system, to surface opportunities faster, investigate what is driving performance, and execute approved work with greater speed and precision. Behind Omega is Iris, our proprietary intelligence layer, built on years of real performance data, strategic frameworks, testing, and learnings from across our client portfolio. AI expands the capacity of our people to think, create, solve harder problems, and make better decisions. Human judgment, creativity, and accountability remain central to how we work.\n\nAs a people-first firm, we value diversity in backgrounds and experiences. We strongly believe our people and culture are key to our success. We partner closely with our clients as an extension of their teams, working across strategy, execution, and measurement to identify what is truly blocking growth and determine what to do next. Our culture is built on people who are curious, ambitious, accountable, and committed to delivering meaningful results for our clients and for one another.\n\nAt Power Digital, we believe the future belongs to teams that combine the best talent with the best technology. We are building that future today.\n\n*This is a remote opportunity open to current college students enrolling in an internship course for college credit in NYC\n\nPosition Title: Public Relations Intern, NYC Office Hybrid Internship\n\nInternship Term : Spring 2027\n\nCompensation : College credit [MUST be enrolled in college course]\n\nDesired Fields of Study: Public Relations, Communications, Journalism, or related fields\n\nHours Desired: 15-20/week ( We are looking for the NYC intern to come to office 2 days per week)\n\nA day in the life:\n\n• As a Public Relations Intern at Power Digital's NYC office, you'll assist in sample coordination, beauty closet organization, client status updates, media tracking, and coverage reporting. This hybrid internship requires previous PR or influencer relations experience, strong attention to detail, and excellent organizational skills. You'll work two days per week in the office, contributing to media and influencer lists, and social media monitoring for clients\n\nResponsibilities:\n\n• Coordinate sample sends out of the NYC office\n\n• Organize the beauty closet for product send outs/mailers\n\n• Create labels for various product sendouts for clients\n\n• Keep client status grids up to date\n\n• Media tracking and clipping, as well as updating client coverage books\n\n• Monitor press coverage for different clients as well as flagging competitor coverage\n\n• Assist with coverage PA’s/SMA’s and monthly reports\n\n• Update and maintain media and influencer lists for clients\n\n• Flag any media coverage on social media for clients\n\nRole Requirements:\n\n• Previous internship and/or professional experience (PR and/or Influencer specific experience is a plus!)\n\n• Understanding of media relations and the PR industry\n\n• Extreme attention to detail\n\n• Inherently organized and able to juggle multiple projects flawlessly\n\n• Proactive and team-oriented\n\n• Positive, can-do attitude\n\n• An eagerness to learn and develop overall communications skills\n\n• Familiarity with PR processes\n\n• Exceptional communication skills\n\n• Sound understanding of AP Style and GSP in writing\n\n• Strong writing skills\n\nBenefits & Perks:\n\n• Monthly & quarterly team bonding activities\n\n• Fun, savvy, and hard-working team(s)\n\n• Full-remote flexibility\n\nPower Digital’s people and culture are at the core of our success, which is why diversity in our team’s backgrounds and experiences are paramount. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, and backgrounds, who strive to make an impact inside and outside of the workplace. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employees' points of view are key to our success, and inclusion is everyone's responsibility.\n\nPlease be aware of fictitious job openings, consulting engagements, solicitations, or employment offers from suspicious sources. These engagements may be an attempt to obtain private information, or to induce you to pay a fee for services related to recruitment or training. Power Digital does NOT charge any application, processing, or training fee at any stage of the recruitment or hiring process. All genuine job openings will be posted on our careers page at https://powerdigitalmarketing.com/company/careers/ . If you have any doubts about the authenticity of any messaging behalf of Power Digital, please send us an email at recruiting@powerdigital.com before taking any further action in relation to the correspondence.\nWhat is the employment type for this position?: Internship",
-   "source": {
-    "key": "greenhouse:powerdigitalmarketing",
-    "jobId": "4345830007"
-   },
-   "key": "power-digital|public relations intern spring 2027|Spring 2027",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/4345830007"
-    }
-   ],
-   "sources": [
-    {
-     "key": "greenhouse:powerdigitalmarketing",
-     "jobId": "4345830007"
-    }
-   ],
-   "firstSeenAt": "2026-11-23T21:47:40.592Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
-  },
-  {
-   "id": "0gd8sfg",
-   "company": "CASE Agency",
-   "title": "Intern, Strategy & Account Management",
-   "industries": [
-    "Agencies"
-   ],
-   "roles": [
-    "Sales"
-   ],
-   "term": "Term not stated",
-   "termInferred": false,
-   "locations": [
-    "New York, NY"
-   ],
-   "regions": [
-    "nyc"
-   ],
-   "workplace": "",
-   "postedAt": "2023-06-16T15:54:22.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/caseagency/jobs/4025146007",
-   "postingUrl": "https://job-boards.greenhouse.io/caseagency/jobs/4025146007",
-   "pay": null,
-   "eligibility": [],
-   "employmentType": "",
-   "description": "CASE is looking for a motivated, curious and detail-oriented intern to support strategy and account management teams with consumer, category and cultural research for our clients. In this internship you will build your resume while gaining first-hand knowledge of insight gathering, brand development, and strategic frameworks.\n\nAs a CASE intern, you will:\n\n· Work collaboratively with CASE teams to help clients discover their unique value propositions and define differentiated brand platforms.\n\n· Engage in internal briefings to gain a comprehensive understanding of project objectives and ensure effective alignment with the clients goals.\n\n· Conduct research and identify insights at the intersection of consumer, company, competition.\n\n· Keep pace with industry and platform trends to gain a thorough understanding of the beauty, wellness, and lifestyle industries.\n\n· Prepare clear, well-organized discovery decks that synthesize findings and insights\n\n· Streamline research and insights to create clear and compelling recommendations across brand, social, digital, and packaging strategies; help build strategic narratives and inform brand storytelling.\n\n· Attend client meetings and assist in presenting findings when possible.\n\n· Support the Account Management Teams by participating in internal reviews; helping facilitate the process of routing deliverables for client approval\n\nDESIRED QUALIFICATIONS\n\n· Pursuing a BA/BS degree; previous internship experience in a creative\n\nenvironment (advertising agency or design firm) preferred.\n\n· Dynamic, positive and solution-oriented with a talent for building relationships.\n\n· Obsessed with the beauty/haircare/fashion industries, with a desire to always know what’s new and next.\n\n· Highly-organized and detail-oriented, with excellent oral and written communication skills.\n\n· Ability to successfully manage multiple priorities and projects in a fast-paced environment.\n\n· Fluent in presentation software (Keynote, PowerPoint or Google slides).\n\n· Experience with common research platforms (Mintel, Simmons or similar).\n\n· Familiarity with common web analytics tools (Hootsuite, Sprout, Google Analytics or similar) preferred.\n\n· U.S. citizen or authorized to live and work in the U.S.\n\nDETAILS\n\n· Location: NYC\n\n· Duration: Approximately 10 - 14 weeks\n\n· Hours: Full-time (40 hours per week)\n\n· Compensation: CASE interns are paid hourly and are not eligible for benefits\nNew York Pay\n$16 — $17 USD\n\nABOUT CASE\n\nWe are an integrated branding agency with a talented, highly-collaborative (and really nice) 40-person team that combines WFH with IRL 3 days per week in a beautiful, light-filled office in Soho, NYC or our satellite co-working space in Hollywood, CA. Since 2004, we’ve partnered strategically with global companies like The Shiseido Group, The Estée Lauder Companies, and e.l.f. Beauty, as well as social-first start-ups like OUAI, Summer Fridays, and Keys Soulcare to define and articulate their brands, and engage consumers around the world. Learn more at caseagency.com",
-   "source": {
-    "key": "greenhouse:caseagency",
-    "jobId": "4025146007"
-   },
-   "key": "case-agency|intern strategy & account management|Term not stated",
-   "applyLinks": [
-    {
-     "label": "New York, NY",
-     "url": "https://job-boards.greenhouse.io/caseagency/jobs/4025146007"
-    }
-   ],
-   "sources": [
-    {
-     "key": "greenhouse:caseagency",
-     "jobId": "4025146007"
-    }
-   ],
-   "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-03T13:51:06.915Z",
-   "status": "active",
-   "closedAt": null
   }
  ]
 }

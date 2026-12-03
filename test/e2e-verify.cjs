@@ -80,11 +80,11 @@ function fixture(live) {
   await page.fill('#search', '');
   await page.waitForTimeout(300);
 
-  // Term filter
-  await page.selectOption('#termFilter', 'Summer 2027');
-  assert.equal(await page.locator('.card').count(), active.filter(l => l.term === 'Summer 2027').length);
-  ok(`Term filter "Summer 2027" → ${active.filter(l => l.term === 'Summer 2027').length} listings`);
-  await page.selectOption('#termFilter', '');
+  // Only Summer 2027 is shown, so the term picker is hidden
+  assert.ok(active.every(l => l.term === 'Summer 2027'), 'every listing is Summer 2027');
+  assert.equal(await page.locator('#termFilter').isVisible(), false);
+  assert.match(await page.locator('#dek').innerText(), /Summer 2027/);
+  ok(`All ${active.length} listings are Summer 2027 (term picker hidden)`);
 
   // Apply link opens the real posting (Greenhouse-hosted one)
   const ghIdx = active.findIndex(l => /job-boards\.greenhouse\.io/.test(l.applyUrl));

@@ -39,8 +39,9 @@ test('refresh: merge, persist, close, and survive outages', async () => {
       gh(3, 'Software Engineering Intern', 'New York, NY'),               // not a marketing role
       gh(4, 'Marketing Intern', 'Remote - US'),                           // fully remote
       gh(5, 'Senior Brand Manager', 'New York, NY'),                      // not an internship
+      gh(6, 'Marketing Intern - Spring 2027', 'New York, NY'),            // not Summer 2027
     ] },
-    lever: [{ id: 'a', text: 'Social Media Intern', categories: { location: 'Philadelphia, PA', commitment: 'Intern' }, workplaceType: 'hybrid', hostedUrl: 'https://jobs.lever.co/studio/a', applyUrl: 'https://jobs.lever.co/studio/a/apply', descriptionPlain: 'Create TikTok and Instagram content.', createdAt: Date.parse('2026-11-12T00:00:00Z') }],
+    lever: [{ id: 'a', text: 'Social Media Intern', categories: { location: 'Philadelphia, PA', commitment: 'Intern' }, workplaceType: 'hybrid', hostedUrl: 'https://jobs.lever.co/studio/a', applyUrl: 'https://jobs.lever.co/studio/a/apply', descriptionPlain: 'Summer 2027 internship. Create TikTok and Instagram content.', createdAt: Date.parse('2026-11-12T00:00:00Z') }],
   };
   let out = await run('2026-11-23T13:05:00Z');
   assert.equal(out.listings.length, 2);

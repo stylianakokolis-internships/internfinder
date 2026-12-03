@@ -9,6 +9,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { EMPLOYERS, INDUSTRY_FILTERS } from '../config/employers.mjs';
 import { ALLOWED_REGIONS } from '../config/locations.mjs';
+import { TARGET_TERMS } from '../config/terms.mjs';
 import { fetchEmployer, pool } from './lib/sources/index.mjs';
 import { internshipCheck, classifyRoles, detectTerm, extractPay, extractEligibility, ROLE_SECTIONS } from './lib/classify.mjs';
 import { evaluateLocations } from './lib/location.mjs';
@@ -23,7 +24,7 @@ const DESCRIPTION_CHARS = 6000; // enough of the posting for tailored cover lett
 const sourceKey = emp => `${emp.ats}:${emp.board}`;
 
 /** Turn one raw job into a candidate listing, or return the reason it was skipped. */
-export function qualify(job, emp) {
+export function qualify(job, emp, targetTerms = TARGET_TERMS) {
   const check = internshipCheck(job);
   if (!check.ok) return { skip: check.reason };
   const loc = evaluateLocations(job.locations, job.workplaceType);
@@ -31,6 +32,7 @@ export function qualify(job, emp) {
   const roles = classifyRoles({ ...job, company: emp.name });
   if (!roles.length) return { skip: 'not a marketing / social / brand / sales role' };
   const { term, inferred } = detectTerm(job);
+  if (targetTerms?.length && !targetTerms.includes(term)) return { skip: `term is ${term}, not ${targetTerms.join(' / ')}` };
   return {
     candidate: {
       company: emp.name,
@@ -94,7 +96,7 @@ function parseArgs() {
   return { only: only ? only.slice(7).split(',').map(s => s.trim().toLowerCase()) : null };
 }
 
-export async function main({ only = parseArgs().only, employerList = EMPLOYERS, dataFile = DATA_FILE, reportFile = REPORT_FILE, now = () => new Date(), quiet = false } = {}) {
+export async function main({ only = parseArgs().only, employerList = EMPLOYERS, targetTerms = TARGET_TERMS, dataFile = DATA_FILE, reportFile = REPORT_FILE, now = () => new Date(), quiet = false } = {}) {
   const log = quiet ? () => {} : console.log;
   const warn = quiet ? () => {} : console.warn;
   const startedAt = now().toISOString();
@@ -138,7 +140,7 @@ export async function main({ only = parseArgs().only, employerList = EMPLOYERS, 
     const cands = [];
     for (const job of raw) {
       if (job.closed) continue;
-      const q = qualify(job, emp);
+      const q = qualify(job, emp, targetTerms);
       if (q.candidate) cands.push(q.candidate);
       else if (/\b(intern|interns|internships?)\b/i.test(job.title)) (skipped[q.skip] ||= []).push(`${job.title} — ${JSON.stringify(job.locations).slice(0, 80)}`);
     }
@@ -207,6 +209,7 @@ export async function main({ only = parseArgs().only, employerList = EMPLOYERS, 
       roleSections: ROLE_SECTIONS,
       industryFilters: INDUSTRY_FILTERS,
       regions: ALLOWED_REGIONS.map(r => ({ id: r.id, label: r.label })),
+      targetTerms,
     },
     sources,
     listings: sorted,

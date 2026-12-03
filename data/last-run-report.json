@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-03T13:51:06.915Z",
+ "startedAt": "2026-12-03T13:55:27.027Z",
  "employers": [
   {
    "employer": "Glossier",
@@ -66,14 +66,14 @@
    "key": "greenhouse:amorepacificusinc",
    "ok": true,
    "jobsOnBoard": 36,
-   "matched": [
-    "Amazon Content Operations Intern",
-    "Innisfree Social Media Intern",
-    "Laneige Brand Marketing Intern",
-    "Laneige PR Intern",
-    "Trade Marketing Intern"
-   ],
+   "matched": [],
    "skippedInternships": {
+    "term is Term not stated, not Summer 2027": [
+     "Amazon Content Operations Intern — [\"New York, NY\"]",
+     "Innisfree Social Media Intern — [\"New York\"]",
+     "Laneige PR Intern — [\"New York, NY\"]",
+     "Trade Marketing Intern — [\"New York, NY\"]"
+    ],
     "outside allowed locations or unverifiable": [
      "Global Marketing & Social Intelligence Intern, LA HQ — [\"Los Angeles \"]"
     ],
@@ -81,6 +81,9 @@
      "Human Resources Administrative Intern — [\"New York, NY\"]",
      "Talent Acquisition Intern — [\"New York, NY\"]",
      "Talent Acquisition Intern — [\"New York, NY \"]"
+    ],
+    "term is Year-round / co-op, not Summer 2027": [
+     "Laneige Brand Marketing Intern — [\"New York, NY\"]"
     ]
    }
   },
@@ -228,13 +231,14 @@
    "key": "lever:hypebeast",
    "ok": true,
    "jobsOnBoard": 20,
-   "matched": [
-    "Social Intern"
-   ],
+   "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
      "Creative Intern — [\"Shenzhen\"]",
      "Creative Intern — [\"Hong Kong\"]"
+    ],
+    "term is Term not stated, not Summer 2027": [
+     "Social Intern — [\"New York\"]"
     ]
    }
   },
@@ -259,11 +263,12 @@
    "key": "greenhouse:khaite",
    "ok": true,
    "jobsOnBoard": 18,
-   "matched": [
-    "Digital Intern, Spring 2027",
-    "PR Internship (Spring 2027)"
-   ],
+   "matched": [],
    "skippedInternships": {
+    "term is Spring 2027, not Summer 2027": [
+     "Digital Intern, Spring 2027 — [\"New York, NY\"]",
+     "PR Internship (Spring 2027) — [\"New York, NY\"]"
+    ],
     "not a marketing / social / brand / sales role": [
      "Events & Experiences Intern, Spring 2027 — [\"New York, NY\"]",
      "Technical Design, Product Development, RTW Internship, Spring 2027 — [\"New York, NY\"]",
@@ -823,7 +828,7 @@
    "employer": "Monks",
    "key": "greenhouse:monks",
    "ok": true,
-   "jobsOnBoard": 311,
+   "jobsOnBoard": 310,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1013,9 +1018,7 @@
    "key": "greenhouse:powerdigitalmarketing",
    "ok": true,
    "jobsOnBoard": 212,
-   "matched": [
-    "Public Relations Intern, Spring 2027"
-   ],
+   "matched": [],
    "skippedInternships": {
     "fully remote": [
      "Analytics Reporting Intern — [\"Remote - Colombia\"]",
@@ -1036,6 +1039,9 @@
      "Public Relations Intern, Spring 2027 — [\"Remote - United States\"]",
      "Sales Development Representative Internship, Spring 2027 — [\"Remote - United States\"]",
      "Social Commerce Intern, Spring 2027 — [\"Remote - United States\"]"
+    ],
+    "term is Spring 2027, not Summer 2027": [
+     "Public Relations Intern, Spring 2027 — [\"New York, New York, United States\"]"
     ]
    }
   },
@@ -1102,13 +1108,14 @@
    "key": "greenhouse:caseagency",
    "ok": true,
    "jobsOnBoard": 4,
-   "matched": [
-    "Intern, Strategy & Account Management"
-   ],
+   "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
      "Intern, Digital Design — [\"New York, New York, United States\"]",
      "Intern, Graphic / Packaging Design — [\"New York, New York, United States\"]"
+    ],
+    "term is Term not stated, not Summer 2027": [
+     "Intern, Strategy & Account Management — [\"New York, New York, United States\"]"
     ]
    }
   },
@@ -1117,10 +1124,11 @@
    "key": "greenhouse:matteprojects",
    "ok": true,
    "jobsOnBoard": 11,
-   "matched": [
-    "Creative Content Intern - Winter/Spring 2027 (On-Site)"
-   ],
+   "matched": [],
    "skippedInternships": {
+    "term is Spring 2027, not Summer 2027": [
+     "Creative Content Intern - Winter/Spring 2027 (On-Site) — [\"New York, New York\"]"
+    ],
     "not a marketing / social / brand / sales role": [
      "Experiential Design Intern - Winter/Spring 2027 (On-Site) — [\"New York, New York\"]",
      "Experiential Production Intern - Winter/Spring 2027 (On-Site) — [\"New York, New York\"]",
@@ -1141,7 +1149,7 @@
    "employer": "NBCUniversal",
    "key": "smartrecruiters:NBCUniversal3",
    "ok": true,
-   "jobsOnBoard": 540,
+   "jobsOnBoard": 538,
    "matched": [
     "NBC Local Production, Editorial, and Marketing News Internships – Summer 2027",
     "Advertising & Partnerships: Ad Products Internships – Summer 2027",
@@ -1260,8 +1268,6 @@
      "Post Production Intern — [{\"city\":\"London\",\"remote\":false,\"hybrid\":true,\"text\":\"London, , United Kingdom\"",
      "Production & Operations Intern — [{\"city\":\"London\",\"remote\":false,\"hybrid\":true,\"text\":\"London, , United Kingdom\"",
      "Key Account Management Intern — [{\"city\":\"London\",\"remote\":false,\"hybrid\":true,\"text\":\"London, , United Kingdom\"",
-     "IT Workplace Operations Intern — [{\"city\":\"London\",\"remote\":false,\"hybrid\":false,\"text\":\"London, , United Kingdom",
-     "Film Strategy Intern — [{\"city\":\"London\",\"remote\":false,\"hybrid\":true,\"text\":\"London, , United Kingdom\"",
      "Film Services Intern — [{\"city\":\"London\",\"remote\":false,\"hybrid\":true,\"text\":\"London, , United Kingdom\"",
      "Facilities & Operations Intern — [{\"city\":\"London\",\"remote\":false,\"hybrid\":false,\"text\":\"London, , United Kingdom",
      "Distribution Intern — [{\"city\":\"London\",\"remote\":false,\"hybrid\":true,\"text\":\"London, , United Kingdom\"",
@@ -1321,9 +1327,7 @@
    "key": "greenhouse:insider",
    "ok": true,
    "jobsOnBoard": 5,
-   "matched": [
-    "Audience Fellowship (January 2027)"
-   ],
+   "matched": [],
    "skippedInternships": {}
   },
   {
@@ -1682,17 +1686,19 @@
    "ok": true,
    "jobsOnBoard": 10,
    "matched": [
-    "Content Production Internship - Spring 2027",
     "Content Production Internship - Summer 2027",
-    "Content Research Intern- Spring 2027",
     "Content Research Intern- Summer 2027",
-    "E-commerce Strategy Internship- Spring 2027",
     "Social Graphics Internship- Summer 2027"
    ],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
      "Business Intelligence Intern - Spring 2027 — [\"New York, New York, United States\"]",
      "Business Intelligence Intern - Summer 2027 — [\"New York, New York, United States\"]"
+    ],
+    "term is Spring 2027, not Summer 2027": [
+     "Content Production Internship - Spring 2027 — [\"New York, New York, United States\"]",
+     "Content Research Intern- Spring 2027 — [\"New York, New York, United States\"]",
+     "E-commerce Strategy Internship- Spring 2027 — [\"New York, New York, United States\"]"
     ]
    }
   },
@@ -2235,5 +2241,5 @@
    }
   }
  ],
- "finishedAt": "2026-12-03T13:51:26.589Z"
+ "finishedAt": "2026-12-03T13:55:43.854Z"
 }
