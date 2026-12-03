@@ -11,6 +11,11 @@
     "refresh": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 node scripts/refresh.mjs",
     "serve": "node scripts/serve.mjs",
     "test": "node --test test/*.test.mjs",
-    "verify": "node test/e2e-verify.cjs"
+    "verify": "node test/e2e-verify.cjs",
+    "build:sdk": "esbuild tools/anthropic-entry.mjs --bundle --format=esm --platform=browser --minify --legal-comments=eof --outfile=site/vendor/anthropic-sdk.js"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "1.11.0",
+    "esbuild": "0.28.2"
   }
 }

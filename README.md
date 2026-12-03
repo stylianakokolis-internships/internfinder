@@ -48,6 +48,27 @@ API keys are needed.
 `data/last-run-report.json` lists what each board returned and why internships were skipped,
 which helps when tuning the rules.
 
+## Cover letters (private)
+
+Each listing has a **Cover letter** tab. Click **Write my cover letter** and Claude reads that posting
+and your resume, then writes a letter for that company and role. You can edit it on the page,
+ask for changes ("shorter", "mention my campus job"), copy it, download it as .txt, or print / save it as a PDF.
+
+One-time setup: click **Set up cover letters** at the top and fill in:
+
+- your name, city, phone and email (used for the letter header)
+- your resume (paste the text, or upload a PDF), plus anything else you want highlighted
+- a Claude API key from [console.anthropic.com](https://console.anthropic.com/settings/keys)
+  (add a few dollars under Billing; each letter costs about 5–10¢, and the page shows the cost)
+
+**Privacy:** the site and this repo are public, so none of this is stored there. Your profile, resume,
+API key and letters are saved only in your browser (localStorage) and are sent only to Claude's API
+when you click the button. Export/import (footer) copies letters and your profile to another device,
+but never the API key. Use **Delete profile & key** to remove them from a browser.
+
+The browser build of the Anthropic SDK lives in `site/vendor/anthropic-sdk.js`. To rebuild it after
+updating the package: `npm install && npm run build:sdk`.
+
 ## Change things
 
 | To change… | Edit |

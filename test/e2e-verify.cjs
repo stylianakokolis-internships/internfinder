@@ -54,8 +54,8 @@ function fixture(live) {
   // Each card has title, company, location, tags, date, apply link
   for (const [i, l] of active.entries()) {
     const card = page.locator('.card').nth(i);
-    assert.equal(await card.locator('.title').innerText(), l.title);
-    assert.equal(await card.locator('.company').innerText(), l.company);
+    assert.equal(await card.locator('.title').textContent(), l.title);
+    assert.equal(await card.locator('.company').textContent(), l.company);
     const href = await card.locator('a.apply').getAttribute('href');
     assert.equal(href, new URL(l.applyUrl).href);
     assert.equal(await card.locator('a.apply').getAttribute('target'), '_blank');
@@ -147,7 +147,7 @@ function fixture(live) {
   assert.deepEqual(opts, ['All locations', 'New York City', 'Philadelphia, PA', 'New Jersey']);
   for (const [val, company] of [['nyc', 'Fixture NYC Co'], ['nj', 'Fixture NJ Co'], ['philadelphia', 'Fixture Philly Co']]) {
     await page.selectOption('#locationFilter', val);
-    const companies = await page.locator('.card .company').allInnerTexts();
+    const companies = await page.locator('.card .company').allTextContents();
     assert.deepEqual(companies, [company]);
   }
   ok('Location filter shows only New York City / New Jersey / Philadelphia listings respectively');
@@ -164,6 +164,116 @@ function fixture(live) {
   assert.deepEqual(errors, []);
   ok('No JavaScript errors');
   await ctx.close();
+
+  // ── Cover letters (Claude API mocked: no real calls, no key needed) ───────
+  {
+    const c = await browser.newContext({ viewport: { width: 1280, height: 900 }, acceptDownloads: true });
+    const pg = await c.newPage();
+    const errs = [];
+    pg.on('pageerror', e => errs.push(e.message));
+    const seen = [];
+    let mode = 'ok';
+    const LETTER = 'Dear Hiring Team,\n\nTest paragraph one about the posting.\n\nTest paragraph two.\n\nSincerely,\nTest Student';
+    const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': 'POST, OPTIONS' };
+    await pg.route('https://api.anthropic.com/**', async route => {
+      const req = route.request();
+      if (req.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: cors });
+      seen.push({ headers: await req.allHeaders(), body: req.postDataJSON() });
+      if (mode === 'badkey') return route.fulfill({ status: 401, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ type: 'error', error: { type: 'authentication_error', message: 'invalid x-api-key' } }) });
+      const ev = (type, data) => `event: ${type}\ndata: ${JSON.stringify({ type, ...data })}\n\n`;
+      const chunks = LETTER.match(/[\s\S]{1,20}/g);
+      const body = [
+        ev('message_start', { message: { id: 'msg_test', type: 'message', role: 'assistant', model: 'claude-opus-5-5', content: [], stop_reason: null, stop_sequence: null, usage: { input_tokens: 3000, output_tokens: 1, cache_creation_input_tokens: 0, cache_read_input_tokens: 0 } } }),
+        ev('content_block_start', { index: 0, content_block: { type: 'text', text: '' } }),
+        ...chunks.map(t => ev('content_block_delta', { index: 0, delta: { type: 'text_delta', text: t } })),
+        ev('content_block_stop', { index: 0 }),
+        ev('message_delta', { delta: { stop_reason: 'end_turn', stop_sequence: null }, usage: { output_tokens: 1500 } }),
+        ev('message_stop', {}),
+      ].join('');
+      return route.fulfill({ status: 200, headers: { ...cors, 'content-type': 'text/event-stream' }, body });
+    });
+    await pg.goto(BASE);
+    await pg.waitForSelector('.card');
+    const first = pg.locator('.card').first();
+    const firstTitle = await first.locator('.title').textContent();
+    const firstCompany = await first.locator('.company').textContent();
+
+    await first.locator('.card-tab[data-panel="letter"]').click();
+    assert.match(await first.locator('.panel-letter').innerText(), /My profile/);
+    ok('Cover letter tab asks for a profile before anything is sent');
+
+    await first.locator('.panel-letter button.primary').click();
+    await pg.fill('#profileForm [name=name]', 'Test Student');
+    await pg.fill('#profileForm [name=location]', 'Testville, NJ');
+    await pg.fill('#profileForm [name=phone]', '5555550123');
+    await pg.fill('#profileForm [name=email]', 'student@example.com');
+    await pg.fill('#profileForm [name=school]', 'Test University, Marketing, 2028');
+    await pg.fill('#profileForm [name=resumeText]', 'RESUME-MARKER Social media chair; ran campus campaign.');
+    await pg.fill('#profileForm [name=apiKey]', 'sk-ant-test-key');
+    await pg.click('#profileSave');
+    assert.equal(await pg.locator('#profileDialog').isVisible(), false);
+    assert.match(await pg.locator('#profileBtnLabel').innerText(), /Test’s profile/);
+
+    await first.locator('.panel-letter .write-letter').click();
+    await pg.waitForFunction(() => /Sincerely,\nTest Student/.test(document.querySelector('.card .letter-text')?.value || ''));
+    const text = await first.locator('.letter-text').inputValue();
+    assert.match(text, /^Test Student\nTestville, NJ · \(555\) 555-0123 · student@example\.com/);
+    assert.ok(text.includes(firstCompany) && text.includes(`Re: ${firstTitle}`), 'header names the company and role');
+    assert.ok(text.includes('Dear Hiring Team,'));
+    ok('Letter streams in with the profile header, company and role');
+
+    assert.equal(seen.length, 1);
+    const sent = seen[0];
+    assert.equal(sent.body.model, 'claude-opus-5-5');
+    assert.equal(sent.body.stream, true);
+    assert.deepEqual(sent.body.output_config, { effort: 'medium' });
+    assert.equal(sent.body.fallbacks, 'default');
+    assert.ok([sent.headers['x-api-key'], sent.headers.authorization].some(h => h && h.includes('sk-ant-test-key')), 'key is sent to Claude');
+    const sentText = JSON.stringify(sent.body.messages);
+    assert.ok(sentText.includes('RESUME-MARKER') && sentText.includes(firstTitle) && sentText.includes(firstCompany));
+    ok('Request goes only to Claude, with the resume and this posting');
+    assert.match(await first.locator('.letter-note').innerText(), /cost about \d+¢/);
+    assert.equal(await first.locator('.badge.has-letter').count(), 1);
+
+    // Edits persist across reloads
+    await first.locator('.letter-text').fill(text + '\nP.S. EDITED');
+    await pg.waitForTimeout(500);
+    await pg.reload();
+    await pg.waitForSelector('.card');
+    await pg.locator('.card').first().locator('.card-tab[data-panel="letter"]').click();
+    assert.match(await pg.locator('.card').first().locator('.letter-text').inputValue(), /P\.S\. EDITED/);
+    ok('Edited letter is saved and survives a reload');
+
+    // Download + export without the key
+    const [dl] = await Promise.all([pg.waitForEvent('download'), pg.locator('.card').first().getByRole('button', { name: 'Download .txt' }).click()]);
+    assert.match(dl.suggestedFilename(), /^Cover letter - .*\.txt$/);
+    await pg.click('.site-footer summary');
+    const [ex] = await Promise.all([pg.waitForEvent('download'), pg.click('#exportBtn')]);
+    const exported = require('node:fs').readFileSync(await ex.path(), 'utf8');
+    assert.ok(exported.includes('P.S. EDITED') && exported.includes('RESUME-MARKER'));
+    assert.ok(!exported.includes('sk-ant-test-key'), 'export must not contain the API key');
+    ok('Download works; export includes letters and profile but never the API key');
+
+    // Bad key → friendly error, no crash
+    mode = 'badkey';
+    const second = pg.locator('.card').nth(1);
+    await second.locator('.card-tab[data-panel="letter"]').click();
+    await second.locator('.write-letter').click();
+    await second.locator('.letter-error').waitFor();
+    assert.match(await second.locator('.letter-error').innerText(), /did not accept your API key/);
+    ok('A rejected API key shows a plain-English error');
+
+    // Nothing private in the public data or page source
+    const pub = await (await pg.request.get(`${BASE}/data/listings.json`)).text() + await (await pg.request.get(`${BASE}/app.js`)).text() + await (await pg.request.get(`${BASE}/index.html`)).text();
+    for (const secret of ['student@example.com', '555-0123', 'RESUME-MARKER', 'sk-ant-test-key']) assert.ok(!pub.includes(secret), `public files must not contain ${secret}`);
+    ok('Profile details never end up in the public site files');
+    if (SHOTS) {
+      await pg.locator('.card').first().scrollIntoViewIfNeeded();
+      await pg.screenshot({ path: `${SHOTS}/letter.png`, fullPage: false });
+    }
+    assert.deepEqual(errs, []);
+    await c.close();
+  }
 
   // ── Phone ─────────────────────────────────────────────────────────────────
   const phone = await browser.newContext({ ...devices['iPhone 13'] });

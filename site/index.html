@@ -6,17 +6,28 @@
   <title>Internship Finder</title>
   <meta name="description" content="Marketing, social media, brand and sales internships in NJ, Philadelphia and New York City — refreshed daily.">
   <meta name="robots" content="noindex">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23bb0000'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>IF</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23111'/><text x='16' y='23' font-size='19' text-anchor='middle' fill='%23faf7f2' font-family='Georgia,serif' font-style='italic' font-weight='700'>If</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Inter:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
+  <header class="masthead">
     <div class="wrap">
-      <div class="brand">
-        <h1>Internship Finder</h1>
-        <p class="sub" id="regionsLine">New Jersey · Philadelphia · New York City</p>
+      <div class="masthead-strip">
+        <span id="todayLine"></span>
+        <span id="regionsLine">New Jersey · Philadelphia · New York City</span>
       </div>
-      <p class="refresh" id="refreshLine" aria-live="polite">Loading…</p>
+      <h1 class="nameplate">Internship <em>Finder</em></h1>
+      <p class="dek">Marketing, social, brand &amp; sales internships, edited daily.</p>
+      <div class="masthead-foot">
+        <p class="refresh" id="refreshLine" aria-live="polite">Loading…</p>
+        <button type="button" class="profile-btn" id="profileBtn">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2c-4.42 0-8 2.24-8 5v3h16v-3c0-2.76-3.58-5-8-5Z"/></svg>
+          <span id="profileBtnLabel">My profile</span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -29,7 +40,7 @@
       <label class="search">
         <span class="visually-hidden">Search companies and keywords</span>
         <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.32 12.9l5.39 5.4-1.41 1.4-5.4-5.39A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg>
-        <input id="search" type="search" placeholder="Search company or keyword (e.g. beauty, TikTok, PR)" autocomplete="off">
+        <input id="search" type="search" placeholder="Search a company or keyword: beauty, TikTok, PR…" autocomplete="off">
       </label>
 
       <div class="chips" id="industryChips" role="group" aria-label="Industry"></div>
@@ -53,9 +64,10 @@
 
   <footer class="wrap site-footer">
     <details>
-      <summary>Your saved &amp; applied list</summary>
-      <p>Saved and Applied marks are stored in this browser and stay through every daily refresh.
-        To move them to another device, export here and import there.</p>
+      <summary>Back up or move your list</summary>
+      <p>Saved and Applied marks, cover letters and your profile are stored only in this browser and
+        stay through every daily refresh. To copy them to another device, export here and import there.
+        Your Claude API key is never included in the export.</p>
       <div class="footer-actions">
         <button type="button" id="exportBtn">Export my list</button>
         <label class="file-btn">Import list<input type="file" id="importInput" accept="application/json,.json"></label>
@@ -68,18 +80,78 @@
     </details>
   </footer>
 
+  <!-- Private profile: stored only in this browser (localStorage). Never part of the public site's data. -->
+  <dialog id="profileDialog" class="profile-dialog" aria-labelledby="profileTitle">
+    <form method="dialog" id="profileForm">
+      <header class="dialog-head">
+        <div>
+          <p class="kicker">Private · stored only in this browser</p>
+          <h2 id="profileTitle">My profile</h2>
+        </div>
+        <button type="button" class="icon-btn" id="profileClose" aria-label="Close">✕</button>
+      </header>
+      <p class="dialog-note">Used to write your cover letters. Nothing here is uploaded to the website or to GitHub.
+        When you click “Write my cover letter”, it is sent only to Claude to draft that letter.</p>
+
+      <fieldset>
+        <legend>Letter header</legend>
+        <div class="grid2">
+          <label>Full name<input name="name" autocomplete="name" required></label>
+          <label>City, state<input name="location" placeholder="City, State" autocomplete="address-level2"></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+          <label>Email<input name="email" type="email" autocomplete="email"></label>
+        </div>
+        <label>LinkedIn or portfolio <span class="opt">(optional)</span><input name="links" placeholder="linkedin.com/in/…"></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>About you</legend>
+        <label>School, major &amp; graduation<input name="school" placeholder="e.g. The Ohio State University, B.S.B.A. Marketing, May 2028"></label>
+        <label>Resume <span class="opt">— paste the text, or upload a PDF below</span>
+          <textarea name="resumeText" rows="8" placeholder="Paste your resume here"></textarea></label>
+        <div class="pdf-row">
+          <label class="file-btn">Upload resume PDF<input type="file" id="resumePdfInput" accept="application/pdf"></label>
+          <span id="resumePdfName" class="muted"></span>
+          <button type="button" class="link-btn" id="resumePdfRemove" hidden>Remove PDF</button>
+        </div>
+        <label>Anything else to highlight <span class="opt">(optional)</span>
+          <textarea name="about" rows="4" placeholder="Strengths, campus roles, brands you love, why marketing, what you want to learn…"></textarea></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Claude API key</legend>
+        <p class="dialog-note">Letters are written by Claude using your own key, so you pay only for letters you create
+          (about 5–10¢ each). Get a key at <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener noreferrer">console.anthropic.com</a>
+          (add a few dollars of credit under Billing). The key stays in this browser only. Don’t save it on a shared computer.</p>
+        <label>API key<input name="apiKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-…"></label>
+      </fieldset>
+
+      <footer class="dialog-foot">
+        <button type="button" class="link-btn danger" id="profileClear">Delete profile &amp; key</button>
+        <button type="submit" class="primary" id="profileSave">Save profile</button>
+      </footer>
+    </form>
+  </dialog>
+
   <template id="cardTpl">
     <li class="card">
+      <p class="kicker card-kicker"><span class="company"></span><span class="ind"></span></p>
       <div class="card-top">
-        <div class="card-head">
-          <h2 class="title"></h2>
-          <p class="company"></p>
-        </div>
+        <h2 class="title"></h2>
         <div class="badges"></div>
       </div>
       <p class="meta"></p>
       <div class="tags"></div>
-      <dl class="facts"></dl>
+
+      <div class="card-tabs" role="tablist">
+        <button type="button" role="tab" class="card-tab" data-panel="details" aria-selected="true">Details</button>
+        <button type="button" role="tab" class="card-tab" data-panel="letter" aria-selected="false">Cover letter</button>
+      </div>
+      <div class="panel panel-details" role="tabpanel">
+        <dl class="facts"></dl>
+      </div>
+      <div class="panel panel-letter" role="tabpanel" hidden></div>
+
       <div class="actions">
         <a class="apply" target="_blank" rel="noopener noreferrer">Apply</a>
         <button type="button" class="save" aria-pressed="false">Save</button>

@@ -41,6 +41,11 @@ export const EMPLOYERS = [
   { name: "Harry's", ats: 'greenhouse', board: 'harrys', industries: [BEAUTY] },
   { name: 'Billie', ats: 'ashby', board: 'billie', industries: [BEAUTY] },
 
+  { name: 'Revlon', ats: 'greenhouse', board: 'revloncorporate', industries: [BEAUTY] },
+  { name: 'Bubble Skincare', ats: 'greenhouse', board: 'bubbleskincare', industries: [BEAUTY] },
+  { name: 'Amorepacific US', ats: 'greenhouse', board: 'amorepacificusinc', industries: [BEAUTY] },
+  { name: 'e.l.f. Beauty', ats: 'lever', board: 'elfbeauty', industries: [BEAUTY] },
+
   // ── Fashion ───────────────────────────────────────────────────────────────
   { name: 'Rent the Runway', ats: 'greenhouse', board: 'renttherunway', industries: [FASHION] },
   { name: 'Reformation', ats: 'greenhouse', board: 'reformation', industries: [FASHION] },
@@ -58,8 +63,13 @@ export const EMPLOYERS = [
   { name: 'Good American', ats: 'lever', board: 'goodamerican', industries: [FASHION] },
   { name: 'Vestiaire Collective', ats: 'lever', board: 'vestiairecollective', industries: [FASHION] },
   { name: 'Hypebeast', ats: 'lever', board: 'hypebeast', industries: [FASHION] },
-  { name: 'FARFETCH', ats: 'ashby', board: 'farfetch', industries: [FASHION] },
+  { name: 'FARFETCH', ats: 'lever', board: 'farfetch', industries: [FASHION] },
   { name: 'Poshmark', ats: 'ashby', board: 'poshmark', industries: [FASHION] },
+
+  { name: 'KHAITE', ats: 'greenhouse', board: 'khaite', industries: [FASHION] },
+  { name: 'Ring Concierge', ats: 'greenhouse', board: 'ringconcierge', industries: [FASHION] },
+  { name: 'Brilliant Earth', ats: 'greenhouse', board: 'brilliantearth', industries: [FASHION] },
+  { name: "Rothy's", ats: 'ashby', board: 'rothys', industries: [FASHION] },
 
   // ── Banking & Financial Services ─────────────────────────────────────────
   { name: 'Robinhood', ats: 'greenhouse', board: 'robinhood', industries: [FIN] },
@@ -90,6 +100,16 @@ export const EMPLOYERS = [
   { name: 'Acorns', ats: 'ashby', board: 'acorns', industries: [FIN] },
   { name: 'NerdWallet', ats: 'ashby', board: 'nerdwallet', industries: [FIN] },
 
+  { name: 'Financial Technology Partners', ats: 'greenhouse', board: 'financialtechnologypartners', industries: [FIN] },
+  { name: 'Ducera Partners', ats: 'greenhouse', board: 'ducerapartnerscampus', industries: [FIN] },
+  { name: 'Solomon Partners', ats: 'greenhouse', board: 'solomonpartnersstudentsgraduates', industries: [FIN] },
+  { name: 'General Atlantic', ats: 'greenhouse', board: 'generalatlantic', industries: [FIN] },
+  { name: 'General Atlantic (Campus)', ats: 'greenhouse', board: 'gacampus', industries: [FIN] },
+  { name: 'Jordan Park', ats: 'greenhouse', board: 'jordanparkgroup', industries: [FIN] },
+  { name: 'Addepar', ats: 'greenhouse', board: 'addepar1', industries: [FIN] },
+  { name: 'Perpay', ats: 'greenhouse', board: 'perpay', industries: [FIN] },
+  { name: 'Foundation Risk Partners', ats: 'greenhouse', board: 'foundationriskpartners', industries: [FIN] },
+
   // ── Agencies (marketing, advertising, PR, creative) ──────────────────────
   { name: 'VaynerMedia', ats: 'greenhouse', board: 'vaynermedia', industries: [AGENCY] },
   { name: 'Code and Theory', ats: 'greenhouse', board: 'codeandtheory', industries: [AGENCY] },
@@ -116,6 +136,12 @@ export const EMPLOYERS = [
   { name: 'Ekimetrics', ats: 'lever', board: 'ekimetrics', industries: [AGENCY] },
   { name: 'Anomaly', ats: 'lever', board: 'anomaly', industries: [AGENCY] },
   { name: 'Jellyfish', ats: 'ashby', board: 'jellyfish', industries: [AGENCY] },
+
+  { name: 'Orchestra', ats: 'greenhouse', board: 'orchestra', industries: [AGENCY] },
+  { name: 'IPG DXTRA (Circa)', ats: 'greenhouse', board: 'dxacirca', industries: [AGENCY] },
+  { name: 'CASE Agency', ats: 'greenhouse', board: 'caseagency', industries: [AGENCY] },
+  { name: 'MATTE Projects', ats: 'greenhouse', board: 'matteprojects', industries: [AGENCY] },
+  { name: 'Ad Council', ats: 'greenhouse', board: 'adcouncil', industries: [AGENCY] },
 
   // ── Entertainment (incl. media, sports, music, gaming) ───────────────────
   { name: 'NBCUniversal', ats: 'smartrecruiters', board: 'NBCUniversal3', industries: [ENT] },
@@ -144,6 +170,14 @@ export const EMPLOYERS = [
   { name: 'Morning Brew', ats: 'lever', board: 'morningbrew', industries: [ENT] },
   { name: 'Patreon', ats: 'ashby', board: 'patreon', industries: [ENT] },
   { name: 'Substack', ats: 'ashby', board: 'substack', industries: [ENT] },
+
+  { name: 'Sony Music', ats: 'greenhouse', board: 'sonymusicentertainment', industries: [ENT] },
+  { name: 'Sony Music (Internships)', ats: 'greenhouse', board: 'sonymusicinternshipsus', industries: [ENT] },
+  { name: 'Fanatics Collectibles', ats: 'greenhouse', board: 'fanaticscollectibles', industries: [ENT] },
+  { name: 'Fanatics', ats: 'greenhouse', board: 'fanaticsinc', industries: [ENT] },
+  { name: 'Excel Sports Management', ats: 'greenhouse', board: 'excelsportsmanagement', industries: [ENT] },
+  { name: 'Jomboy Media', ats: 'greenhouse', board: 'jomboymedia', industries: [ENT] },
+  { name: 'Duetti', ats: 'lever', board: 'duetti', industries: [ENT] },
 
   // ── Other industries (shown under "All") ─────────────────────────────────
   { name: "Sotheby's", ats: 'greenhouse', board: 'sothebys', industries: ['Art & Luxury'] },
@@ -177,5 +211,7 @@ export const EMPLOYERS = [
   { name: 'Brooklinen', ats: 'ashby', board: 'brooklinen', industries: ['Retail & Consumer'] },
   { name: 'Notion', ats: 'ashby', board: 'notion', industries: ['Technology'] },
   { name: 'Palantir', ats: 'lever', board: 'palantir', industries: ['Technology'] },
+  { name: 'Flowcode', ats: 'greenhouse', board: 'flowcode', industries: ['Technology'] },
+  { name: 'DoorDash', ats: 'greenhouse', board: 'doordashusa', industries: ['Technology'] },
   { name: 'Stand Together', ats: 'lever', board: 'standtogether', industries: ['Nonprofit'] },
 ];

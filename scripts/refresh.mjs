@@ -18,7 +18,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_FILE = resolve(ROOT, 'site/data/listings.json');
 const REPORT_FILE = resolve(ROOT, 'data/last-run-report.json');
 const KEEP_CLOSED_DAYS = 90;
-const DESCRIPTION_CHARS = 2500;
+const DESCRIPTION_CHARS = 6000; // enough of the posting for tailored cover letters
 
 const sourceKey = emp => `${emp.ats}:${emp.board}`;
 

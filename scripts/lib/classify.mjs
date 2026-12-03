@@ -68,7 +68,7 @@ const ROLE_RULES = {
 // Titles clearly in another field: only title keywords (never the description)
 // can put these in a section. "Marketing Data Analyst Intern" still counts via
 // its title; "Software Engineering Intern" never does.
-const OTHER_FIELD_TITLE = /\b(engineer(ing)?|software|developer|data|machine learning|ml|ai|research(er)?|scientist|science|quant(itative)?|trad(er|ing)|accounting|accountant|audit|tax|legal|law|finance|financial|treasury|fp&a|investment|investing|actuar(y|ial)|hr|human resources|people|talent|recruiting|it|cyber|security|design(er)?|ux|ui|product|operations|ops|editorial|news|journalis[mt]|reporter|producer|production|photo(graphy)?|video|visuals|meteorolog(y|ist)|weather|supply chain|logistics|manufacturing|compliance|risk|policy|analytics|economics?|infrastructure|platform|strategy & operations)\b/i;
+const OTHER_FIELD_TITLE = /\b(engineer(ing)?|software|developer|data|machine learning|ml|ai|research(er)?|scientist|science|quant(itative)?|trad(er|ing)|accounting|accountant|audit|tax|legal|law|finance|financial|treasury|fp&a|investment|investing|actuar(y|ial)|hr|human resources|people|talent|recruiting|it|cyber|security|design(er)?|ux|ui|product|operations|ops|editorial|news|journalis[mt]|reporter|producer|production|photo(graphy)?|video|visuals|meteorolog(y|ist)|weather|supply chain|logistics|manufacturing|compliance|risk|policy|analytics|business intelligence|economics?|infrastructure|platform|strategy & operations)\b/i;
 
 function countDistinct(text, patterns) {
   let distinct = 0;
