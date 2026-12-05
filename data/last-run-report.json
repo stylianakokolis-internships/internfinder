@@ -1,11 +1,11 @@
 {
- "startedAt": "2026-12-04T13:15:37.850Z",
+ "startedAt": "2026-12-05T14:07:30.823Z",
  "employers": [
   {
    "employer": "Glossier",
    "key": "greenhouse:glossier",
    "ok": true,
-   "jobsOnBoard": 15,
+   "jobsOnBoard": 14,
    "matched": [],
    "skippedInternships": {}
   },
@@ -45,7 +45,7 @@
    "employer": "Revlon",
    "key": "greenhouse:revloncorporate",
    "ok": true,
-   "jobsOnBoard": 83,
+   "jobsOnBoard": 84,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -57,7 +57,7 @@
    "employer": "Bubble Skincare",
    "key": "greenhouse:bubbleskincare",
    "ok": true,
-   "jobsOnBoard": 4,
+   "jobsOnBoard": 3,
    "matched": [],
    "skippedInternships": {}
   },
@@ -91,7 +91,7 @@
    "employer": "e.l.f. Beauty",
    "key": "lever:elfbeauty",
    "ok": true,
-   "jobsOnBoard": 59,
+   "jobsOnBoard": 60,
    "matched": [],
    "skippedInternships": {}
   },
@@ -107,7 +107,7 @@
    "employer": "Reformation",
    "key": "greenhouse:reformation",
    "ok": true,
-   "jobsOnBoard": 136,
+   "jobsOnBoard": 134,
    "matched": [],
    "skippedInternships": {}
   },
@@ -163,7 +163,7 @@
    "employer": "BaubleBar",
    "key": "greenhouse:baublebar",
    "ok": true,
-   "jobsOnBoard": 11,
+   "jobsOnBoard": 12,
    "matched": [],
    "skippedInternships": {}
   },
@@ -171,7 +171,7 @@
    "employer": "Rebag",
    "key": "greenhouse:rebag",
    "ok": true,
-   "jobsOnBoard": 16,
+   "jobsOnBoard": 15,
    "matched": [],
    "skippedInternships": {}
   },
@@ -179,7 +179,7 @@
    "employer": "StockX",
    "key": "greenhouse:stockx",
    "ok": true,
-   "jobsOnBoard": 21,
+   "jobsOnBoard": 19,
    "matched": [],
    "skippedInternships": {}
   },
@@ -187,7 +187,7 @@
    "employer": "Alo Yoga",
    "key": "greenhouse:aloyoga",
    "ok": true,
-   "jobsOnBoard": 712,
+   "jobsOnBoard": 669,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -262,7 +262,7 @@
    "employer": "KHAITE",
    "key": "greenhouse:khaite",
    "ok": true,
-   "jobsOnBoard": 18,
+   "jobsOnBoard": 17,
    "matched": [],
    "skippedInternships": {
     "term is Spring 2027, not Summer 2027": [
@@ -288,7 +288,7 @@
    "employer": "Brilliant Earth",
    "key": "greenhouse:brilliantearth",
    "ok": true,
-   "jobsOnBoard": 76,
+   "jobsOnBoard": 75,
    "matched": [],
    "skippedInternships": {}
   },
@@ -304,7 +304,7 @@
    "employer": "Robinhood",
    "key": "greenhouse:robinhood",
    "ok": true,
-   "jobsOnBoard": 179,
+   "jobsOnBoard": 182,
    "matched": [
     "Internal Communications Intern (Summer 2027)"
    ],
@@ -341,33 +341,33 @@
    "employer": "Stripe",
    "key": "greenhouse:stripe",
    "ok": true,
-   "jobsOnBoard": 758,
+   "jobsOnBoard": 750,
    "matched": [],
    "skippedInternships": {
+    "not a marketing / social / brand / sales role": [
+     "Data Analyst, Intern — [\"New York, Seattle, South San Francisco HQ\"]"
+    ],
     "outside allowed locations or unverifiable": [
      "Data Analyst, Intern — [\"Toronto\"]",
      "Financial Data Analyst Intern, Technical Operations — [\"Singapore\"]",
      "High School Internship, Software Engineering (Summer 2027) — [\"Seattle, San Francisco\"]",
      "Integration Reliability Engineer Intern, Technical Operations — [\"Singapore\"]",
-     "Product Design Intern — [\"Toronto\"]",
      "Product Design Intern — [\"San Francisco, Seattle, New York City\"]",
-     "Software Engineer, Intern — [\"London\"]",
+     "Product Design Intern — [\"Toronto\"]",
      "Software Engineer, Intern — [\"Singapore\"]",
+     "Software Engineer, Intern — [\"London\"]",
      "Software Engineer, Intern — [\"Bucharest\"]",
      "Software Engineer, Intern (Summer) — [\"San Francisco, Seattle, New York City\"]",
      "Software Engineer, Intern (Summer) — [\"Toronto\"]",
      "Software Engineer, Intern (Summer or Winter) — [\"Dublin\"]"
     ],
-    "not a marketing / social / brand / sales role": [
-     "Data Analyst, Intern — [\"New York, Seattle, South San Francisco HQ\"]"
-    ],
     "graduate students only": [
-     "Master's Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]",
      "Master's Machine Learning Engineer, Intern — [\"Toronto\"]",
-     "PhD Data Scientist, Intern — [\"New York, Seattle, South San Francisco HQ\"]",
+     "Master's Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]",
      "PhD Data Scientist, Intern — [\"Toronto\"]",
-     "PhD Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]",
-     "PhD Machine Learning Engineer, Intern — [\"Toronto\"]"
+     "PhD Data Scientist, Intern — [\"New York, Seattle, South San Francisco HQ\"]",
+     "PhD Machine Learning Engineer, Intern — [\"Toronto\"]",
+     "PhD Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]"
     ]
    }
   },
@@ -375,7 +375,7 @@
    "employer": "Brex",
    "key": "greenhouse:brex",
    "ok": true,
-   "jobsOnBoard": 267,
+   "jobsOnBoard": 262,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -388,7 +388,7 @@
    "employer": "Affirm",
    "key": "greenhouse:affirm",
    "ok": true,
-   "jobsOnBoard": 216,
+   "jobsOnBoard": 226,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -402,7 +402,7 @@
    "employer": "Chime",
    "key": "greenhouse:chime",
    "ok": true,
-   "jobsOnBoard": 75,
+   "jobsOnBoard": 77,
    "matched": [],
    "skippedInternships": {}
   },
@@ -410,7 +410,7 @@
    "employer": "SoFi",
    "key": "greenhouse:sofi",
    "ok": true,
-   "jobsOnBoard": 57,
+   "jobsOnBoard": 58,
    "matched": [],
    "skippedInternships": {}
   },
@@ -418,7 +418,7 @@
    "employer": "Betterment",
    "key": "greenhouse:betterment",
    "ok": true,
-   "jobsOnBoard": 21,
+   "jobsOnBoard": 20,
    "matched": [],
    "skippedInternships": {}
   },
@@ -426,7 +426,7 @@
    "employer": "Point72",
    "key": "greenhouse:point72",
    "ok": true,
-   "jobsOnBoard": 205,
+   "jobsOnBoard": 206,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -461,7 +461,7 @@
    "employer": "Bridgewater Associates",
    "key": "greenhouse:bridgewater89",
    "ok": true,
-   "jobsOnBoard": 17,
+   "jobsOnBoard": 18,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -473,7 +473,7 @@
    "employer": "Schonfeld",
    "key": "greenhouse:schonfeld",
    "ok": true,
-   "jobsOnBoard": 65,
+   "jobsOnBoard": 66,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -489,8 +489,8 @@
      "2027 Enterprise Data Intern — [\"Singapore, Central, Singapore\"]",
      "2027 Equity Middle Office Intern — [\"Hong Kong, Hong Kong\"]",
      "2027 Quantitative C++ Developer Intern — [\"Hong Kong, Hong Kong\"]",
-     "2027 Software Engineering Intern — [\"Singapore, Central, Singapore\"]",
      "2027 Software Engineering Intern — [\"Hong Kong, Hong Kong\"]",
+     "2027 Software Engineering Intern — [\"Singapore, Central, Singapore\"]",
      "2027 Systematic COO Intern — [\"Hong Kong, Hong Kong\"]"
     ],
     "graduate students only": [
@@ -571,7 +571,7 @@
    "employer": "Mercury",
    "key": "greenhouse:mercury",
    "ok": true,
-   "jobsOnBoard": 69,
+   "jobsOnBoard": 67,
    "matched": [],
    "skippedInternships": {}
   },
@@ -592,7 +592,7 @@
    "employer": "AQR Capital Management",
    "key": "greenhouse:aqr",
    "ok": true,
-   "jobsOnBoard": 45,
+   "jobsOnBoard": 46,
    "matched": [],
    "skippedInternships": {}
   },
@@ -600,7 +600,7 @@
    "employer": "Jane Street",
    "key": "greenhouse:janestreet",
    "ok": true,
-   "jobsOnBoard": 222,
+   "jobsOnBoard": 223,
    "matched": [],
    "skippedInternships": {}
   },
@@ -645,7 +645,7 @@
    "employer": "Ramp",
    "key": "ashby:ramp",
    "ok": true,
-   "jobsOnBoard": 179,
+   "jobsOnBoard": 185,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -662,7 +662,7 @@
    "employer": "Plaid",
    "key": "ashby:plaid",
    "ok": true,
-   "jobsOnBoard": 145,
+   "jobsOnBoard": 140,
    "matched": [],
    "skippedInternships": {}
   },
@@ -670,7 +670,7 @@
    "employer": "Paxos",
    "key": "ashby:paxos",
    "ok": true,
-   "jobsOnBoard": 26,
+   "jobsOnBoard": 25,
    "matched": [],
    "skippedInternships": {}
   },
@@ -694,7 +694,7 @@
    "employer": "Financial Technology Partners",
    "key": "greenhouse:financialtechnologypartners",
    "ok": true,
-   "jobsOnBoard": 24,
+   "jobsOnBoard": 23,
    "matched": [],
    "skippedInternships": {}
   },
@@ -778,7 +778,7 @@
    "employer": "Foundation Risk Partners",
    "key": "greenhouse:foundationriskpartners",
    "ok": true,
-   "jobsOnBoard": 63,
+   "jobsOnBoard": 55,
    "matched": [
     "Summer 2027 Internship"
    ],
@@ -795,7 +795,7 @@
    "employer": "VaynerMedia",
    "key": "greenhouse:vaynermedia",
    "ok": true,
-   "jobsOnBoard": 88,
+   "jobsOnBoard": 86,
    "matched": [],
    "skippedInternships": {}
   },
@@ -803,7 +803,7 @@
    "employer": "Code and Theory",
    "key": "greenhouse:codeandtheory",
    "ok": true,
-   "jobsOnBoard": 48,
+   "jobsOnBoard": 49,
    "matched": [],
    "skippedInternships": {}
   },
@@ -811,7 +811,7 @@
    "employer": "Huge",
    "key": "greenhouse:hugeinc",
    "ok": true,
-   "jobsOnBoard": 14,
+   "jobsOnBoard": 13,
    "matched": [],
    "skippedInternships": {}
   },
@@ -827,7 +827,7 @@
    "employer": "Monks",
    "key": "greenhouse:monks",
    "ok": true,
-   "jobsOnBoard": 315,
+   "jobsOnBoard": 312,
    "matched": [],
    "skippedInternships": {}
   },
@@ -860,7 +860,7 @@
    "employer": "WPP",
    "key": "greenhouse:wpp",
    "ok": true,
-   "jobsOnBoard": 191,
+   "jobsOnBoard": 205,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -917,7 +917,7 @@
    "employer": "Landor",
    "key": "greenhouse:landor",
    "ok": true,
-   "jobsOnBoard": 58,
+   "jobsOnBoard": 60,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -936,7 +936,7 @@
    "employer": "AKQA",
    "key": "greenhouse:akqa",
    "ok": true,
-   "jobsOnBoard": 45,
+   "jobsOnBoard": 46,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -967,7 +967,7 @@
    "employer": "BerlinRosen",
    "key": "greenhouse:berlinrosen",
    "ok": true,
-   "jobsOnBoard": 18,
+   "jobsOnBoard": 17,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1016,7 +1016,7 @@
    "employer": "Power Digital",
    "key": "greenhouse:powerdigitalmarketing",
    "ok": true,
-   "jobsOnBoard": 215,
+   "jobsOnBoard": 204,
    "matched": [],
    "skippedInternships": {
     "fully remote": [
@@ -1027,19 +1027,10 @@
      "Digital Marketing Intern — [\"Remote - Colombia\"]",
      "Digital Marketing Intern / 2027-1 — [\"Remote - Colombia\"]",
      "Digital Marketing Intern (Paid Media, Social Media, SEO, Creative, Retail & R&D) — [\"Remote - Colombia\"]",
-     "Influencer Marketing Intern, Spring 2027 — [\"Remote - United States\"]",
      "Marketing Operations Intern, Spring 2027 — [\"Remote - United States\"]",
-     "Organic Search (SEO & Content Marketing) Intern, Spring 2027 — [\"Remote - United States\"]",
-     "Organic Social Media Intern, Spring 2027 — [\"Remote - United States\"]",
-     "Paid Social Advertising Intern, Spring 2027 — [\"Remote - United States\"]",
-     "PPC Intern, Spring 2027 — [\"Remote - United States\"]",
      "Programmatic Internship, Spring 2027 — [\"Remote - United States\"]",
-     "Public Relations Intern, Spring 2027 — [\"Remote - United States\"]",
      "Sales Development Representative Internship, Spring 2027 — [\"Remote - United States\"]",
      "Social Commerce Intern, Spring 2027 — [\"Remote - United States\"]"
-    ],
-    "term is Spring 2027, not Summer 2027": [
-     "Public Relations Intern, Spring 2027 — [\"New York, New York, United States\"]"
     ]
    }
   },
@@ -1090,7 +1081,7 @@
    "employer": "Orchestra",
    "key": "greenhouse:orchestra",
    "ok": true,
-   "jobsOnBoard": 53,
+   "jobsOnBoard": 52,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1148,40 +1139,14 @@
    "employer": "NBCUniversal",
    "key": "smartrecruiters:NBCUniversal3",
    "ok": true,
-   "jobsOnBoard": 538,
-   "matched": [
-    "Advertising & Partnerships: Ad Products Internships – Summer 2027",
-    "Advertising & Partnerships: Enterprise Marketing & Communications Internships – Summer 2027",
-    "Advertising & Partnerships: Sales & Sales Support Internships – Summer 2027",
-    "Platform Distribution & Partnerships: Business Development, Sales & Marketing Internships – Summer 2027",
-    "Advertising & Program Standards Internships – Summer 2027"
-   ],
+   "jobsOnBoard": 462,
+   "matched": [],
    "skippedInternships": {
     "graduate students only": [
      "Legal Intern, Legal IP (Shanghai) — [{\"city\":\"Shanghai\",\"state\":\"Shanghai\",\"remote\":false,\"hybrid\":false,\"text\":\"Sha"
     ],
     "not a marketing / social / brand / sales role": [
-     "Coordinator, Internship Program Experience — [{\"city\":\"New York\",\"state\":\"NEW YORK\",\"remote\":false,\"hybrid\":true,\"text\":\"New ",
-     "Legal Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "NBC News Production & Digital Editorial Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "NBC 4 New York Production & Editorial Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "The Tonight Show Starring Jimmy Fallon Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Universal Film Global Distribution Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Human Resources & Culture Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "NBC News Creative & Digital Design Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Finance Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Music Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Sustainability Strategy Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Government Affairs Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Streaming Platforms, Product Management Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Program Management & Operations Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Software Engineering Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Product Design Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Media Asset & Archival Management Internships – Summer 2027 — [{\"city\":\"North Bergen\",\"state\":\"NJ\",\"remote\":false,\"hybrid\":false,\"text\":\"North",
-     "Media Tech: Cybersecurity, Governance & Security Engineering Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Media Tech: Data, AI & Machine Learning Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Media Tech: Product & Engineering Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,",
-     "Global Security & Intelligence Internships – Summer 2027 — [{\"city\":\"New York\",\"state\":\"NY\",\"remote\":false,\"hybrid\":false,\"text\":\"New York,"
+     "Coordinator, Internship Program Experience — [{\"city\":\"New York\",\"state\":\"NEW YORK\",\"remote\":false,\"hybrid\":true,\"text\":\"New "
     ],
     "outside allowed locations or unverifiable": [
      "Universal Studios Hollywood, Entertainment Creative Development, Audio & Video Design Internship – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CALIFORNIA\",\"remote\":false,\"hybrid\":false,\"te",
@@ -1193,63 +1158,18 @@
      "Universal Studios Hollywood, Food & Beverage, Food Quality & Safety Internship – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CALIFORNIA\",\"remote\":false,\"hybrid\":false,\"te",
      "Universal Studios Hollywood, Food & Beverage, Food Distribution Center Internship – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CALIFORNIA\",\"remote\":false,\"hybrid\":false,\"te",
      "Universal Studios Hollywood, Technical Services, Mechanical Engineering Internship – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CALIFORNIA\",\"remote\":false,\"hybrid\":false,\"te",
-     "NBC Sports Programming Internships – Summer 2027 — [{\"city\":\"Stamford\",\"state\":\"CT\",\"remote\":false,\"hybrid\":false,\"text\":\"Stamford,",
-     "Program Management & Operations Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
      "NBC Connecticut, CT LIVE! Lifestyle Program Intern - Summer 2027 — [{\"city\":\"Hartford\",\"state\":\"Connecticut\",\"remote\":false,\"hybrid\":false,\"text\":\"",
      "NBC Telemundo Connecticut Sales Marketing Intern - Summer 2027 — [{\"city\":\"Hartford\",\"state\":\"Connecticut\",\"remote\":false,\"hybrid\":false,\"text\":\"",
      "NBC Telemundo CT Multiplatform Creative Services Intern - Summer 2027 — [{\"city\":\"Hartford\",\"state\":\"Connecticut\",\"remote\":false,\"hybrid\":false,\"text\":\"",
      "NBC Telemundo Connecticut Sales Intern - Summer 2027 — [{\"city\":\"Hartford\",\"state\":\"Connecticut\",\"remote\":false,\"hybrid\":false,\"text\":\"",
      "NBC Connecticut Weather/Meteorology Internships - Summer 2027 — [{\"city\":\"Hartford\",\"state\":\"Connecticut\",\"remote\":false,\"hybrid\":false,\"text\":\"",
      "NBC Connecticut Digital Producer Internships - Summer 2027 — [{\"city\":\"Hartford\",\"state\":\"Connecticut\",\"remote\":false,\"hybrid\":false,\"text\":\"",
-     "NBC News Bureau Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Universal Film Global Distribution Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Software Engineering Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Franchise, Products & Partnerships: Creative and Product Design & Development Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "NBC News Production & Digital Editorial Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "NBC and Telemundo Local South Florida News Internships – Summer 2027 — [{\"city\":\"Miramar\",\"state\":\"FL\",\"remote\":false,\"hybrid\":false,\"text\":\"Miramar, F",
      "NBCU Chicago Digital Editorial Intern – Summer 2027 — [{\"city\":\"Chicago\",\"state\":\"ILLINOIS\",\"remote\":false,\"hybrid\":false,\"text\":\"Chic",
      "Telemundo Chicago News Intern – Summer 2027 — [{\"city\":\"Chicago\",\"state\":\"ILLINOIS\",\"remote\":false,\"hybrid\":false,\"text\":\"Chic",
      "NBCU Chicago Sales Intern – Summer 2027 — [{\"city\":\"Chicago\",\"state\":\"ILLINOIS\",\"remote\":false,\"hybrid\":false,\"text\":\"Chic",
      "Creative Marketing Intern, NBCU Local Chicago – Summer 2027 — [{\"city\":\"Chicago\",\"state\":\"ILLINOIS\",\"remote\":false,\"hybrid\":false,\"text\":\"Chic",
      "NBC Chicago News Intern – Summer 2027 — [{\"city\":\"Chicago\",\"state\":\"ILLINOIS\",\"remote\":false,\"hybrid\":false,\"text\":\"Chic",
      "NBC Chicago Community Relations and Special Events Intern – Summer 2027 — [{\"city\":\"Chicago\",\"state\":\"ILLINOIS\",\"remote\":false,\"hybrid\":false,\"text\":\"Chic",
-     "NBC Local Los Angeles News Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "NBC Local Boston News Internships – Summer 2027 — [{\"city\":\"Needham\",\"state\":\"MA\",\"remote\":false,\"hybrid\":false,\"text\":\"Needham, M",
-     "Telemundo 44 DC News Internships – Summer 2027 — [{\"city\":\"Washington\",\"state\":\"DC\",\"remote\":false,\"hybrid\":false,\"text\":\"Washing",
-     "NBC 4 DC News Internships – Summer 2027 — [{\"city\":\"Washington\",\"state\":\"DC\",\"remote\":false,\"hybrid\":false,\"text\":\"Washing",
-     "Ad Sales Sales & Sales Support Internships – Summer 2027 — [{\"city\":\"Birmingham\",\"state\":\"MI\",\"remote\":false,\"hybrid\":false,\"text\":\"Birming",
-     "Ad Sales Sales & Sales Support Internships – Summer 2027 — [{\"city\":\"Atlanta\",\"state\":\"GA\",\"remote\":false,\"hybrid\":false,\"text\":\"Atlanta, G",
-     "Ad Sales Sales & Sales Support Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Ad Sales Enterprise Marketing & Communications Internships – Summer 2027 — [{\"city\":\"Stamford\",\"state\":\"CT\",\"remote\":false,\"hybrid\":false,\"text\":\"Stamford,",
-     "Ad Sales Enterprise Marketing & Communications Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Human Resources & Culture Internships – Summer 2027 — [{\"city\":\"Miami\",\"state\":\"FL\",\"remote\":false,\"hybrid\":false,\"text\":\"Miami, FL, U",
-     "Human Resources & Culture Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Legal Internships – Summer 2027 — [{\"city\":\"Miami\",\"state\":\"FL\",\"remote\":false,\"hybrid\":false,\"text\":\"Miami, FL, U",
-     "Legal Internships – Summer 2027 — [{\"city\":\"Washington\",\"state\":\"DC\",\"remote\":false,\"hybrid\":false,\"text\":\"Washing",
-     "Legal Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Finance Internships – Summer 2027 — [{\"city\":\"Miami\",\"state\":\"FL\",\"remote\":false,\"hybrid\":false,\"text\":\"Miami, FL, U",
-     "Finance Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "NBC News Bureau Internships – Summer 2027 — [{\"city\":\"Chicago\",\"state\":\"IL\",\"remote\":false,\"hybrid\":false,\"text\":\"Chicago, I",
-     "NBC News Bureau Internships – Summer 2027 — [{\"city\":\"Miami\",\"state\":\"FL\",\"remote\":false,\"hybrid\":false,\"text\":\"Miami, FL, U",
-     "NBC News Bureau Internships – Summer 2027 — [{\"city\":\"Washington\",\"state\":\"DC\",\"remote\":false,\"hybrid\":false,\"text\":\"Washing",
-     "Music Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Platform Distribution & Partnerships: Business Development, Sales & Marketing Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Government Affairs Internships – Summer 2027 — [{\"city\":\"Washington\",\"state\":\"DC\",\"remote\":false,\"hybrid\":false,\"text\":\"Washing",
-     "Government Affairs Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Program Management & Operations Internships – Summer 2027 — [{\"city\":\"Stamford\",\"state\":\"CT\",\"remote\":false,\"hybrid\":false,\"text\":\"Stamford,",
-     "Media Tech: Data, AI & Machine Learning Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Media Tech: Product & Engineering Internships – Summer 2027 — [{\"city\":\"Miami\",\"state\":\"FL\",\"remote\":false,\"hybrid\":false,\"text\":\"Miami, FL, U",
-     "Franchise, Products & Partnerships: Communications, Marketing, Strategy Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Media Tech: Product & Engineering Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "NBC Sports Logistics & Inventory Operations Internships – Summer 2027 — [{\"city\":\"Stamford\",\"state\":\"CT\",\"remote\":false,\"hybrid\":false,\"text\":\"Stamford,",
-     "Global Security & Intelligence Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "NBC Sports Production Operations Internships – Summer 2027 — [{\"city\":\"Stamford\",\"state\":\"CT\",\"remote\":false,\"hybrid\":false,\"text\":\"Stamford,",
-     "Studio Operations, Data Analytics Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Advertising & Program Standards Internships – Summer 2027 — [{\"city\":\"Universal City\",\"state\":\"CA\",\"remote\":false,\"hybrid\":false,\"text\":\"Uni",
-     "Telemundo Production & Operations Internships – Summer 2027 — [{\"city\":\"Miami\",\"state\":\"FL\",\"remote\":false,\"hybrid\":false,\"text\":\"Miami, FL, U",
-     "Telemundo News, Digital, & Marketing Internships – Summer 2027 — [{\"city\":\"Miami\",\"state\":\"FL\",\"remote\":false,\"hybrid\":false,\"text\":\"Miami, FL, U",
-     "NBCUniversal International Strategy & Ad Sales Internships – Summer 2027 — [{\"city\":\"Miami\",\"state\":\"FL\",\"remote\":false,\"hybrid\":false,\"text\":\"Miami, FL, U",
-     "NBC Sports Olympic Digital & Production Internships – Summer 2027 — [{\"city\":\"Stamford\",\"state\":\"CT\",\"remote\":false,\"hybrid\":false,\"text\":\"Stamford,",
      "NBC Sports Bay Area & California - Sales & Digital Media Intern - Summer 2027 — [{\"city\":\"San Francisco\",\"state\":\"CALIFORNIA\",\"remote\":false,\"hybrid\":true,\"text",
      "NBC Sports Bay Area & California - Marketing Intern - Summer 2027 — [{\"city\":\"San Francisco\",\"state\":\"CALIFORNIA\",\"remote\":false,\"hybrid\":true,\"text",
      "NBC Sports Bay Area & California - Programming Intern - Summer 2027 — [{\"city\":\"San Francisco\",\"state\":\"CALIFORNIA\",\"remote\":false,\"hybrid\":true,\"text",
@@ -1276,7 +1196,6 @@
      "Business Solutions Intern — [{\"city\":\"London\",\"remote\":false,\"hybrid\":true,\"text\":\"London, , United Kingdom\"",
      "Business Licensing Intern — [{\"city\":\"London\",\"remote\":false,\"hybrid\":true,\"text\":\"London, , United Kingdom\"",
      "Business Data (Film IT) Intern — [{\"city\":\"London\",\"state\":\"England\",\"remote\":false,\"hybrid\":true,\"text\":\"London,",
-     "Audience Insights & Analytics Intern — [{\"city\":\"London\",\"state\":\"England\",\"remote\":false,\"hybrid\":true,\"text\":\"London,",
      "Acquisitions & Production Intern — [{\"city\":\"London\",\"remote\":false,\"hybrid\":true,\"text\":\"London, , United Kingdom\"",
      "Acquired Content Distribution Strategy Intern — [{\"city\":\"London\",\"remote\":false,\"hybrid\":true,\"text\":\"London, , United Kingdom\""
     ]
@@ -1286,13 +1205,9 @@
    "employer": "The New York Times",
    "key": "greenhouse:thenewyorktimes",
    "ok": true,
-   "jobsOnBoard": 120,
+   "jobsOnBoard": 118,
    "matched": [],
-   "skippedInternships": {
-    "outside allowed locations or unverifiable": [
-     "News Assistant, Intern — [\"Paris, France\"]"
-    ]
-   }
+   "skippedInternships": {}
   },
   {
    "employer": "Vox Media",
@@ -1330,7 +1245,7 @@
    "employer": "Hearst",
    "key": "greenhouse:hearst",
    "ok": true,
-   "jobsOnBoard": 401,
+   "jobsOnBoard": 400,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1364,7 +1279,7 @@
    "employer": "Axios",
    "key": "greenhouse:axios",
    "ok": true,
-   "jobsOnBoard": 27,
+   "jobsOnBoard": 28,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1429,16 +1344,15 @@
    "employer": "Epic Games",
    "key": "greenhouse:epicgames",
    "ok": true,
-   "jobsOnBoard": 122,
+   "jobsOnBoard": 119,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
      "AI Programmer Intern — [\"Cary,North Carolina,United States\"]",
      "Level Design Intern — [\"Cary,North Carolina,United States\"]",
-     "Machine Learning Intern — [\"London,England,United Kingdom\"]",
      "Machine Learning Intern — [\"Montreal,Quebec,Canada\"]",
      "Machine Learning Intern — [\"BLANK,BLANK,Multiple Locations\"]",
-     "Tools Programmer Intern — [\"Cary,North Carolina,United States\"]"
+     "Machine Learning Intern — [\"London,England,United Kingdom\"]"
     ],
     "graduate students only": [
      "Player Marketing Intern (MBA) — [\"Cary,North Carolina,United States\"]"
@@ -1449,7 +1363,7 @@
    "employer": "Riot Games",
    "key": "greenhouse:riotgames",
    "ok": true,
-   "jobsOnBoard": 197,
+   "jobsOnBoard": 193,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1477,7 +1391,7 @@
    "employer": "Take-Two Interactive",
    "key": "greenhouse:taketwo",
    "ok": true,
-   "jobsOnBoard": 34,
+   "jobsOnBoard": 36,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1493,7 +1407,7 @@
    "employer": "Fever",
    "key": "greenhouse:feverup",
    "ok": true,
-   "jobsOnBoard": 597,
+   "jobsOnBoard": 593,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1515,15 +1429,23 @@
    "employer": "Spotify",
    "key": "lever:spotify",
    "ok": true,
-   "jobsOnBoard": 106,
+   "jobsOnBoard": 110,
    "matched": [],
-   "skippedInternships": {}
+   "skippedInternships": {
+    "graduate students only": [
+     "2027 Summer Internship, Research Scientist - PhD, Content Platform (London) — [\"London\"]",
+     "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City) — [\"New York, NY\"]",
+     "2027 Summer Internship, Research Scientist - PhD, Personalization (London) — [\"London\"]",
+     "2027 Summer Internship, Research Scientist - PhD, Personalization (New York City) — [\"New York, NY\"]",
+     "2027 Summer Internship, Research Scientist - PhD, Personalization (Stockholm) — [\"Stockholm\"]"
+    ]
+   }
   },
   {
    "employer": "Complex",
    "key": "lever:Complex",
    "ok": true,
-   "jobsOnBoard": 35,
+   "jobsOnBoard": 37,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1541,7 +1463,7 @@
    "employer": "The Athletic",
    "key": "lever:theathletic",
    "ok": true,
-   "jobsOnBoard": 6,
+   "jobsOnBoard": 7,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1585,7 +1507,7 @@
    "employer": "Sony Music",
    "key": "greenhouse:sonymusicentertainment",
    "ok": true,
-   "jobsOnBoard": 120,
+   "jobsOnBoard": 122,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1631,18 +1553,13 @@
    "employer": "Fanatics Collectibles",
    "key": "greenhouse:fanaticscollectibles",
    "ok": true,
-   "jobsOnBoard": 218,
+   "jobsOnBoard": 206,
    "matched": [
     "Summer 2027 Intern - Growth Operations Intern - Fanatics Collect"
    ],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
      "Summer 2027 Intern - Accounting & Finance Automation Intern — [\"Los Angeles, CA, United States\"]",
-     "Summer 2027 Intern - Design Intern — [\"London, England, United Kingdom\"]",
-     "Summer 2027 Intern - Growth & Partnerships Intern — [\"London, England, United Kingdom\"]",
-     "Summer 2027 Intern - HR Intern — [\"London, England, United Kingdom\"]",
-     "Summer 2027 Intern - Marketing Intern — [\"London, England, United Kingdom\"]",
-     "Summer 2027 Intern - Product Intern — [\"London, England, United Kingdom\"]",
      "Summer 2027 Internship - Collector Relations Intern — [\"Los Angeles, CA, United States\"]",
      "Summer 2027 Internship - Creative & Illustration Intern — [\"Seattle, WA, United States\"]",
      "Summer 2027 Internship - Game Design Intern — [\"Seattle, WA, United States\"]",
@@ -1681,7 +1598,7 @@
    "employer": "Excel Sports Management",
    "key": "greenhouse:excelsportsmanagement",
    "ok": true,
-   "jobsOnBoard": 13,
+   "jobsOnBoard": 15,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1711,7 +1628,7 @@
    "employer": "Duetti",
    "key": "lever:duetti",
    "ok": true,
-   "jobsOnBoard": 11,
+   "jobsOnBoard": 12,
    "matched": [
     "2027 Summer Internship - Frontline Marketing"
    ],
@@ -1735,7 +1652,7 @@
    "employer": "Sotheby's",
    "key": "greenhouse:sothebys",
    "ok": true,
-   "jobsOnBoard": 68,
+   "jobsOnBoard": 70,
    "matched": [
     "2027 Summer Intern Program (New York)"
    ],
@@ -1745,7 +1662,7 @@
    "employer": "MongoDB",
    "key": "greenhouse:mongodb",
    "ok": true,
-   "jobsOnBoard": 427,
+   "jobsOnBoard": 432,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1764,7 +1681,7 @@
    "employer": "Datadog",
    "key": "greenhouse:datadog",
    "ok": true,
-   "jobsOnBoard": 386,
+   "jobsOnBoard": 392,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1782,7 +1699,7 @@
    "employer": "Braze",
    "key": "greenhouse:braze",
    "ok": true,
-   "jobsOnBoard": 379,
+   "jobsOnBoard": 389,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1794,7 +1711,7 @@
    "employer": "Attentive",
    "key": "greenhouse:attentive",
    "ok": true,
-   "jobsOnBoard": 29,
+   "jobsOnBoard": 31,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1802,7 +1719,7 @@
    "employer": "Klaviyo",
    "key": "greenhouse:klaviyo",
    "ok": true,
-   "jobsOnBoard": 130,
+   "jobsOnBoard": 131,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1818,7 +1735,7 @@
    "employer": "Yext",
    "key": "greenhouse:yext",
    "ok": true,
-   "jobsOnBoard": 29,
+   "jobsOnBoard": 28,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1826,7 +1743,7 @@
    "employer": "Squarespace",
    "key": "greenhouse:squarespace",
    "ok": true,
-   "jobsOnBoard": 20,
+   "jobsOnBoard": 21,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1834,7 +1751,7 @@
    "employer": "Pinterest",
    "key": "greenhouse:pinterest",
    "ok": true,
-   "jobsOnBoard": 148,
+   "jobsOnBoard": 145,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1842,7 +1759,6 @@
      "Machine Learning Intern 2027 (Dublin) — [\"Dublin, IE\"]",
      "Machine Learning Intern 2027 (Toronto) — [\"Toronto, ON, CA\"]",
      "Machine Learning Intern 2027 (Zurich) — [\"Zurich, CH\"]",
-     "Product Design Intern (USA) — [\"San Francisco, CA, US; Remote, US\"]",
      "Sales Analytics Intern 2027 (USA) — [\"San Francisco, CA, US; Remote, US\"]",
      "Software Engineering Intern 2027 (Dublin) — [\"Dublin, IE\"]",
      "Software Engineering Intern 2027 (Toronto) — [\"Toronto, ON, CA\"]",
@@ -1863,7 +1779,7 @@
    "employer": "Reddit",
    "key": "greenhouse:reddit",
    "ok": true,
-   "jobsOnBoard": 163,
+   "jobsOnBoard": 171,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1879,7 +1795,7 @@
    "employer": "Figma",
    "key": "greenhouse:figma",
    "ok": true,
-   "jobsOnBoard": 135,
+   "jobsOnBoard": 132,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1919,7 +1835,7 @@
    "employer": "Later",
    "key": "greenhouse:later",
    "ok": true,
-   "jobsOnBoard": 31,
+   "jobsOnBoard": 30,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1961,7 +1877,7 @@
    "employer": "Zocdoc",
    "key": "greenhouse:zocdoc",
    "ok": true,
-   "jobsOnBoard": 64,
+   "jobsOnBoard": 65,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1969,7 +1885,7 @@
    "employer": "Oscar Health",
    "key": "greenhouse:oscar",
    "ok": true,
-   "jobsOnBoard": 176,
+   "jobsOnBoard": 181,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -1984,7 +1900,7 @@
    "employer": "Flatiron Health",
    "key": "greenhouse:flatironhealth",
    "ok": true,
-   "jobsOnBoard": 23,
+   "jobsOnBoard": 25,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1992,7 +1908,7 @@
    "employer": "HelloFresh",
    "key": "greenhouse:hellofresh",
    "ok": true,
-   "jobsOnBoard": 353,
+   "jobsOnBoard": 356,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -2006,7 +1922,7 @@
    "employer": "Sweetgreen",
    "key": "greenhouse:sweetgreen",
    "ok": true,
-   "jobsOnBoard": 68,
+   "jobsOnBoard": 65,
    "matched": [],
    "skippedInternships": {}
   },
@@ -2030,7 +1946,7 @@
    "employer": "Instacart",
    "key": "greenhouse:instacart",
    "ok": true,
-   "jobsOnBoard": 101,
+   "jobsOnBoard": 104,
    "matched": [],
    "skippedInternships": {}
   },
@@ -2046,7 +1962,7 @@
    "employer": "Equinox",
    "key": "smartrecruiters:Equinox",
    "ok": true,
-   "jobsOnBoard": 785,
+   "jobsOnBoard": 784,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -2082,7 +1998,7 @@
    "employer": "Notion",
    "key": "ashby:notion",
    "ok": true,
-   "jobsOnBoard": 176,
+   "jobsOnBoard": 177,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -2097,7 +2013,7 @@
    "employer": "Palantir",
    "key": "lever:palantir",
    "ok": true,
-   "jobsOnBoard": 304,
+   "jobsOnBoard": 302,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -2163,7 +2079,7 @@
    "employer": "DoorDash",
    "key": "greenhouse:doordashusa",
    "ok": true,
-   "jobsOnBoard": 400,
+   "jobsOnBoard": 401,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -2187,7 +2103,7 @@
    "employer": "Stand Together",
    "key": "lever:standtogether",
    "ok": true,
-   "jobsOnBoard": 123,
+   "jobsOnBoard": 124,
    "matched": [],
    "skippedInternships": {
     "fully remote": [
@@ -2244,5 +2160,5 @@
    }
   }
  ],
- "finishedAt": "2026-12-04T13:15:56.781Z"
+ "finishedAt": "2026-12-05T14:08:03.327Z"
 }
