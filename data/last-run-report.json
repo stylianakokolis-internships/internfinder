@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-05T14:07:30.823Z",
+ "startedAt": "2026-12-06T14:01:42.603Z",
  "employers": [
   {
    "employer": "Glossier",
@@ -147,7 +147,7 @@
    "employer": "Cuyana",
    "key": "greenhouse:cuyana",
    "ok": true,
-   "jobsOnBoard": 1,
+   "jobsOnBoard": 0,
    "matched": [],
    "skippedInternships": {}
   },
@@ -187,7 +187,7 @@
    "employer": "Alo Yoga",
    "key": "greenhouse:aloyoga",
    "ok": true,
-   "jobsOnBoard": 669,
+   "jobsOnBoard": 668,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -304,7 +304,7 @@
    "employer": "Robinhood",
    "key": "greenhouse:robinhood",
    "ok": true,
-   "jobsOnBoard": 182,
+   "jobsOnBoard": 179,
    "matched": [
     "Internal Communications Intern (Summer 2027)"
    ],
@@ -375,7 +375,7 @@
    "employer": "Brex",
    "key": "greenhouse:brex",
    "ok": true,
-   "jobsOnBoard": 262,
+   "jobsOnBoard": 260,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -579,7 +579,7 @@
    "employer": "Payoneer",
    "key": "greenhouse:payoneer",
    "ok": true,
-   "jobsOnBoard": 102,
+   "jobsOnBoard": 101,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -678,7 +678,7 @@
    "employer": "Acorns",
    "key": "ashby:acorns",
    "ok": true,
-   "jobsOnBoard": 8,
+   "jobsOnBoard": 7,
    "matched": [],
    "skippedInternships": {}
   },
@@ -742,7 +742,7 @@
    "employer": "Addepar",
    "key": "greenhouse:addepar1",
    "ok": true,
-   "jobsOnBoard": 115,
+   "jobsOnBoard": 116,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -860,7 +860,7 @@
    "employer": "WPP",
    "key": "greenhouse:wpp",
    "ok": true,
-   "jobsOnBoard": 205,
+   "jobsOnBoard": 191,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1139,7 +1139,7 @@
    "employer": "NBCUniversal",
    "key": "smartrecruiters:NBCUniversal3",
    "ok": true,
-   "jobsOnBoard": 462,
+   "jobsOnBoard": 464,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -1312,7 +1312,7 @@
    "employer": "Roku",
    "key": "greenhouse:roku",
    "ok": true,
-   "jobsOnBoard": 86,
+   "jobsOnBoard": 85,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1407,7 +1407,7 @@
    "employer": "Fever",
    "key": "greenhouse:feverup",
    "ok": true,
-   "jobsOnBoard": 593,
+   "jobsOnBoard": 591,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1652,7 +1652,7 @@
    "employer": "Sotheby's",
    "key": "greenhouse:sothebys",
    "ok": true,
-   "jobsOnBoard": 70,
+   "jobsOnBoard": 69,
    "matched": [
     "2027 Summer Intern Program (New York)"
    ],
@@ -1930,7 +1930,7 @@
    "employer": "Olipop",
    "key": "greenhouse:olipop",
    "ok": true,
-   "jobsOnBoard": 15,
+   "jobsOnBoard": 14,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1954,7 +1954,7 @@
    "employer": "Peloton",
    "key": "greenhouse:peloton",
    "ok": true,
-   "jobsOnBoard": 48,
+   "jobsOnBoard": 46,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1962,7 +1962,7 @@
    "employer": "Equinox",
    "key": "smartrecruiters:Equinox",
    "ok": true,
-   "jobsOnBoard": 784,
+   "jobsOnBoard": 783,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -2071,7 +2071,7 @@
    "employer": "Flowcode",
    "key": "greenhouse:flowcode",
    "ok": true,
-   "jobsOnBoard": 18,
+   "jobsOnBoard": 17,
    "matched": [],
    "skippedInternships": {}
   },
@@ -2079,7 +2079,7 @@
    "employer": "DoorDash",
    "key": "greenhouse:doordashusa",
    "ok": true,
-   "jobsOnBoard": 401,
+   "jobsOnBoard": 402,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -2103,7 +2103,7 @@
    "employer": "Stand Together",
    "key": "lever:standtogether",
    "ok": true,
-   "jobsOnBoard": 124,
+   "jobsOnBoard": 125,
    "matched": [],
    "skippedInternships": {
     "fully remote": [
@@ -2160,5 +2160,5 @@
    }
   }
  ],
- "finishedAt": "2026-12-05T14:08:03.327Z"
+ "finishedAt": "2026-12-06T14:01:52.017Z"
 }
