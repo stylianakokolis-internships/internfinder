@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-12T13:09:17.596Z",
+ "startedAt": "2026-12-13T13:11:42.441Z",
  "employers": [
   {
    "employer": "Glossier",
@@ -45,7 +45,7 @@
    "employer": "Revlon",
    "key": "greenhouse:revloncorporate",
    "ok": true,
-   "jobsOnBoard": 78,
+   "jobsOnBoard": 77,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -107,7 +107,7 @@
    "employer": "Reformation",
    "key": "greenhouse:reformation",
    "ok": true,
-   "jobsOnBoard": 138,
+   "jobsOnBoard": 137,
    "matched": [],
    "skippedInternships": {}
   },
@@ -115,7 +115,7 @@
    "employer": "Everlane",
    "key": "greenhouse:everlane",
    "ok": true,
-   "jobsOnBoard": 31,
+   "jobsOnBoard": 32,
    "matched": [],
    "skippedInternships": {}
   },
@@ -187,7 +187,7 @@
    "employer": "Alo Yoga",
    "key": "greenhouse:aloyoga",
    "ok": true,
-   "jobsOnBoard": 435,
+   "jobsOnBoard": 434,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -331,7 +331,7 @@
    "employer": "Stripe",
    "key": "greenhouse:stripe",
    "ok": true,
-   "jobsOnBoard": 734,
+   "jobsOnBoard": 732,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -356,8 +356,8 @@
      "Master's Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]",
      "PhD Data Scientist, Intern — [\"Toronto\"]",
      "PhD Data Scientist, Intern — [\"New York, Seattle, South San Francisco HQ\"]",
-     "PhD Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]",
-     "PhD Machine Learning Engineer, Intern — [\"Toronto\"]"
+     "PhD Machine Learning Engineer, Intern — [\"Toronto\"]",
+     "PhD Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]"
     ]
    }
   },
@@ -365,7 +365,7 @@
    "employer": "Brex",
    "key": "greenhouse:brex",
    "ok": true,
-   "jobsOnBoard": 285,
+   "jobsOnBoard": 288,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -478,8 +478,8 @@
      "2027 Enterprise Data Intern — [\"Singapore, Central, Singapore\"]",
      "2027 Equity Middle Office Intern — [\"Hong Kong, Hong Kong\"]",
      "2027 Quantitative C++ Developer Intern — [\"Hong Kong, Hong Kong\"]",
-     "2027 Software Engineering Intern — [\"Singapore, Central, Singapore\"]",
      "2027 Software Engineering Intern — [\"Hong Kong, Hong Kong\"]",
+     "2027 Software Engineering Intern — [\"Singapore, Central, Singapore\"]",
      "2027 Systematic COO Intern — [\"Hong Kong, Hong Kong\"]"
     ],
     "graduate students only": [
@@ -567,7 +567,7 @@
    "employer": "Payoneer",
    "key": "greenhouse:payoneer",
    "ok": true,
-   "jobsOnBoard": 94,
+   "jobsOnBoard": 93,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -774,8 +774,8 @@
     "outside allowed locations or unverifiable": [
      "FRP Internship - Summer 2027 — [\"Sunrise, Florida, United States\"]",
      "FRP Internship - Summer 2027 — [\"Ormond Beach, Florida, United States\"]",
-     "FRP Summer 2027 Intern — [\"Orange, California, United States\"]",
      "FRP Summer 2027 Intern — [\"Santa Rosa, California, United States\"]",
+     "FRP Summer 2027 Intern — [\"Orange, California, United States\"]",
      "Summer 2027 Internship — [\"Louisville, Kentucky, United States\"]"
     ]
    }
@@ -925,7 +925,7 @@
    "employer": "AKQA",
    "key": "greenhouse:akqa",
    "ok": true,
-   "jobsOnBoard": 44,
+   "jobsOnBoard": 43,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1119,7 +1119,7 @@
    "employer": "NBCUniversal",
    "key": "smartrecruiters:NBCUniversal3",
    "ok": true,
-   "jobsOnBoard": 447,
+   "jobsOnBoard": 444,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1328,8 +1328,8 @@
     "outside allowed locations or unverifiable": [
      "AI Programmer Intern — [\"Cary,North Carolina,United States\"]",
      "Level Design Intern — [\"Cary,North Carolina,United States\"]",
-     "Machine Learning Intern — [\"BLANK,BLANK,Multiple Locations\"]",
      "Machine Learning Intern — [\"London,England,United Kingdom\"]",
+     "Machine Learning Intern — [\"BLANK,BLANK,Multiple Locations\"]",
      "Machine Learning Intern — [\"Montreal,Quebec,Canada\"]"
     ],
     "graduate students only": [
@@ -1652,8 +1652,8 @@
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
      "Applied Science Intern — [\"Paris, France\"]",
-     "Software Engineering Intern — [\"Madrid, Spain\"]",
-     "Software Engineering Intern — [\"Paris, France\"]"
+     "Software Engineering Intern — [\"Paris, France\"]",
+     "Software Engineering Intern — [\"Madrid, Spain\"]"
     ],
     "graduate students only": [
      "Research Science Intern (PhD) — [\"New York, New York, USA; Pittsburgh, Pennsylvania, USA\"]",
@@ -1717,7 +1717,7 @@
    "employer": "Pinterest",
    "key": "greenhouse:pinterest",
    "ok": true,
-   "jobsOnBoard": 131,
+   "jobsOnBoard": 130,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1933,7 +1933,7 @@
    "employer": "Equinox",
    "key": "smartrecruiters:Equinox",
    "ok": true,
-   "jobsOnBoard": 799,
+   "jobsOnBoard": 798,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -2050,7 +2050,7 @@
    "employer": "DoorDash",
    "key": "greenhouse:doordashusa",
    "ok": true,
-   "jobsOnBoard": 401,
+   "jobsOnBoard": 400,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -2106,5 +2106,5 @@
    }
   }
  ],
- "finishedAt": "2026-12-12T13:09:26.269Z"
+ "finishedAt": "2026-12-13T13:12:12.454Z"
 }
