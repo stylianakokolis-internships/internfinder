@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "lastSuccessfulRefresh": "2026-12-17T13:56:35.261Z",
- "lastRunStartedAt": "2026-12-17T13:55:55.081Z",
+ "lastSuccessfulRefresh": "2026-12-18T13:52:01.730Z",
+ "lastRunStartedAt": "2026-12-18T13:51:49.452Z",
  "sourcesOk": 163,
  "sourcesTotal": 164,
  "config": {
@@ -40,8 +40,8 @@
   "greenhouse:glossier": {
    "employer": "Glossier",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 10,
    "matched": 0,
    "error": null
@@ -49,17 +49,17 @@
   "greenhouse:soldejaneiro": {
    "employer": "Sol de Janeiro",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 36,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 37,
    "matched": 0,
    "error": null
   },
   "greenhouse:supergoop": {
    "employer": "Supergoop!",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 9,
    "matched": 0,
    "error": null
@@ -67,8 +67,8 @@
   "greenhouse:harrys": {
    "employer": "Harry's",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 12,
    "matched": 0,
    "error": null
@@ -76,8 +76,8 @@
   "ashby:billie": {
    "employer": "Billie",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 1,
    "matched": 0,
    "error": null
@@ -85,8 +85,8 @@
   "greenhouse:renttherunway": {
    "employer": "Rent the Runway",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 26,
    "matched": 0,
    "error": null
@@ -94,17 +94,17 @@
   "greenhouse:reformation": {
    "employer": "Reformation",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 136,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 134,
    "matched": 0,
    "error": null
   },
   "greenhouse:everlane": {
    "employer": "Everlane",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 25,
    "matched": 0,
    "error": null
@@ -112,8 +112,8 @@
   "greenhouse:aimeleondore": {
    "employer": "Aimé Leon Dore",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 11,
    "matched": 0,
    "error": null
@@ -121,8 +121,8 @@
   "greenhouse:veronicabeard": {
    "employer": "Veronica Beard",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 74,
    "matched": 0,
    "error": null
@@ -130,17 +130,17 @@
   "greenhouse:thirdlove": {
    "employer": "ThirdLove",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 10,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 9,
    "matched": 0,
    "error": null
   },
   "greenhouse:cuyana": {
    "employer": "Cuyana",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 0,
    "matched": 0,
    "error": null
@@ -148,8 +148,8 @@
   "greenhouse:mejuri": {
    "employer": "Mejuri",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 156,
    "matched": 0,
    "error": null
@@ -157,8 +157,8 @@
   "greenhouse:baublebar": {
    "employer": "BaubleBar",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 13,
    "matched": 0,
    "error": null
@@ -166,17 +166,17 @@
   "greenhouse:rebag": {
    "employer": "Rebag",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 17,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 16,
    "matched": 0,
    "error": null
   },
   "greenhouse:stockx": {
    "employer": "StockX",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 18,
    "matched": 0,
    "error": null
@@ -184,8 +184,8 @@
   "greenhouse:aloyoga": {
    "employer": "Alo Yoga",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 430,
    "matched": 0,
    "error": null
@@ -193,8 +193,8 @@
   "greenhouse:businessoffashion": {
    "employer": "The Business of Fashion",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 7,
    "matched": 0,
    "error": null
@@ -202,8 +202,8 @@
   "lever:goodamerican": {
    "employer": "Good American",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 9,
    "matched": 0,
    "error": null
@@ -211,8 +211,8 @@
   "lever:vestiairecollective": {
    "employer": "Vestiaire Collective",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 16,
    "matched": 0,
    "error": null
@@ -220,8 +220,8 @@
   "lever:hypebeast": {
    "employer": "Hypebeast",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 19,
    "matched": 0,
    "error": null
@@ -229,35 +229,35 @@
   "ashby:poshmark": {
    "employer": "Poshmark",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 28,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 29,
    "matched": 0,
    "error": null
   },
   "greenhouse:robinhood": {
    "employer": "Robinhood",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 212,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 214,
    "matched": 2,
    "error": null
   },
   "greenhouse:stripe": {
    "employer": "Stripe",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 740,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 741,
    "matched": 0,
    "error": null
   },
   "greenhouse:brex": {
    "employer": "Brex",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 274,
    "matched": 0,
    "error": null
@@ -265,35 +265,35 @@
   "greenhouse:affirm": {
    "employer": "Affirm",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 218,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 215,
    "matched": 0,
    "error": null
   },
   "greenhouse:chime": {
    "employer": "Chime",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 77,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 76,
    "matched": 0,
    "error": null
   },
   "greenhouse:sofi": {
    "employer": "SoFi",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 64,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 67,
    "matched": 0,
    "error": null
   },
   "greenhouse:betterment": {
    "employer": "Betterment",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 19,
    "matched": 0,
    "error": null
@@ -301,8 +301,8 @@
   "greenhouse:point72": {
    "employer": "Point72",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 199,
    "matched": 0,
    "error": null
@@ -310,8 +310,8 @@
   "greenhouse:bridgewater89": {
    "employer": "Bridgewater Associates",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 14,
    "matched": 0,
    "error": null
@@ -319,17 +319,17 @@
   "greenhouse:schonfeld": {
    "employer": "Schonfeld",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 62,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 65,
    "matched": 0,
    "error": null
   },
   "greenhouse:gemini": {
    "employer": "Gemini",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 5,
    "matched": 0,
    "error": null
@@ -337,8 +337,8 @@
   "greenhouse:galaxydigitalservices": {
    "employer": "Galaxy",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 61,
    "matched": 1,
    "error": null
@@ -346,8 +346,8 @@
   "greenhouse:fiveringsllc": {
    "employer": "Five Rings",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 22,
    "matched": 0,
    "error": null
@@ -355,8 +355,8 @@
   "greenhouse:grahamcapitalmanagement": {
    "employer": "Graham Capital Management",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 12,
    "matched": 0,
    "error": null
@@ -364,26 +364,26 @@
   "greenhouse:mercury": {
    "employer": "Mercury",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 65,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 62,
    "matched": 0,
    "error": null
   },
   "greenhouse:payoneer": {
    "employer": "Payoneer",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 96,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 97,
    "matched": 0,
    "error": null
   },
   "greenhouse:aqr": {
    "employer": "AQR Capital Management",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 48,
    "matched": 0,
    "error": null
@@ -391,17 +391,17 @@
   "greenhouse:janestreet": {
    "employer": "Jane Street",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 217,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 214,
    "matched": 0,
    "error": null
   },
   "greenhouse:clearstreet": {
    "employer": "Clear Street",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 31,
    "matched": 0,
    "error": null
@@ -409,17 +409,17 @@
   "greenhouse:carta": {
    "employer": "Carta",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 63,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 62,
    "matched": 0,
    "error": null
   },
   "greenhouse:public": {
    "employer": "Public.com",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 6,
    "matched": 0,
    "error": null
@@ -427,8 +427,8 @@
   "lever:wealthfront": {
    "employer": "Wealthfront",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 13,
    "matched": 0,
    "error": null
@@ -436,17 +436,17 @@
   "ashby:ramp": {
    "employer": "Ramp",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 185,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 183,
    "matched": 0,
    "error": null
   },
   "ashby:plaid": {
    "employer": "Plaid",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 133,
    "matched": 0,
    "error": null
@@ -454,17 +454,17 @@
   "ashby:paxos": {
    "employer": "Paxos",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 25,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 26,
    "matched": 0,
    "error": null
   },
   "ashby:acorns": {
    "employer": "Acorns",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 8,
    "matched": 0,
    "error": null
@@ -472,8 +472,8 @@
   "ashby:nerdwallet": {
    "employer": "NerdWallet",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 19,
    "matched": 0,
    "error": null
@@ -481,62 +481,62 @@
   "greenhouse:vaynermedia": {
    "employer": "VaynerMedia",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 85,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 84,
    "matched": 0,
    "error": null
   },
   "greenhouse:codeandtheory": {
    "employer": "Code and Theory",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 49,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 51,
    "matched": 0,
    "error": null
   },
   "greenhouse:hugeinc": {
    "employer": "Huge",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 15,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 16,
    "matched": 0,
    "error": null
   },
   "greenhouse:rga": {
    "employer": "R/GA",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 15,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 16,
    "matched": 0,
    "error": null
   },
   "greenhouse:monks": {
    "employer": "Monks",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 319,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 321,
    "matched": 0,
    "error": null
   },
   "greenhouse:dept": {
    "employer": "DEPT",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 197,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 214,
    "matched": 0,
    "error": null
   },
   "greenhouse:webershandwick": {
    "employer": "Weber Shandwick",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 21,
    "matched": 0,
    "error": null
@@ -544,17 +544,17 @@
   "greenhouse:wpp": {
    "employer": "WPP",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 190,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 191,
    "matched": 0,
    "error": null
   },
   "greenhouse:interbrand": {
    "employer": "Interbrand",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 15,
    "matched": 0,
    "error": null
@@ -562,8 +562,8 @@
   "greenhouse:fleishmanhillard": {
    "employer": "FleishmanHillard",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 0,
    "matched": 0,
    "error": null
@@ -571,35 +571,35 @@
   "greenhouse:prophet": {
    "employer": "Prophet",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 17,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 20,
    "matched": 0,
    "error": null
   },
   "greenhouse:landor": {
    "employer": "Landor",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 69,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 64,
    "matched": 0,
    "error": null
   },
   "greenhouse:akqa": {
    "employer": "AKQA",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 53,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 52,
    "matched": 0,
    "error": null
   },
   "greenhouse:rapp": {
    "employer": "RAPP",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 8,
    "matched": 0,
    "error": null
@@ -607,17 +607,17 @@
   "greenhouse:5wpr": {
    "employer": "5WPR",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 4,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 5,
    "matched": 0,
    "error": null
   },
   "greenhouse:berlinrosen": {
    "employer": "BerlinRosen",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 17,
    "matched": 0,
    "error": null
@@ -625,8 +625,8 @@
   "greenhouse:golin": {
    "employer": "Golin",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 5,
    "matched": 0,
    "error": null
@@ -634,8 +634,8 @@
   "greenhouse:mbooth": {
    "employer": "M Booth",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 10,
    "matched": 0,
    "error": null
@@ -643,8 +643,8 @@
   "greenhouse:octagon": {
    "employer": "Octagon",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 4,
    "matched": 0,
    "error": null
@@ -652,8 +652,8 @@
   "greenhouse:wk": {
    "employer": "Wieden+Kennedy",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 15,
    "matched": 0,
    "error": null
@@ -661,17 +661,17 @@
   "greenhouse:powerdigitalmarketing": {
    "employer": "Power Digital",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 235,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 234,
    "matched": 0,
    "error": null
   },
   "greenhouse:whalar": {
    "employer": "Whalar",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 16,
    "matched": 0,
    "error": null
@@ -679,17 +679,17 @@
   "lever:ekimetrics": {
    "employer": "Ekimetrics",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 30,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 31,
    "matched": 0,
    "error": null
   },
   "lever:anomaly": {
    "employer": "Anomaly",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 2,
    "matched": 0,
    "error": null
@@ -697,8 +697,8 @@
   "ashby:jellyfish": {
    "employer": "Jellyfish",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 8,
    "matched": 0,
    "error": null
@@ -706,26 +706,26 @@
   "smartrecruiters:NBCUniversal3": {
    "employer": "NBCUniversal",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 449,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 435,
    "matched": 0,
    "error": null
   },
   "greenhouse:thenewyorktimes": {
    "employer": "The New York Times",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 121,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 122,
    "matched": 0,
    "error": null
   },
   "greenhouse:voxmedia": {
    "employer": "Vox Media",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 23,
    "matched": 0,
    "error": null
@@ -733,17 +733,17 @@
   "greenhouse:buzzfeed": {
    "employer": "BuzzFeed",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 5,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 7,
    "matched": 0,
    "error": null
   },
   "greenhouse:a24": {
    "employer": "A24",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 8,
    "matched": 0,
    "error": null
@@ -751,26 +751,26 @@
   "greenhouse:insider": {
    "employer": "Insider",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 4,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 5,
    "matched": 0,
    "error": null
   },
   "greenhouse:hearst": {
    "employer": "Hearst",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 420,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 416,
    "matched": 0,
    "error": null
   },
   "greenhouse:pmc": {
    "employer": "Penske Media",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 23,
    "matched": 0,
    "error": null
@@ -778,8 +778,8 @@
   "greenhouse:axios": {
    "employer": "Axios",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 40,
    "matched": 0,
    "error": null
@@ -787,26 +787,26 @@
   "greenhouse:barstoolsports": {
    "employer": "Barstool Sports",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 1,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 0,
    "matched": 0,
    "error": null
   },
   "greenhouse:seatgeek": {
    "employer": "SeatGeek",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 36,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 34,
    "matched": 0,
    "error": null
   },
   "greenhouse:roku": {
    "employer": "Roku",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 90,
    "matched": 0,
    "error": null
@@ -814,8 +814,8 @@
   "greenhouse:fubotv": {
    "employer": "Fubo",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 5,
    "matched": 0,
    "error": null
@@ -823,44 +823,44 @@
   "greenhouse:roblox": {
    "employer": "Roblox",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 255,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 253,
    "matched": 0,
    "error": null
   },
   "greenhouse:epicgames": {
    "employer": "Epic Games",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 103,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 105,
    "matched": 0,
    "error": null
   },
   "greenhouse:riotgames": {
    "employer": "Riot Games",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 187,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 192,
    "matched": 0,
    "error": null
   },
   "greenhouse:taketwo": {
    "employer": "Take-Two Interactive",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 35,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 40,
    "matched": 0,
    "error": null
   },
   "greenhouse:fanduel": {
    "employer": "FanDuel",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 110,
    "matched": 0,
    "error": null
@@ -868,25 +868,25 @@
   "greenhouse:feverup": {
    "employer": "Fever",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 594,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 590,
    "matched": 0,
    "error": null
   },
   "greenhouse:philadelphiaeagles": {
    "employer": "Philadelphia Eagles",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 3,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 1,
    "matched": 0,
    "error": null
   },
   "lever:spotify": {
    "employer": "Spotify",
    "ok": false,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
    "lastSuccess": "2026-12-08T13:13:23.816Z",
    "rawCount": 103,
    "matched": 0,
@@ -895,8 +895,8 @@
   "lever:Complex": {
    "employer": "Complex",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 36,
    "matched": 0,
    "error": null
@@ -904,17 +904,17 @@
   "lever:theathletic": {
    "employer": "The Athletic",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 6,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 7,
    "matched": 0,
    "error": null
   },
   "lever:morningbrew": {
    "employer": "Morning Brew",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 5,
    "matched": 0,
    "error": null
@@ -922,8 +922,8 @@
   "ashby:patreon": {
    "employer": "Patreon",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 15,
    "matched": 0,
    "error": null
@@ -931,8 +931,8 @@
   "ashby:substack": {
    "employer": "Substack",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 19,
    "matched": 0,
    "error": null
@@ -940,17 +940,17 @@
   "greenhouse:sothebys": {
    "employer": "Sotheby's",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 63,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 65,
    "matched": 1,
    "error": null
   },
   "greenhouse:mongodb": {
    "employer": "MongoDB",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 450,
    "matched": 0,
    "error": null
@@ -958,62 +958,62 @@
   "greenhouse:datadog": {
    "employer": "Datadog",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 403,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 401,
    "matched": 0,
    "error": null
   },
   "greenhouse:braze": {
    "employer": "Braze",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 401,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 388,
    "matched": 0,
    "error": null
   },
   "greenhouse:attentive": {
    "employer": "Attentive",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 37,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 36,
    "matched": 0,
    "error": null
   },
   "greenhouse:klaviyo": {
    "employer": "Klaviyo",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 133,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 132,
    "matched": 0,
    "error": null
   },
   "greenhouse:justworks": {
    "employer": "Justworks",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 91,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 89,
    "matched": 0,
    "error": null
   },
   "greenhouse:yext": {
    "employer": "Yext",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 32,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 29,
    "matched": 0,
    "error": null
   },
   "greenhouse:squarespace": {
    "employer": "Squarespace",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 23,
    "matched": 0,
    "error": null
@@ -1021,35 +1021,35 @@
   "greenhouse:pinterest": {
    "employer": "Pinterest",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 132,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 131,
    "matched": 0,
    "error": null
   },
   "greenhouse:reddit": {
    "employer": "Reddit",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 180,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 175,
    "matched": 0,
    "error": null
   },
   "greenhouse:discord": {
    "employer": "Discord",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 25,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 24,
    "matched": 0,
    "error": null
   },
   "greenhouse:figma": {
    "employer": "Figma",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 155,
    "matched": 0,
    "error": null
@@ -1057,17 +1057,17 @@
   "greenhouse:duolingo": {
    "employer": "Duolingo",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 60,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 61,
    "matched": 0,
    "error": null
   },
   "greenhouse:later": {
    "employer": "Later",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 27,
    "matched": 0,
    "error": null
@@ -1075,80 +1075,80 @@
   "greenhouse:ziprecruiter": {
    "employer": "ZipRecruiter",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 47,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 48,
    "matched": 0,
    "error": null
   },
   "greenhouse:airbnb": {
    "employer": "Airbnb",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 177,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 180,
    "matched": 0,
    "error": null
   },
   "greenhouse:zocdoc": {
    "employer": "Zocdoc",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 61,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 59,
    "matched": 0,
    "error": null
   },
   "greenhouse:oscar": {
    "employer": "Oscar Health",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 165,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 166,
    "matched": 0,
    "error": null
   },
   "greenhouse:flatironhealth": {
    "employer": "Flatiron Health",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 23,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 27,
    "matched": 0,
    "error": null
   },
   "greenhouse:hellofresh": {
    "employer": "HelloFresh",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 339,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 342,
    "matched": 0,
    "error": null
   },
   "greenhouse:sweetgreen": {
    "employer": "Sweetgreen",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 62,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 60,
    "matched": 0,
    "error": null
   },
   "greenhouse:olipop": {
    "employer": "Olipop",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 30,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 29,
    "matched": 0,
    "error": null
   },
   "greenhouse:misfitsmarket": {
    "employer": "Misfits Market",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 40,
    "matched": 0,
    "error": null
@@ -1156,35 +1156,35 @@
   "greenhouse:instacart": {
    "employer": "Instacart",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 101,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 89,
    "matched": 0,
    "error": null
   },
   "greenhouse:peloton": {
    "employer": "Peloton",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 47,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 50,
    "matched": 0,
    "error": null
   },
   "smartrecruiters:Equinox": {
    "employer": "Equinox",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 771,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 772,
    "matched": 0,
    "error": null
   },
   "ashby:away": {
    "employer": "Away",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 13,
    "matched": 0,
    "error": null
@@ -1192,53 +1192,53 @@
   "ashby:brooklinen": {
    "employer": "Brooklinen",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 4,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 7,
    "matched": 0,
    "error": null
   },
   "ashby:notion": {
    "employer": "Notion",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 171,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 172,
    "matched": 0,
    "error": null
   },
   "lever:palantir": {
    "employer": "Palantir",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 313,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 314,
    "matched": 0,
    "error": null
   },
   "lever:standtogether": {
    "employer": "Stand Together",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 68,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 63,
    "matched": 0,
    "error": null
   },
   "greenhouse:revloncorporate": {
    "employer": "Revlon",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 78,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 76,
    "matched": 0,
    "error": null
   },
   "greenhouse:bubbleskincare": {
    "employer": "Bubble Skincare",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 3,
    "matched": 0,
    "error": null
@@ -1246,17 +1246,17 @@
   "greenhouse:amorepacificusinc": {
    "employer": "Amorepacific US",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 41,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 40,
    "matched": 0,
    "error": null
   },
   "lever:elfbeauty": {
    "employer": "e.l.f. Beauty",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 49,
    "matched": 0,
    "error": null
@@ -1264,26 +1264,26 @@
   "greenhouse:khaite": {
    "employer": "KHAITE",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 16,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 13,
    "matched": 0,
    "error": null
   },
   "greenhouse:ringconcierge": {
    "employer": "Ring Concierge",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 7,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 9,
    "matched": 0,
    "error": null
   },
   "greenhouse:brilliantearth": {
    "employer": "Brilliant Earth",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 76,
    "matched": 0,
    "error": null
@@ -1291,17 +1291,17 @@
   "ashby:rothys": {
    "employer": "Rothy's",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 61,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 58,
    "matched": 0,
    "error": null
   },
   "greenhouse:financialtechnologypartners": {
    "employer": "Financial Technology Partners",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 23,
    "matched": 0,
    "error": null
@@ -1309,17 +1309,17 @@
   "greenhouse:ducerapartnerscampus": {
    "employer": "Ducera Partners",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 4,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 1,
    "matched": 0,
    "error": null
   },
   "greenhouse:solomonpartnersstudentsgraduates": {
    "employer": "Solomon Partners",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 3,
    "matched": 0,
    "error": null
@@ -1327,8 +1327,8 @@
   "greenhouse:generalatlantic": {
    "employer": "General Atlantic",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 15,
    "matched": 0,
    "error": null
@@ -1336,8 +1336,8 @@
   "greenhouse:gacampus": {
    "employer": "General Atlantic (Campus)",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 5,
    "matched": 0,
    "error": null
@@ -1345,8 +1345,8 @@
   "greenhouse:jordanparkgroup": {
    "employer": "Jordan Park",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 9,
    "matched": 0,
    "error": null
@@ -1354,17 +1354,17 @@
   "greenhouse:addepar1": {
    "employer": "Addepar",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 107,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 104,
    "matched": 0,
    "error": null
   },
   "greenhouse:perpay": {
    "employer": "Perpay",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 14,
    "matched": 0,
    "error": null
@@ -1372,26 +1372,26 @@
   "greenhouse:foundationriskpartners": {
    "employer": "Foundation Risk Partners",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 55,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 57,
    "matched": 1,
    "error": null
   },
   "greenhouse:orchestra": {
    "employer": "Orchestra",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 48,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 47,
    "matched": 0,
    "error": null
   },
   "greenhouse:dxacirca": {
    "employer": "IPG DXTRA (Circa)",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 1,
    "matched": 0,
    "error": null
@@ -1399,8 +1399,8 @@
   "greenhouse:caseagency": {
    "employer": "CASE Agency",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 4,
    "matched": 0,
    "error": null
@@ -1408,8 +1408,8 @@
   "greenhouse:matteprojects": {
    "employer": "MATTE Projects",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 7,
    "matched": 0,
    "error": null
@@ -1417,8 +1417,8 @@
   "greenhouse:adcouncil": {
    "employer": "Ad Council",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 4,
    "matched": 0,
    "error": null
@@ -1426,17 +1426,17 @@
   "greenhouse:sonymusicentertainment": {
    "employer": "Sony Music",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 99,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 97,
    "matched": 0,
    "error": null
   },
   "greenhouse:sonymusicinternshipsus": {
    "employer": "Sony Music (Internships)",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 10,
    "matched": 0,
    "error": null
@@ -1444,8 +1444,8 @@
   "greenhouse:fanaticscollectibles": {
    "employer": "Fanatics Collectibles",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 194,
    "matched": 0,
    "error": null
@@ -1453,17 +1453,17 @@
   "greenhouse:fanaticsinc": {
    "employer": "Fanatics",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 46,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 47,
    "matched": 0,
    "error": null
   },
   "greenhouse:excelsportsmanagement": {
    "employer": "Excel Sports Management",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 19,
    "matched": 0,
    "error": null
@@ -1471,8 +1471,8 @@
   "greenhouse:jomboymedia": {
    "employer": "Jomboy Media",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 10,
    "matched": 3,
    "error": null
@@ -1480,17 +1480,17 @@
   "lever:duetti": {
    "employer": "Duetti",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 18,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 19,
    "matched": 1,
    "error": null
   },
   "greenhouse:flowcode": {
    "employer": "Flowcode",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
    "rawCount": 16,
    "matched": 0,
    "error": null
@@ -1498,18 +1498,18 @@
   "greenhouse:doordashusa": {
    "employer": "DoorDash",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 402,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 405,
    "matched": 0,
    "error": null
   },
   "lever:farfetch": {
    "employer": "FARFETCH",
    "ok": true,
-   "lastAttempt": "2026-12-17T13:55:55.081Z",
-   "lastSuccess": "2026-12-17T13:55:55.081Z",
-   "rawCount": 46,
+   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "rawCount": 44,
    "matched": 0,
    "error": null
   }
@@ -1559,7 +1559,7 @@
     }
    ],
    "firstSeenAt": "2026-12-02T14:03:31.569Z",
-   "lastSeenAt": "2026-12-17T13:55:55.081Z",
+   "lastSeenAt": "2026-12-18T13:51:49.452Z",
    "status": "active",
    "closedAt": null
   },
@@ -1609,7 +1609,7 @@
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-17T13:55:55.081Z",
+   "lastSeenAt": "2026-12-18T13:51:49.452Z",
    "status": "active",
    "closedAt": null
   },
@@ -2237,7 +2237,7 @@
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-17T13:55:55.081Z",
+   "lastSeenAt": "2026-12-18T13:51:49.452Z",
    "status": "active",
    "closedAt": null
   },
@@ -2287,7 +2287,7 @@
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-17T13:55:55.081Z",
+   "lastSeenAt": "2026-12-18T13:51:49.452Z",
    "status": "active",
    "closedAt": null
   },
@@ -2337,7 +2337,7 @@
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-17T13:55:55.081Z",
+   "lastSeenAt": "2026-12-18T13:51:49.452Z",
    "status": "active",
    "closedAt": null
   },
@@ -2387,7 +2387,7 @@
     }
    ],
    "firstSeenAt": "2026-11-23T21:47:40.592Z",
-   "lastSeenAt": "2026-12-17T13:55:55.081Z",
+   "lastSeenAt": "2026-12-18T13:51:49.452Z",
    "status": "active",
    "closedAt": null
   },
@@ -2487,7 +2487,7 @@
     }
    ],
    "firstSeenAt": "2026-11-23T21:49:21.544Z",
-   "lastSeenAt": "2026-12-17T13:55:55.081Z",
+   "lastSeenAt": "2026-12-18T13:51:49.452Z",
    "status": "active",
    "closedAt": null
   },
@@ -2538,7 +2538,7 @@
     }
    ],
    "firstSeenAt": "2026-12-11T13:28:24.253Z",
-   "lastSeenAt": "2026-12-17T13:55:55.081Z",
+   "lastSeenAt": "2026-12-18T13:51:49.452Z",
    "status": "active",
    "closedAt": null
   },
@@ -2555,51 +2555,51 @@
    "term": "Summer 2027",
    "termInferred": false,
    "locations": [
-    "Camden, NJ",
-    "New York, NY"
+    "New York, NY",
+    "Camden, NJ"
    ],
    "regions": [
-    "nj",
-    "nyc"
+    "nyc",
+    "nj"
    ],
    "workplace": "",
    "postedAt": "2026-09-01T15:35:44.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218450007",
-   "postingUrl": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218450007",
+   "applyUrl": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218443007",
+   "postingUrl": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218443007",
    "pay": null,
    "eligibility": [
     "Candidates must be a rising junior and/or senior in their respective major",
     "Candidates must be actively enrolled in college"
    ],
    "employmentType": "",
-   "description": "Foundation Risk Partners – This internship is located onsite in our Camden, NJ office.\n\nFoundation Risk Partners , one of the fastest-growing insurance brokerage and consulting firms in the United States, is excited to welcome applicants for its 2027 Summer Internship Program located in Camden, NJ.\n\nThe eight-week program , beginning in June 2027 , is designed to provide students with an introduction into the business insurance industry and help prepare them for a career post-graduation. Interns will participate and contribute both individually and as a part of a team working on project-based assignments that involve meaningful professional experiences with case studies through multiple departments of an insurance brokerage firm as well as collaborative sales projects and competitive presentations with other regional internship programs.\n\nThroughout the program, interns will gain hands-on experience and develop professional skills in key areas such as:\n\n• Employee Benefit Sales and Operations\n\n• Risk Management Services\n\n• Partnerships with Key Insurance Carrier and Wholesale Brokers\n\n• Commercial Property & Casualty Insurance Sales and Operations\n\nInterns will collaborate closely with Regional Division Leaders and be supported by dedicated mentors, engaging in structured training sessions and industry-specific projects. By the end of the program, participants will have a solid understanding of Foundation Risk Partners’ services, internal departments, specialty divisions, along with a broader perspective of the commercial insurance industry.\n\nEducation:\n\n• Candidates must be actively enrolled in college\n\n• Candidates must be a rising junior and/or senior in their respective major\n\n• Candidates interested in exploring a career in the insurance industry\n\nCompetencies & Attributes:\n\n• Communication, collaboration and leadership abilities\n\n• Initiative and motivation to succeed\n\n• Strong analytical and problem-solving skills\n\n• Involvement in school organizations and activities\n\n• Proficient in Microsoft Office products\n\nThis range represents the estimated low and high end of the salary range for this position. Actual salaries will vary and may be above or below the range based on factors including but not limited to performance, location, and experience. The range listed is just one component of FRP's total compensation package for employees.\n\nPay Transparency Range\n$16 — $17 USD\n\nDisclaimer:\n\nWhile this job description is intended to be an accurate reflection of the job requirements, management reserves the right to modify, add, or remove duties from particular jobs and to assign other duties as necessary.\n\nEqual Employment Opportunity (EEO):\n\nFRP provides equal employment opportunity to qualified persons regardless of race, color, sex, religion, national origin, age, sexual orientation, gender identity, disability, veteran status, or any other classifications protected by law.\n\nBenefits:\n\nFRP offers a comprehensive range of health-related benefit options including medical, vision, and dental. We offer a 401(k) with company match, company paid life insurance, STD, LTD and a generous PTO policy starting at 18 days per year plus 10 paid holidays & 2 floating holidays!",
+   "description": "Foundation Risk Partners – This internship is located onsite in our New York, NY office.\n\nFoundation Risk Partners , one of the fastest-growing insurance brokerage and consulting firms in the United States, is excited to welcome applicants for its 2027 Summer Internship Program located in New York, NY.\n\nThe eight-week program , beginning in June 2027 , is designed to provide students with an introduction into the business insurance industry and help prepare them for a career post-graduation. Interns will participate and contribute both individually and as a part of a team working on project-based assignments that involve meaningful professional experiences with case studies through multiple departments of an insurance brokerage firm as well as collaborative sales projects and competitive presentations with other regional internship programs.\n\nThroughout the program, interns will gain hands-on experience and develop professional skills in key areas such as:\n\n• Employee Benefit Sales and Operations\n\n• Risk Management Services\n\n• Partnerships with Key Insurance Carrier and Wholesale Brokers\n\n• Commercial Property & Casualty Insurance Sales and Operations\n\nInterns will collaborate closely with Regional Division Leaders and be supported by dedicated mentors, engaging in structured training sessions and industry-specific projects. By the end of the program, participants will have a solid understanding of Foundation Risk Partners’ services, internal departments, specialty divisions, along with a broader perspective of the commercial insurance industry.\n\nEducation:\n\n• Candidates must be actively enrolled in college\n\n• Candidates must be a rising junior and/or senior in their respective major\n\n• Candidates interested in exploring a career in the insurance industry\n\nCompetencies & Attributes:\n\n• Communication, collaboration and leadership abilities\n\n• Initiative and motivation to succeed\n\n• Strong analytical and problem-solving skills\n\n• Involvement in school organizations and activities\n\n• Proficient in Microsoft Office products\n\nThis range represents the estimated low and high end of the salary range for this position. Actual salaries will vary and may be above or below the range based on factors including but not limited to performance, location, and experience. The range listed is just one component of FRP's total compensation package for employees.\n\nPay Transparency Range\n$16 — $17 USD\n\nDisclaimer:\n\nWhile this job description is intended to be an accurate reflection of the job requirements, management reserves the right to modify, add, or remove duties from particular jobs and to assign other duties as necessary.\n\nEqual Employment Opportunity (EEO):\n\nFRP provides equal employment opportunity to qualified persons regardless of race, color, sex, religion, national origin, age, sexual orientation, gender identity, disability, veteran status, or any other classifications protected by law.\n\nBenefits:\n\nFRP offers a comprehensive range of health-related benefit options including medical, vision, and dental. We offer a 401(k) with company match, company paid life insurance, STD, LTD and a generous PTO policy starting at 18 days per year plus 10 paid holidays & 2 floating holidays!",
    "source": {
     "key": "greenhouse:foundationriskpartners",
-    "jobId": "5218450007"
+    "jobId": "5218443007"
    },
    "key": "foundation-risk-partners|summer 2027 internship|Summer 2027",
    "applyLinks": [
     {
-     "label": "Camden, NJ",
-     "url": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218450007"
-    },
-    {
      "label": "New York, NY",
      "url": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218443007"
+    },
+    {
+     "label": "Camden, NJ",
+     "url": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218450007"
     }
    ],
    "sources": [
     {
      "key": "greenhouse:foundationriskpartners",
-     "jobId": "5218450007"
+     "jobId": "5218443007"
     },
     {
      "key": "greenhouse:foundationriskpartners",
-     "jobId": "5218443007"
+     "jobId": "5218450007"
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-17T13:55:55.081Z",
+   "lastSeenAt": "2026-12-18T13:51:49.452Z",
    "status": "active",
    "closedAt": null
   },
