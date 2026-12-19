@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "lastSuccessfulRefresh": "2026-12-18T13:52:01.730Z",
- "lastRunStartedAt": "2026-12-18T13:51:49.452Z",
+ "lastSuccessfulRefresh": "2026-12-19T13:38:59.297Z",
+ "lastRunStartedAt": "2026-12-19T13:38:51.837Z",
  "sourcesOk": 163,
  "sourcesTotal": 164,
  "config": {
@@ -40,26 +40,26 @@
   "greenhouse:glossier": {
    "employer": "Glossier",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 10,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 9,
    "matched": 0,
    "error": null
   },
   "greenhouse:soldejaneiro": {
    "employer": "Sol de Janeiro",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 37,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 36,
    "matched": 0,
    "error": null
   },
   "greenhouse:supergoop": {
    "employer": "Supergoop!",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 9,
    "matched": 0,
    "error": null
@@ -67,8 +67,8 @@
   "greenhouse:harrys": {
    "employer": "Harry's",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 12,
    "matched": 0,
    "error": null
@@ -76,8 +76,8 @@
   "ashby:billie": {
    "employer": "Billie",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 1,
    "matched": 0,
    "error": null
@@ -85,26 +85,26 @@
   "greenhouse:renttherunway": {
    "employer": "Rent the Runway",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 26,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 25,
    "matched": 0,
    "error": null
   },
   "greenhouse:reformation": {
    "employer": "Reformation",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 134,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 133,
    "matched": 0,
    "error": null
   },
   "greenhouse:everlane": {
    "employer": "Everlane",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 25,
    "matched": 0,
    "error": null
@@ -112,8 +112,8 @@
   "greenhouse:aimeleondore": {
    "employer": "Aimé Leon Dore",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 11,
    "matched": 0,
    "error": null
@@ -121,17 +121,17 @@
   "greenhouse:veronicabeard": {
    "employer": "Veronica Beard",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 74,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 73,
    "matched": 0,
    "error": null
   },
   "greenhouse:thirdlove": {
    "employer": "ThirdLove",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 9,
    "matched": 0,
    "error": null
@@ -139,8 +139,8 @@
   "greenhouse:cuyana": {
    "employer": "Cuyana",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 0,
    "matched": 0,
    "error": null
@@ -148,17 +148,17 @@
   "greenhouse:mejuri": {
    "employer": "Mejuri",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 156,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 134,
    "matched": 0,
    "error": null
   },
   "greenhouse:baublebar": {
    "employer": "BaubleBar",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 13,
    "matched": 0,
    "error": null
@@ -166,8 +166,8 @@
   "greenhouse:rebag": {
    "employer": "Rebag",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 16,
    "matched": 0,
    "error": null
@@ -175,8 +175,8 @@
   "greenhouse:stockx": {
    "employer": "StockX",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 18,
    "matched": 0,
    "error": null
@@ -184,17 +184,17 @@
   "greenhouse:aloyoga": {
    "employer": "Alo Yoga",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 430,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 421,
    "matched": 0,
    "error": null
   },
   "greenhouse:businessoffashion": {
    "employer": "The Business of Fashion",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 7,
    "matched": 0,
    "error": null
@@ -202,17 +202,17 @@
   "lever:goodamerican": {
    "employer": "Good American",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 9,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 8,
    "matched": 0,
    "error": null
   },
   "lever:vestiairecollective": {
    "employer": "Vestiaire Collective",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 16,
    "matched": 0,
    "error": null
@@ -220,8 +220,8 @@
   "lever:hypebeast": {
    "employer": "Hypebeast",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 19,
    "matched": 0,
    "error": null
@@ -229,8 +229,8 @@
   "ashby:poshmark": {
    "employer": "Poshmark",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 29,
    "matched": 0,
    "error": null
@@ -238,8 +238,8 @@
   "greenhouse:robinhood": {
    "employer": "Robinhood",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 214,
    "matched": 2,
    "error": null
@@ -247,8 +247,8 @@
   "greenhouse:stripe": {
    "employer": "Stripe",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 741,
    "matched": 0,
    "error": null
@@ -256,26 +256,26 @@
   "greenhouse:brex": {
    "employer": "Brex",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 274,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 283,
    "matched": 0,
    "error": null
   },
   "greenhouse:affirm": {
    "employer": "Affirm",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 215,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 219,
    "matched": 0,
    "error": null
   },
   "greenhouse:chime": {
    "employer": "Chime",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 76,
    "matched": 0,
    "error": null
@@ -283,8 +283,8 @@
   "greenhouse:sofi": {
    "employer": "SoFi",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 67,
    "matched": 0,
    "error": null
@@ -292,26 +292,26 @@
   "greenhouse:betterment": {
    "employer": "Betterment",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 19,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 17,
    "matched": 0,
    "error": null
   },
   "greenhouse:point72": {
    "employer": "Point72",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 199,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 200,
    "matched": 0,
    "error": null
   },
   "greenhouse:bridgewater89": {
    "employer": "Bridgewater Associates",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 14,
    "matched": 0,
    "error": null
@@ -319,17 +319,17 @@
   "greenhouse:schonfeld": {
    "employer": "Schonfeld",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 65,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 63,
    "matched": 0,
    "error": null
   },
   "greenhouse:gemini": {
    "employer": "Gemini",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 5,
    "matched": 0,
    "error": null
@@ -337,8 +337,8 @@
   "greenhouse:galaxydigitalservices": {
    "employer": "Galaxy",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 61,
    "matched": 1,
    "error": null
@@ -346,8 +346,8 @@
   "greenhouse:fiveringsllc": {
    "employer": "Five Rings",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 22,
    "matched": 0,
    "error": null
@@ -355,8 +355,8 @@
   "greenhouse:grahamcapitalmanagement": {
    "employer": "Graham Capital Management",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 12,
    "matched": 0,
    "error": null
@@ -364,17 +364,17 @@
   "greenhouse:mercury": {
    "employer": "Mercury",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 62,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 61,
    "matched": 0,
    "error": null
   },
   "greenhouse:payoneer": {
    "employer": "Payoneer",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 97,
    "matched": 0,
    "error": null
@@ -382,8 +382,8 @@
   "greenhouse:aqr": {
    "employer": "AQR Capital Management",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 48,
    "matched": 0,
    "error": null
@@ -391,8 +391,8 @@
   "greenhouse:janestreet": {
    "employer": "Jane Street",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 214,
    "matched": 0,
    "error": null
@@ -400,17 +400,17 @@
   "greenhouse:clearstreet": {
    "employer": "Clear Street",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 31,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 30,
    "matched": 0,
    "error": null
   },
   "greenhouse:carta": {
    "employer": "Carta",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 62,
    "matched": 0,
    "error": null
@@ -418,8 +418,8 @@
   "greenhouse:public": {
    "employer": "Public.com",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 6,
    "matched": 0,
    "error": null
@@ -427,17 +427,17 @@
   "lever:wealthfront": {
    "employer": "Wealthfront",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 13,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 12,
    "matched": 0,
    "error": null
   },
   "ashby:ramp": {
    "employer": "Ramp",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 183,
    "matched": 0,
    "error": null
@@ -445,17 +445,17 @@
   "ashby:plaid": {
    "employer": "Plaid",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 133,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 129,
    "matched": 0,
    "error": null
   },
   "ashby:paxos": {
    "employer": "Paxos",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 26,
    "matched": 0,
    "error": null
@@ -463,8 +463,8 @@
   "ashby:acorns": {
    "employer": "Acorns",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 8,
    "matched": 0,
    "error": null
@@ -472,71 +472,71 @@
   "ashby:nerdwallet": {
    "employer": "NerdWallet",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 19,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 20,
    "matched": 0,
    "error": null
   },
   "greenhouse:vaynermedia": {
    "employer": "VaynerMedia",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 84,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 82,
    "matched": 0,
    "error": null
   },
   "greenhouse:codeandtheory": {
    "employer": "Code and Theory",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 51,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 50,
    "matched": 0,
    "error": null
   },
   "greenhouse:hugeinc": {
    "employer": "Huge",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 16,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 14,
    "matched": 0,
    "error": null
   },
   "greenhouse:rga": {
    "employer": "R/GA",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 16,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 15,
    "matched": 0,
    "error": null
   },
   "greenhouse:monks": {
    "employer": "Monks",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 321,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 315,
    "matched": 0,
    "error": null
   },
   "greenhouse:dept": {
    "employer": "DEPT",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 214,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 228,
    "matched": 0,
    "error": null
   },
   "greenhouse:webershandwick": {
    "employer": "Weber Shandwick",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 21,
    "matched": 0,
    "error": null
@@ -544,8 +544,8 @@
   "greenhouse:wpp": {
    "employer": "WPP",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 191,
    "matched": 0,
    "error": null
@@ -553,8 +553,8 @@
   "greenhouse:interbrand": {
    "employer": "Interbrand",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 15,
    "matched": 0,
    "error": null
@@ -562,8 +562,8 @@
   "greenhouse:fleishmanhillard": {
    "employer": "FleishmanHillard",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 0,
    "matched": 0,
    "error": null
@@ -571,17 +571,17 @@
   "greenhouse:prophet": {
    "employer": "Prophet",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 20,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 25,
    "matched": 0,
    "error": null
   },
   "greenhouse:landor": {
    "employer": "Landor",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 64,
    "matched": 0,
    "error": null
@@ -589,17 +589,17 @@
   "greenhouse:akqa": {
    "employer": "AKQA",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 52,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 54,
    "matched": 0,
    "error": null
   },
   "greenhouse:rapp": {
    "employer": "RAPP",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 8,
    "matched": 0,
    "error": null
@@ -607,17 +607,17 @@
   "greenhouse:5wpr": {
    "employer": "5WPR",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 5,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 7,
    "matched": 0,
    "error": null
   },
   "greenhouse:berlinrosen": {
    "employer": "BerlinRosen",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 17,
    "matched": 0,
    "error": null
@@ -625,8 +625,8 @@
   "greenhouse:golin": {
    "employer": "Golin",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 5,
    "matched": 0,
    "error": null
@@ -634,17 +634,17 @@
   "greenhouse:mbooth": {
    "employer": "M Booth",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 10,
-   "matched": 0,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 21,
+   "matched": 10,
    "error": null
   },
   "greenhouse:octagon": {
    "employer": "Octagon",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 4,
    "matched": 0,
    "error": null
@@ -652,8 +652,8 @@
   "greenhouse:wk": {
    "employer": "Wieden+Kennedy",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 15,
    "matched": 0,
    "error": null
@@ -661,26 +661,26 @@
   "greenhouse:powerdigitalmarketing": {
    "employer": "Power Digital",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 234,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 235,
    "matched": 0,
    "error": null
   },
   "greenhouse:whalar": {
    "employer": "Whalar",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 16,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 15,
    "matched": 0,
    "error": null
   },
   "lever:ekimetrics": {
    "employer": "Ekimetrics",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 31,
    "matched": 0,
    "error": null
@@ -688,8 +688,8 @@
   "lever:anomaly": {
    "employer": "Anomaly",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 2,
    "matched": 0,
    "error": null
@@ -697,8 +697,8 @@
   "ashby:jellyfish": {
    "employer": "Jellyfish",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 8,
    "matched": 0,
    "error": null
@@ -706,26 +706,26 @@
   "smartrecruiters:NBCUniversal3": {
    "employer": "NBCUniversal",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 435,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 428,
    "matched": 0,
    "error": null
   },
   "greenhouse:thenewyorktimes": {
    "employer": "The New York Times",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 122,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 123,
    "matched": 0,
    "error": null
   },
   "greenhouse:voxmedia": {
    "employer": "Vox Media",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 23,
    "matched": 0,
    "error": null
@@ -733,17 +733,17 @@
   "greenhouse:buzzfeed": {
    "employer": "BuzzFeed",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 7,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 10,
    "matched": 0,
    "error": null
   },
   "greenhouse:a24": {
    "employer": "A24",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 8,
    "matched": 0,
    "error": null
@@ -751,8 +751,8 @@
   "greenhouse:insider": {
    "employer": "Insider",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 5,
    "matched": 0,
    "error": null
@@ -760,35 +760,35 @@
   "greenhouse:hearst": {
    "employer": "Hearst",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 416,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 414,
    "matched": 0,
    "error": null
   },
   "greenhouse:pmc": {
    "employer": "Penske Media",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 23,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 24,
    "matched": 0,
    "error": null
   },
   "greenhouse:axios": {
    "employer": "Axios",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 40,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 41,
    "matched": 0,
    "error": null
   },
   "greenhouse:barstoolsports": {
    "employer": "Barstool Sports",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 0,
    "matched": 0,
    "error": null
@@ -796,8 +796,8 @@
   "greenhouse:seatgeek": {
    "employer": "SeatGeek",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 34,
    "matched": 0,
    "error": null
@@ -805,8 +805,8 @@
   "greenhouse:roku": {
    "employer": "Roku",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 90,
    "matched": 0,
    "error": null
@@ -814,8 +814,8 @@
   "greenhouse:fubotv": {
    "employer": "Fubo",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 5,
    "matched": 0,
    "error": null
@@ -823,17 +823,17 @@
   "greenhouse:roblox": {
    "employer": "Roblox",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 253,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 258,
    "matched": 0,
    "error": null
   },
   "greenhouse:epicgames": {
    "employer": "Epic Games",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 105,
    "matched": 0,
    "error": null
@@ -841,44 +841,44 @@
   "greenhouse:riotgames": {
    "employer": "Riot Games",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 192,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 191,
    "matched": 0,
    "error": null
   },
   "greenhouse:taketwo": {
    "employer": "Take-Two Interactive",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 40,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 41,
    "matched": 0,
    "error": null
   },
   "greenhouse:fanduel": {
    "employer": "FanDuel",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 110,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 105,
    "matched": 0,
    "error": null
   },
   "greenhouse:feverup": {
    "employer": "Fever",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 590,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 588,
    "matched": 0,
    "error": null
   },
   "greenhouse:philadelphiaeagles": {
    "employer": "Philadelphia Eagles",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 1,
    "matched": 0,
    "error": null
@@ -886,7 +886,7 @@
   "lever:spotify": {
    "employer": "Spotify",
    "ok": false,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
    "lastSuccess": "2026-12-08T13:13:23.816Z",
    "rawCount": 103,
    "matched": 0,
@@ -895,8 +895,8 @@
   "lever:Complex": {
    "employer": "Complex",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 36,
    "matched": 0,
    "error": null
@@ -904,8 +904,8 @@
   "lever:theathletic": {
    "employer": "The Athletic",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 7,
    "matched": 0,
    "error": null
@@ -913,26 +913,26 @@
   "lever:morningbrew": {
    "employer": "Morning Brew",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 5,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 4,
    "matched": 0,
    "error": null
   },
   "ashby:patreon": {
    "employer": "Patreon",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 15,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 11,
    "matched": 0,
    "error": null
   },
   "ashby:substack": {
    "employer": "Substack",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 19,
    "matched": 0,
    "error": null
@@ -940,62 +940,62 @@
   "greenhouse:sothebys": {
    "employer": "Sotheby's",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 65,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 62,
    "matched": 1,
    "error": null
   },
   "greenhouse:mongodb": {
    "employer": "MongoDB",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 450,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 455,
    "matched": 0,
    "error": null
   },
   "greenhouse:datadog": {
    "employer": "Datadog",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 401,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 392,
    "matched": 0,
    "error": null
   },
   "greenhouse:braze": {
    "employer": "Braze",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 388,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 377,
    "matched": 0,
    "error": null
   },
   "greenhouse:attentive": {
    "employer": "Attentive",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 36,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 35,
    "matched": 0,
    "error": null
   },
   "greenhouse:klaviyo": {
    "employer": "Klaviyo",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 132,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 131,
    "matched": 0,
    "error": null
   },
   "greenhouse:justworks": {
    "employer": "Justworks",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 89,
    "matched": 0,
    "error": null
@@ -1003,35 +1003,35 @@
   "greenhouse:yext": {
    "employer": "Yext",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 29,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 27,
    "matched": 0,
    "error": null
   },
   "greenhouse:squarespace": {
    "employer": "Squarespace",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 23,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 20,
    "matched": 0,
    "error": null
   },
   "greenhouse:pinterest": {
    "employer": "Pinterest",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 131,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 129,
    "matched": 0,
    "error": null
   },
   "greenhouse:reddit": {
    "employer": "Reddit",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 175,
    "matched": 0,
    "error": null
@@ -1039,26 +1039,26 @@
   "greenhouse:discord": {
    "employer": "Discord",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 24,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 23,
    "matched": 0,
    "error": null
   },
   "greenhouse:figma": {
    "employer": "Figma",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 155,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 152,
    "matched": 0,
    "error": null
   },
   "greenhouse:duolingo": {
    "employer": "Duolingo",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 61,
    "matched": 0,
    "error": null
@@ -1066,8 +1066,8 @@
   "greenhouse:later": {
    "employer": "Later",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 27,
    "matched": 0,
    "error": null
@@ -1075,8 +1075,8 @@
   "greenhouse:ziprecruiter": {
    "employer": "ZipRecruiter",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 48,
    "matched": 0,
    "error": null
@@ -1084,17 +1084,17 @@
   "greenhouse:airbnb": {
    "employer": "Airbnb",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 180,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 189,
    "matched": 0,
    "error": null
   },
   "greenhouse:zocdoc": {
    "employer": "Zocdoc",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 59,
    "matched": 0,
    "error": null
@@ -1102,8 +1102,8 @@
   "greenhouse:oscar": {
    "employer": "Oscar Health",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 166,
    "matched": 0,
    "error": null
@@ -1111,17 +1111,17 @@
   "greenhouse:flatironhealth": {
    "employer": "Flatiron Health",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 27,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 34,
    "matched": 0,
    "error": null
   },
   "greenhouse:hellofresh": {
    "employer": "HelloFresh",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 342,
    "matched": 0,
    "error": null
@@ -1129,8 +1129,8 @@
   "greenhouse:sweetgreen": {
    "employer": "Sweetgreen",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 60,
    "matched": 0,
    "error": null
@@ -1138,17 +1138,17 @@
   "greenhouse:olipop": {
    "employer": "Olipop",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 29,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 30,
    "matched": 0,
    "error": null
   },
   "greenhouse:misfitsmarket": {
    "employer": "Misfits Market",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 40,
    "matched": 0,
    "error": null
@@ -1156,17 +1156,17 @@
   "greenhouse:instacart": {
    "employer": "Instacart",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 89,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 82,
    "matched": 0,
    "error": null
   },
   "greenhouse:peloton": {
    "employer": "Peloton",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 50,
    "matched": 0,
    "error": null
@@ -1174,17 +1174,17 @@
   "smartrecruiters:Equinox": {
    "employer": "Equinox",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 772,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 782,
    "matched": 0,
    "error": null
   },
   "ashby:away": {
    "employer": "Away",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 13,
    "matched": 0,
    "error": null
@@ -1192,8 +1192,8 @@
   "ashby:brooklinen": {
    "employer": "Brooklinen",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 7,
    "matched": 0,
    "error": null
@@ -1201,44 +1201,44 @@
   "ashby:notion": {
    "employer": "Notion",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 172,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 173,
    "matched": 0,
    "error": null
   },
   "lever:palantir": {
    "employer": "Palantir",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 314,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 315,
    "matched": 0,
    "error": null
   },
   "lever:standtogether": {
    "employer": "Stand Together",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 63,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 61,
    "matched": 0,
    "error": null
   },
   "greenhouse:revloncorporate": {
    "employer": "Revlon",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 76,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 75,
    "matched": 0,
    "error": null
   },
   "greenhouse:bubbleskincare": {
    "employer": "Bubble Skincare",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 3,
    "matched": 0,
    "error": null
@@ -1246,8 +1246,8 @@
   "greenhouse:amorepacificusinc": {
    "employer": "Amorepacific US",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 40,
    "matched": 0,
    "error": null
@@ -1255,8 +1255,8 @@
   "lever:elfbeauty": {
    "employer": "e.l.f. Beauty",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 49,
    "matched": 0,
    "error": null
@@ -1264,17 +1264,17 @@
   "greenhouse:khaite": {
    "employer": "KHAITE",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 13,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 11,
    "matched": 0,
    "error": null
   },
   "greenhouse:ringconcierge": {
    "employer": "Ring Concierge",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 9,
    "matched": 0,
    "error": null
@@ -1282,8 +1282,8 @@
   "greenhouse:brilliantearth": {
    "employer": "Brilliant Earth",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 76,
    "matched": 0,
    "error": null
@@ -1291,17 +1291,17 @@
   "ashby:rothys": {
    "employer": "Rothy's",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 58,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 57,
    "matched": 0,
    "error": null
   },
   "greenhouse:financialtechnologypartners": {
    "employer": "Financial Technology Partners",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 23,
    "matched": 0,
    "error": null
@@ -1309,8 +1309,8 @@
   "greenhouse:ducerapartnerscampus": {
    "employer": "Ducera Partners",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 1,
    "matched": 0,
    "error": null
@@ -1318,8 +1318,8 @@
   "greenhouse:solomonpartnersstudentsgraduates": {
    "employer": "Solomon Partners",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 3,
    "matched": 0,
    "error": null
@@ -1327,17 +1327,17 @@
   "greenhouse:generalatlantic": {
    "employer": "General Atlantic",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 15,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 12,
    "matched": 0,
    "error": null
   },
   "greenhouse:gacampus": {
    "employer": "General Atlantic (Campus)",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 5,
    "matched": 0,
    "error": null
@@ -1345,8 +1345,8 @@
   "greenhouse:jordanparkgroup": {
    "employer": "Jordan Park",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 9,
    "matched": 0,
    "error": null
@@ -1354,44 +1354,44 @@
   "greenhouse:addepar1": {
    "employer": "Addepar",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 104,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 106,
    "matched": 0,
    "error": null
   },
   "greenhouse:perpay": {
    "employer": "Perpay",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 14,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 13,
    "matched": 0,
    "error": null
   },
   "greenhouse:foundationriskpartners": {
    "employer": "Foundation Risk Partners",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 57,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 56,
    "matched": 1,
    "error": null
   },
   "greenhouse:orchestra": {
    "employer": "Orchestra",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 47,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 49,
    "matched": 0,
    "error": null
   },
   "greenhouse:dxacirca": {
    "employer": "IPG DXTRA (Circa)",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 1,
    "matched": 0,
    "error": null
@@ -1399,8 +1399,8 @@
   "greenhouse:caseagency": {
    "employer": "CASE Agency",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 4,
    "matched": 0,
    "error": null
@@ -1408,8 +1408,8 @@
   "greenhouse:matteprojects": {
    "employer": "MATTE Projects",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 7,
    "matched": 0,
    "error": null
@@ -1417,8 +1417,8 @@
   "greenhouse:adcouncil": {
    "employer": "Ad Council",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 4,
    "matched": 0,
    "error": null
@@ -1426,17 +1426,17 @@
   "greenhouse:sonymusicentertainment": {
    "employer": "Sony Music",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 97,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 99,
    "matched": 0,
    "error": null
   },
   "greenhouse:sonymusicinternshipsus": {
    "employer": "Sony Music (Internships)",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 10,
    "matched": 0,
    "error": null
@@ -1444,17 +1444,17 @@
   "greenhouse:fanaticscollectibles": {
    "employer": "Fanatics Collectibles",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 194,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 200,
    "matched": 0,
    "error": null
   },
   "greenhouse:fanaticsinc": {
    "employer": "Fanatics",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 47,
    "matched": 0,
    "error": null
@@ -1462,17 +1462,17 @@
   "greenhouse:excelsportsmanagement": {
    "employer": "Excel Sports Management",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 19,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 20,
    "matched": 0,
    "error": null
   },
   "greenhouse:jomboymedia": {
    "employer": "Jomboy Media",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 10,
    "matched": 3,
    "error": null
@@ -1480,17 +1480,17 @@
   "lever:duetti": {
    "employer": "Duetti",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 19,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 20,
    "matched": 1,
    "error": null
   },
   "greenhouse:flowcode": {
    "employer": "Flowcode",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
    "rawCount": 16,
    "matched": 0,
    "error": null
@@ -1498,23 +1498,506 @@
   "greenhouse:doordashusa": {
    "employer": "DoorDash",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 405,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 389,
    "matched": 0,
    "error": null
   },
   "lever:farfetch": {
    "employer": "FARFETCH",
    "ok": true,
-   "lastAttempt": "2026-12-18T13:51:49.452Z",
-   "lastSuccess": "2026-12-18T13:51:49.452Z",
-   "rawCount": 44,
+   "lastAttempt": "2026-12-19T13:38:51.837Z",
+   "lastSuccess": "2026-12-19T13:38:51.837Z",
+   "rawCount": 47,
    "matched": 0,
    "error": null
   }
  },
  "listings": [
+  {
+   "id": "0kr67ci",
+   "company": "M Booth",
+   "title": "Summer 2027 Intern, Strategic Partnerships",
+   "industries": [
+    "Agencies"
+   ],
+   "roles": [
+    "Social Media",
+    "Sales"
+   ],
+   "term": "Summer 2027",
+   "termInferred": false,
+   "locations": [
+    "New York, NY"
+   ],
+   "regions": [
+    "nyc"
+   ],
+   "workplace": "",
+   "postedAt": "2026-12-18T16:27:09.000Z",
+   "applyUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987775002",
+   "postingUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987775002",
+   "pay": "$20/hour",
+   "eligibility": [],
+   "employmentType": "",
+   "description": "Who We Are:\n\nAt M Booth, we produce award-winning, culturally-resonant, and buzz-worthy campaigns that move key audiences to action.\n\nWe are relentlessly passionate about our clients and their business, whether that means developing scrappy campaigns and content that breaks through, maximizing earned to reach key audiences, leading in digital innovation, or unleashing insights that unlock ideas that win in the marketplace. And we have a bold belief that our work can and should contribute to an equitable world.\n\nOur agency was born 40 years ago with entrepreneurial roots, a people-first culture, and a passion for creativity and innovation. As we look to the future we believe Only the Bold will make a lasting impact and change. From culture to creative, in today’s world BOLD moves everything we do.\n\nThis is an exciting opportunity to learn from industry leaders, experience *inspiring* agency life, and work on real projects for our INCREDIBLE clients. We are looking for a Summer 2027 Intern to join our Strategic Partnerships practice group!\n\nPlease note there are multiple openings for our summer internship program, if you are interested in STRATEGIC PARTNERSHIPS / Entertainment please apply to this role!\n\nWhat you can expect as a M Booth Intern:\n\nYou will collaborate on team brainstorms, media and influencer outreach, and event coordination. This is a great opportunity for an aspiring entry-level candidate to grow with hands-on client work.\n\nWe also want our interns to work together. You will have the opportunity to collaborate on a summer internship project that you will present to the M Booth leadership team (and possibly a client!) at the end of the program!\n\nKey Responsibilities (this varies depending on what team you’re assigned to):\n\n• Build and maintain media monitoring and lists\n\n• Compose press materials\n\n• Work with external vendors\n\n• Conduct research online on client and competitors, market landscape, media landscape\n\n• Create and maintain online media and blogger lists, monitoring coverage\n\n• Community management and social listening\n\n• Influencer research\n\n• Competitor research\n\n• Social Media monitoring\n\n• Social copywriting\n\n• Infographics, design, illustrations\n\n• Infographics, design, illustrations\n\nOperational Details:\n\n• Duration: June 1st, 2026-August 6th, 2026\n\n• Hours: 40 hours/week\n\n• Compensation: $20/hour\n\n• Location: New York office only\n\nM Booth & Associates is an equal opportunity employer. All candidates will be considered for employment without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.",
+   "source": {
+    "key": "greenhouse:mbooth",
+    "jobId": "8987775002"
+   },
+   "key": "m-booth|summer 2027 intern strategic partnerships|Summer 2027",
+   "applyLinks": [
+    {
+     "label": "New York, NY",
+     "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987775002"
+    }
+   ],
+   "sources": [
+    {
+     "key": "greenhouse:mbooth",
+     "jobId": "8987775002"
+    }
+   ],
+   "firstSeenAt": "2026-12-19T13:38:51.837Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
+   "status": "active",
+   "closedAt": null
+  },
+  {
+   "id": "1tx4qpl",
+   "company": "M Booth",
+   "title": "Summer 2027 Intern, FAM (Food, Fitness and More)",
+   "industries": [
+    "Agencies"
+   ],
+   "roles": [
+    "Social Media"
+   ],
+   "term": "Summer 2027",
+   "termInferred": false,
+   "locations": [
+    "New York, NY"
+   ],
+   "regions": [
+    "nyc"
+   ],
+   "workplace": "",
+   "postedAt": "2026-12-18T16:27:04.000Z",
+   "applyUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987768002",
+   "postingUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987768002",
+   "pay": "$20/hour",
+   "eligibility": [],
+   "employmentType": "",
+   "description": "Who We Are:\n\nAt M Booth, we produce award-winning, culturally-resonant, and buzz-worthy campaigns that move key audiences to action.\n\nWe are relentlessly passionate about our clients and their business, whether that means developing scrappy campaigns and content that breaks through, maximizing earned to reach key audiences, leading in digital innovation, or unleashing insights that unlock ideas that win in the marketplace. And we have a bold belief that our work can and should contribute to an equitable world.\n\nOur agency was born 40 years ago with entrepreneurial roots, a people-first culture, and a passion for creativity and innovation. As we look to the future we believe Only the Bold will make a lasting impact and change. From culture to creative, in today’s world BOLD moves everything we do.\n\nThis is an exciting opportunity to learn from industry leaders, experience *inspiring* agency life, and work on real projects for our INCREDIBLE clients. We are looking for a Summer 2027 Intern to join our FAM (Food, Fitness and More) practice group!\n\nPlease note there are multiple openings for our summer internship program, if you are interested in FAM (Food, Fitness and More) - please apply to this role!\n\nWhat you can expect as a M Booth Intern:\n\nYou will collaborate on team brainstorms, media and influencer outreach, and event coordination. This is a great opportunity for an aspiring entry-level candidate to grow with hands-on client work.\n\nWe also want our interns to work together. You will have the opportunity to collaborate on a summer internship project that you will present to the M Booth leadership team (and possibly a client!) at the end of the program!\n\nKey Responsibilities (this varies depending on what team you’re assigned to):\n\n• Build and maintain media monitoring and lists\n\n• Compose press materials\n\n• Work with external vendors\n\n• Conduct research online on client and competitors, market landscape, media landscape\n\n• Create and maintain online media and blogger lists, monitoring coverage\n\n• Community management and social listening\n\n• Influencer research\n\n• Competitor research\n\n• Social Media monitoring\n\n• Social copywriting\n\n• Infographics, design, illustrations\n\nOperational Details:\n\n• Duration: June 1st, 2026-August 6th, 2026\n\n• Hours: 40 hours/week\n\n• Compensation: $20/hour\n\n• Location: New York office only\n\nM Booth & Associates is an equal opportunity employer. All candidates will be considered for employment without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.",
+   "source": {
+    "key": "greenhouse:mbooth",
+    "jobId": "8987768002"
+   },
+   "key": "m-booth|summer 2027 intern fam food fitness and more|Summer 2027",
+   "applyLinks": [
+    {
+     "label": "New York, NY",
+     "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987768002"
+    }
+   ],
+   "sources": [
+    {
+     "key": "greenhouse:mbooth",
+     "jobId": "8987768002"
+    }
+   ],
+   "firstSeenAt": "2026-12-19T13:38:51.837Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
+   "status": "active",
+   "closedAt": null
+  },
+  {
+   "id": "0hsmvlk",
+   "company": "M Booth",
+   "title": "Summer 2027 Intern, Creative",
+   "industries": [
+    "Agencies"
+   ],
+   "roles": [
+    "Social Media"
+   ],
+   "term": "Summer 2027",
+   "termInferred": false,
+   "locations": [
+    "New York, NY"
+   ],
+   "regions": [
+    "nyc"
+   ],
+   "workplace": "",
+   "postedAt": "2026-12-18T16:26:58.000Z",
+   "applyUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987757002",
+   "postingUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987757002",
+   "pay": "$20/hour",
+   "eligibility": [],
+   "employmentType": "",
+   "description": "Who We Are:\n\nAt M Booth, we produce award-winning, culturally-resonant, and buzz-worthy campaigns that move key audiences to action.\n\nWe are relentlessly passionate about our clients and their business, whether that means developing scrappy campaigns and content that breaks through, maximizing earned to reach key audiences, leading in digital innovation, or unleashing insights that unlock ideas that win in the marketplace. And we have a bold belief that our work can and should contribute to an equitable world.\n\nOur agency was born 40 years ago with entrepreneurial roots, a people-first culture, and a passion for creativity and innovation. As we look to the future we believe Only the Bold will make a lasting impact and change. From culture to creative, in today’s world BOLD moves everything we do.\n\nThis is an exciting opportunity to learn from industry leaders, experience *inspiring* agency life, and work on real projects for our INCREDIBLE clients. We are looking for a Summer 2027 Intern to join our Creative practice group!\n\nPlease note there are multiple openings for our summer internship program, if you are interested in CREATIVE- please apply to this role!\n\nWhat you can expect as a M Booth Intern:\n\nYou will collaborate on team brainstorms, media and influencer outreach, and event coordination. This is a great opportunity for an aspiring entry-level candidate to grow with hands-on client work.\n\nWe also want our interns to work together. You will have the opportunity to collaborate on a summer internship project that you will present to the M Booth leadership team (and possibly a client!) at the end of the program!\n\nKey Responsibilities (this varies depending on what team you’re assigned to):\n\n• Build and maintain media monitoring and lists\n\n• Compose press materials\n\n• Work with external vendors\n\n• Conduct research online on client and competitors, market landscape, media landscape\n\n• Create and maintain online media and blogger lists, monitoring coverage\n\n• Community management and social listening\n\n• Influencer research\n\n• Competitor research\n\n• Social Media monitoring\n\n• Social copywriting\n\n• Infographics, design, illustrations\n\nOperational Details:\n\n• Duration: June 1st, 2026-August 6th, 2026\n\n• Hours: 40 hours/week\n\n• Compensation: $20/hour\n\n• Location: New York office only\n\nM Booth & Associates is an equal opportunity employer. All candidates will be considered for employment without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.",
+   "source": {
+    "key": "greenhouse:mbooth",
+    "jobId": "8987757002"
+   },
+   "key": "m-booth|summer 2027 intern creative|Summer 2027",
+   "applyLinks": [
+    {
+     "label": "New York, NY",
+     "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987757002"
+    }
+   ],
+   "sources": [
+    {
+     "key": "greenhouse:mbooth",
+     "jobId": "8987757002"
+    }
+   ],
+   "firstSeenAt": "2026-12-19T13:38:51.837Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
+   "status": "active",
+   "closedAt": null
+  },
+  {
+   "id": "0n1j73z",
+   "company": "M Booth",
+   "title": "Summer 2027 Intern, Media",
+   "industries": [
+    "Agencies"
+   ],
+   "roles": [
+    "Social Media"
+   ],
+   "term": "Summer 2027",
+   "termInferred": false,
+   "locations": [
+    "New York, NY"
+   ],
+   "regions": [
+    "nyc"
+   ],
+   "workplace": "",
+   "postedAt": "2026-12-18T16:26:52.000Z",
+   "applyUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987732002",
+   "postingUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987732002",
+   "pay": "$20/hour",
+   "eligibility": [],
+   "employmentType": "",
+   "description": "Who We Are:\n\nAt M Booth, we produce award-winning, culturally-resonant, and buzz-worthy campaigns that move key audiences to action.\n\nWe are relentlessly passionate about our clients and their business, whether that means developing scrappy campaigns and content that breaks through, maximizing earned to reach key audiences, leading in digital innovation, or unleashing insights that unlock ideas that win in the marketplace. And we have a bold belief that our work can and should contribute to an equitable world.\n\nOur agency was born 40 years ago with entrepreneurial roots, a people-first culture, and a passion for creativity and innovation. As we look to the future we believe Only the Bold will make a lasting impact and change. From culture to creative, in today’s world BOLD moves everything we do.\n\nThis is an exciting opportunity to learn from industry leaders, experience *inspiring* agency life, and work on real projects for our INCREDIBLE clients. We are looking for a Summer 2027 Intern to join our PR Media practice group!\n\nPlease note there are multiple openings for our summer internship program, if you are interested in MEDIA - please apply to this role!\n\nWhat you can expect as a M Booth Intern:\n\nYou will collaborate on team brainstorms, media and influencer outreach, and event coordination. This is a great opportunity for an aspiring entry-level candidate to grow with hands-on client work.\n\nWe also want our interns to work together. You will have the opportunity to collaborate on a summer internship project that you will present to the M Booth leadership team (and possibly a client!) at the end of the program!\n\nKey Responsibilities (this varies depending on what team you’re assigned to):\n\n• Build and maintain media monitoring and lists\n\n• Compose press materials\n\n• Work with external vendors\n\n• Conduct research online on client and competitors, market landscape, media landscape\n\n• Create and maintain online media and blogger lists, monitoring coverage\n\n• Community management and social listening\n\n• Influencer research\n\n• Competitor research\n\n• Social Media monitoring\n\n• Social copywriting\n\n• Infographics, design, illustrations\n\nOperational Details:\n\n• Duration: June 1st, 2026-August 6th, 2026\n\n• Hours: 40 hours/week\n\n• Compensation: $20/hour\n\n• Location: New York office only\n\nM Booth & Associates is an equal opportunity employer. All candidates will be considered for employment without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.",
+   "source": {
+    "key": "greenhouse:mbooth",
+    "jobId": "8987732002"
+   },
+   "key": "m-booth|summer 2027 intern media|Summer 2027",
+   "applyLinks": [
+    {
+     "label": "New York, NY",
+     "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987732002"
+    }
+   ],
+   "sources": [
+    {
+     "key": "greenhouse:mbooth",
+     "jobId": "8987732002"
+    }
+   ],
+   "firstSeenAt": "2026-12-19T13:38:51.837Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
+   "status": "active",
+   "closedAt": null
+  },
+  {
+   "id": "0sfhfl0",
+   "company": "M Booth",
+   "title": "Summer 2027 Intern, Lifestyle Digital",
+   "industries": [
+    "Agencies"
+   ],
+   "roles": [
+    "Social Media"
+   ],
+   "term": "Summer 2027",
+   "termInferred": false,
+   "locations": [
+    "New York, NY"
+   ],
+   "regions": [
+    "nyc"
+   ],
+   "workplace": "",
+   "postedAt": "2026-12-18T16:26:41.000Z",
+   "applyUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987713002",
+   "postingUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987713002",
+   "pay": "$20/hour",
+   "eligibility": [],
+   "employmentType": "",
+   "description": "Who We Are:\n\nAt M Booth, we produce award-winning, culturally-resonant, and buzz-worthy campaigns that move key audiences to action.\n\nWe are relentlessly passionate about our clients and their business, whether that means developing scrappy campaigns and content that breaks through, maximizing earned to reach key audiences, leading in digital innovation, or unleashing insights that unlock ideas that win in the marketplace. And we have a bold belief that our work can and should contribute to an equitable world.\n\nOur agency was born 40 years ago with entrepreneurial roots, a people-first culture, and a passion for creativity and innovation. As we look to the future we believe Only the Bold will make a lasting impact and change. From culture to creative, in today’s world BOLD moves everything we do.\n\nThis is an exciting opportunity to learn from industry leaders, experience *inspiring* agency life, and work on real projects for our INCREDIBLE clients. We are looking for a Summer 2027 Intern to join our Lifestyle Digital practice group!\n\nPlease note there are multiple openings for our summer internship program, if you are interested in LIFESTYLE, DIGITAL - please apply to this role!\n\nWhat you can expect as a M Booth Intern:\n\nYou will collaborate on team brainstorms, media and influencer outreach, and event coordination. This is a great opportunity for an aspiring entry-level candidate to grow with hands-on client work.\n\nWe also want our interns to work together. You will have the opportunity to collaborate on a summer internship project that you will present to the M Booth leadership team (and possibly a client!) at the end of the program!\n\nKey Responsibilities (this varies depending on what team you’re assigned to):\n\n• Build and maintain media monitoring and lists\n\n• Compose press materials\n\n• Work with external vendors\n\n• Conduct research online on client and competitors, market landscape, media landscape\n\n• Create and maintain online media and blogger lists, monitoring coverage\n\n• Community management and social listening\n\n• Influencer research\n\n• Competitor research\n\n• Social Media monitoring\n\n• Social copywriting\n\n• Infographics, design, illustrations\n\nOperational Details:\n\n• Duration: June 1st, 2026-August 6th, 2026\n\n• Hours: 40 hours/week\n\n• Compensation: $20/hour\n\n• Location: New York office only\n\nM Booth & Associates is an equal opportunity employer. All candidates will be considered for employment without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.",
+   "source": {
+    "key": "greenhouse:mbooth",
+    "jobId": "8987713002"
+   },
+   "key": "m-booth|summer 2027 intern lifestyle digital|Summer 2027",
+   "applyLinks": [
+    {
+     "label": "New York, NY",
+     "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987713002"
+    }
+   ],
+   "sources": [
+    {
+     "key": "greenhouse:mbooth",
+     "jobId": "8987713002"
+    }
+   ],
+   "firstSeenAt": "2026-12-19T13:38:51.837Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
+   "status": "active",
+   "closedAt": null
+  },
+  {
+   "id": "1lbpmga",
+   "company": "M Booth",
+   "title": "Summer 2027 Intern, Influencer",
+   "industries": [
+    "Agencies"
+   ],
+   "roles": [
+    "Marketing",
+    "Social Media"
+   ],
+   "term": "Summer 2027",
+   "termInferred": false,
+   "locations": [
+    "New York, NY"
+   ],
+   "regions": [
+    "nyc"
+   ],
+   "workplace": "",
+   "postedAt": "2026-12-18T16:26:35.000Z",
+   "applyUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987708002",
+   "postingUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987708002",
+   "pay": "$20/hour",
+   "eligibility": [],
+   "employmentType": "",
+   "description": "Who We Are:\n\nAt M Booth, we produce award-winning, culturally-resonant, and buzz-worthy campaigns that move key audiences to action.\n\nWe are relentlessly passionate about our clients and their business, whether that means developing scrappy campaigns and content that breaks through, maximizing earned to reach key audiences, leading in digital innovation, or unleashing insights that unlock ideas that win in the marketplace. And we have a bold belief that our work can and should contribute to an equitable world.\n\nOur agency was born 40 years ago with entrepreneurial roots, a people-first culture, and a passion for creativity and innovation. As we look to the future we believe Only the Bold will make a lasting impact and change. From culture to creative, in today’s world BOLD moves everything we do.\n\nThis is an exciting opportunity to learn from industry leaders, experience *inspiring* agency life, and work on real projects for our INCREDIBLE clients. We are looking for a Summer 2027 Intern to join our Influencer practice group!\n\nPlease note there are multiple openings for our summer internship program, if you are interested in INFLUENCER - please apply to this role!\n\nWhat you can expect as a M Booth Intern:\n\nYou will collaborate on team brainstorms, media and influencer outreach, and event coordination. This is a great opportunity for an aspiring entry-level candidate to grow with hands-on client work.\n\nWe also want our interns to work together. You will have the opportunity to collaborate on a summer internship project that you will present to the M Booth leadership team (and possibly a client!) at the end of the program!\n\nKey Responsibilities (this varies depending on what team you’re assigned to):\n\n• Build and maintain media monitoring and lists\n\n• Compose press materials\n\n• Work with external vendors\n\n• Conduct research online on client and competitors, market landscape, media landscape\n\n• Create and maintain online media and blogger lists, monitoring coverage\n\n• Community management and social listening\n\n• Influencer research\n\n• Competitor research\n\n• Social Media monitoring\n\n• Social copywriting\n\n• Infographics, design, illustrations\n\nOperational Details:\n\n• Duration: June 1st, 2026-August 6th, 2026\n\n• Hours: 40 hours/week\n\n• Compensation: $20/hour\n\n• Location: New York office only\n\nM Booth & Associates is an equal opportunity employer. All candidates will be considered for employment without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.",
+   "source": {
+    "key": "greenhouse:mbooth",
+    "jobId": "8987708002"
+   },
+   "key": "m-booth|summer 2027 intern influencer|Summer 2027",
+   "applyLinks": [
+    {
+     "label": "New York, NY",
+     "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987708002"
+    }
+   ],
+   "sources": [
+    {
+     "key": "greenhouse:mbooth",
+     "jobId": "8987708002"
+    }
+   ],
+   "firstSeenAt": "2026-12-19T13:38:51.837Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
+   "status": "active",
+   "closedAt": null
+  },
+  {
+   "id": "1j139ob",
+   "company": "M Booth",
+   "title": "Summer 2027 Intern, Digital",
+   "industries": [
+    "Agencies"
+   ],
+   "roles": [
+    "Social Media"
+   ],
+   "term": "Summer 2027",
+   "termInferred": false,
+   "locations": [
+    "New York, NY"
+   ],
+   "regions": [
+    "nyc"
+   ],
+   "workplace": "",
+   "postedAt": "2026-12-18T16:26:29.000Z",
+   "applyUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987702002",
+   "postingUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987702002",
+   "pay": "$20/hour",
+   "eligibility": [],
+   "employmentType": "",
+   "description": "Who We Are:\n\nAt M Booth, we produce award-winning, culturally-resonant, and buzz-worthy campaigns that move key audiences to action.\n\nWe are relentlessly passionate about our clients and their business, whether that means developing scrappy campaigns and content that breaks through, maximizing earned to reach key audiences, leading in digital innovation, or unleashing insights that unlock ideas that win in the marketplace. And we have a bold belief that our work can and should contribute to an equitable world.\n\nOur agency was born 40 years ago with entrepreneurial roots, a people-first culture, and a passion for creativity and innovation. As we look to the future we believe Only the Bold will make a lasting impact and change. From culture to creative, in today’s world BOLD moves everything we do.\n\nThis is an exciting opportunity to learn from industry leaders, experience *inspiring* agency life, and work on real projects for our INCREDIBLE clients. We are looking for a Summer 2027 Intern to join our Digital practice group!\n\nPlease note there are multiple openings for our summer internship program, if you are interested in DIGITAL - please apply to this role!\n\nWhat you can expect as a M Booth Intern:\n\nYou will collaborate on team brainstorms, media and influencer outreach, and event coordination. This is a great opportunity for an aspiring entry-level candidate to grow with hands-on client work.\n\nWe also want our interns to work together. You will have the opportunity to collaborate on a summer internship project that you will present to the M Booth leadership team (and possibly a client!) at the end of the program!\n\nKey Responsibilities (this varies depending on what team you’re assigned to):\n\n• Build and maintain media monitoring and lists\n\n• Compose press materials\n\n• Work with external vendors\n\n• Conduct research online on client and competitors, market landscape, media landscape\n\n• Create and maintain online media and blogger lists, monitoring coverage\n\n• Community management and social listening\n\n• Influencer research\n\n• Competitor research\n\n• Social Media monitoring\n\n• Social copywriting\n\n• Infographics, design, illustrations\n\nOperational Details:\n\n• Duration: June 1st, 2026-August 6th, 2026\n\n• Hours: 40 hours/week\n\n• Compensation: $20/hour\n\n• Location: New York office only\n\nM Booth & Associates is an equal opportunity employer. All candidates will be considered for employment without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.",
+   "source": {
+    "key": "greenhouse:mbooth",
+    "jobId": "8987702002"
+   },
+   "key": "m-booth|summer 2027 intern digital|Summer 2027",
+   "applyLinks": [
+    {
+     "label": "New York, NY",
+     "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987702002"
+    }
+   ],
+   "sources": [
+    {
+     "key": "greenhouse:mbooth",
+     "jobId": "8987702002"
+    }
+   ],
+   "firstSeenAt": "2026-12-19T13:38:51.837Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
+   "status": "active",
+   "closedAt": null
+  },
+  {
+   "id": "0m07apc",
+   "company": "M Booth",
+   "title": "Summer 2027 Intern, Corporate",
+   "industries": [
+    "Agencies"
+   ],
+   "roles": [
+    "Social Media"
+   ],
+   "term": "Summer 2027",
+   "termInferred": false,
+   "locations": [
+    "New York, NY"
+   ],
+   "regions": [
+    "nyc"
+   ],
+   "workplace": "",
+   "postedAt": "2026-12-18T16:26:23.000Z",
+   "applyUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987696002",
+   "postingUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987696002",
+   "pay": "$20/hour",
+   "eligibility": [],
+   "employmentType": "",
+   "description": "Who We Are:\n\nAt M Booth, we produce award-winning, culturally-resonant, and buzz-worthy campaigns that move key audiences to action.\n\nWe are relentlessly passionate about our clients and their business, whether that means developing scrappy campaigns and content that breaks through, maximizing earned to reach key audiences, leading in digital innovation, or unleashing insights that unlock ideas that win in the marketplace. And we have a bold belief that our work can and should contribute to an equitable world.\n\nOur agency was born 40 years ago with entrepreneurial roots, a people-first culture, and a passion for creativity and innovation. As we look to the future we believe Only the Bold will make a lasting impact and change. From culture to creative, in today’s world BOLD moves everything we do.\n\nThis is an exciting opportunity to learn from industry leaders, experience *inspiring* agency life, and work on real projects for our INCREDIBLE clients. We are looking for a Summer 2027 Intern to join our Corporate practice group!\n\nPlease note there are multiple openings for our summer internship program, if you are interested in CORPORATE - please apply to this role!\n\nWhat you can expect as a M Booth Intern:\n\nYou will collaborate on team brainstorms, media and influencer outreach, and event coordination. This is a great opportunity for an aspiring entry-level candidate to grow with hands-on client work.\n\nWe also want our interns to work together. You will have the opportunity to collaborate on a summer internship project that you will present to the M Booth leadership team (and possibly a client!) at the end of the program!\n\nKey Responsibilities (this varies depending on what team you’re assigned to):\n\n• Build and maintain media monitoring and lists\n\n• Compose press materials\n\n• Work with external vendors\n\n• Conduct research online on client and competitors, market landscape, media landscape\n\n• Create and maintain online media and blogger lists, monitoring coverage\n\n• Community management and social listening\n\n• Influencer research\n\n• Competitor research\n\n• Social Media monitoring\n\n• Social copywriting\n\n• Infographics, design, illustrations\n\nOperational Details:\n\n• Duration: June 1st, 2026-August 6th, 2026\n\n• Hours: 40 hours/week\n\n• Compensation: $20/hour\n\n• Location: New York office only\n\nM Booth & Associates is an equal opportunity employer. All candidates will be considered for employment without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.",
+   "source": {
+    "key": "greenhouse:mbooth",
+    "jobId": "8987696002"
+   },
+   "key": "m-booth|summer 2027 intern corporate|Summer 2027",
+   "applyLinks": [
+    {
+     "label": "New York, NY",
+     "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987696002"
+    }
+   ],
+   "sources": [
+    {
+     "key": "greenhouse:mbooth",
+     "jobId": "8987696002"
+    }
+   ],
+   "firstSeenAt": "2026-12-19T13:38:51.837Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
+   "status": "active",
+   "closedAt": null
+  },
+  {
+   "id": "1y8yfxt",
+   "company": "M Booth",
+   "title": "Summer 2027 Intern, Consumer",
+   "industries": [
+    "Agencies"
+   ],
+   "roles": [
+    "Social Media"
+   ],
+   "term": "Summer 2027",
+   "termInferred": false,
+   "locations": [
+    "New York, NY"
+   ],
+   "regions": [
+    "nyc"
+   ],
+   "workplace": "",
+   "postedAt": "2026-12-18T16:26:17.000Z",
+   "applyUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987690002",
+   "postingUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987690002",
+   "pay": "$20/hour",
+   "eligibility": [],
+   "employmentType": "",
+   "description": "Who We Are:\n\nAt M Booth, we produce award-winning, culturally-resonant, and buzz-worthy campaigns that move key audiences to action.\n\nWe are relentlessly passionate about our clients and their business, whether that means developing scrappy campaigns and content that breaks through, maximizing earned to reach key audiences, leading in digital innovation, or unleashing insights that unlock ideas that win in the marketplace. And we have a bold belief that our work can and should contribute to an equitable world.\n\nOur agency was born 40 years ago with entrepreneurial roots, a people-first culture, and a passion for creativity and innovation. As we look to the future we believe Only the Bold will make a lasting impact and change. From culture to creative, in today’s world BOLD moves everything we do.\n\nThis is an exciting opportunity to learn from industry leaders, experience *inspiring* agency life, and work on real projects for our INCREDIBLE clients. We are looking for a Summer 2027 Intern to join our Consumer practice group!\n\nPlease note there are multiple openings for our summer internship program, if you are interested in CONSUMER - Beauty, Fashion, Retail, CPG PR please apply to this role!\n\nWhat you can expect as a M Booth Intern:\n\nYou will collaborate on team brainstorms, media and influencer outreach, and event coordination. This is a great opportunity for an aspiring entry-level candidate to grow with hands-on client work.\n\nWe also want our interns to work together. You will have the opportunity to collaborate on a summer internship project that you will present to the M Booth leadership team (and possibly a client!) at the end of the program!\n\nKey Responsibilities (this varies depending on what team you’re assigned to):\n\n• Build and maintain media monitoring and lists\n\n• Compose press materials\n\n• Work with external vendors\n\n• Conduct research online on client and competitors, market landscape, media landscape\n\n• Create and maintain online media and blogger lists, monitoring coverage\n\n• Community management and social listening\n\n• Influencer research\n\n• Competitor research\n\n• Social Media monitoring\n\n• Social copywriting\n\n• Infographics, design, illustrations\n\n• Infographics, design, illustrations\n\nOperational Details:\n\n• Duration: June 1st, 2026-August 6th, 2026\n\n• Hours: 40 hours/week\n\n• Compensation: $20/hour\n\n• Location: New York office only\n\nM Booth & Associates is an equal opportunity employer. All candidates will be considered for employment without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.",
+   "source": {
+    "key": "greenhouse:mbooth",
+    "jobId": "8987690002"
+   },
+   "key": "m-booth|summer 2027 intern consumer|Summer 2027",
+   "applyLinks": [
+    {
+     "label": "New York, NY",
+     "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987690002"
+    }
+   ],
+   "sources": [
+    {
+     "key": "greenhouse:mbooth",
+     "jobId": "8987690002"
+    }
+   ],
+   "firstSeenAt": "2026-12-19T13:38:51.837Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
+   "status": "active",
+   "closedAt": null
+  },
+  {
+   "id": "1vj5gd6",
+   "company": "M Booth",
+   "title": "Summer 2027 Intern, Lifestyle (PR)",
+   "industries": [
+    "Agencies"
+   ],
+   "roles": [
+    "Marketing",
+    "Social Media"
+   ],
+   "term": "Summer 2027",
+   "termInferred": false,
+   "locations": [
+    "New York, NY"
+   ],
+   "regions": [
+    "nyc"
+   ],
+   "workplace": "",
+   "postedAt": "2026-12-18T16:26:07.000Z",
+   "applyUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987675002",
+   "postingUrl": "https://job-boards.greenhouse.io/mbooth/jobs/8987675002",
+   "pay": "$20/hour",
+   "eligibility": [],
+   "employmentType": "",
+   "description": "Who We Are:\n\nAt M Booth, we produce award-winning, culturally-resonant, and buzz-worthy campaigns that move key audiences to action.\n\nWe are relentlessly passionate about our clients and their business, whether that means developing scrappy campaigns and content that breaks through, maximizing earned to reach key audiences, leading in digital innovation, or unleashing insights that unlock ideas that win in the marketplace. And we have a bold belief that our work can and should contribute to an equitable world.\n\nOur agency was born 40 years ago with entrepreneurial roots, a people-first culture, and a passion for creativity and innovation. As we look to the future we believe Only the Bold will make a lasting impact and change. From culture to creative, in today’s world BOLD moves everything we do.\n\nThis is an exciting opportunity to learn from industry leaders, experience *inspiring* agency life, and work on real projects for our INCREDIBLE clients. We are looking for a Summer 2027 Intern to join our PR Lifestyle practice group!\n\nPlease note there are multiple openings for our summer internship program, if you are interested in LIFESTYLE, PR - please apply to this role!\n\nWhat you can expect as a M Booth Intern:\n\nYou will collaborate on team brainstorms, media and influencer outreach, and event coordination. This is a great opportunity for an aspiring entry-level candidate to grow with hands-on client work.\n\nWe also want our interns to work together. You will have the opportunity to collaborate on a summer internship project that you will present to the M Booth leadership team (and possibly a client!) at the end of the program!\n\nKey Responsibilities (this varies depending on what team you’re assigned to):\n\n• Build and maintain media monitoring and lists\n\n• Compose press materials\n\n• Work with external vendors\n\n• Conduct research online on client and competitors, market landscape, media landscape\n\n• Create and maintain online media and blogger lists, monitoring coverage\n\n• Community management and social listening\n\n• Influencer research\n\n• Competitor research\n\n• Social Media monitoring\n\n• Social copywriting\n\n• Infographics, design, illustrations\n\nOperational Details:\n\n• Duration: June 1st, 2026-August 6th, 2026\n\n• Hours: 40 hours/week\n\n• Compensation: $20/hour\n\n• Location: New York office only\n\nM Booth & Associates is an equal opportunity employer. All candidates will be considered for employment without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.",
+   "source": {
+    "key": "greenhouse:mbooth",
+    "jobId": "8987675002"
+   },
+   "key": "m-booth|summer 2027 intern lifestyle pr|Summer 2027",
+   "applyLinks": [
+    {
+     "label": "New York, NY",
+     "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987675002"
+    }
+   ],
+   "sources": [
+    {
+     "key": "greenhouse:mbooth",
+     "jobId": "8987675002"
+    }
+   ],
+   "firstSeenAt": "2026-12-19T13:38:51.837Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
+   "status": "active",
+   "closedAt": null
+  },
   {
    "id": "0bluzhx",
    "company": "Robinhood",
@@ -1559,7 +2042,7 @@
     }
    ],
    "firstSeenAt": "2026-12-02T14:03:31.569Z",
-   "lastSeenAt": "2026-12-18T13:51:49.452Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
    "status": "active",
    "closedAt": null
   },
@@ -1609,7 +2092,7 @@
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-18T13:51:49.452Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
    "status": "active",
    "closedAt": null
   },
@@ -2237,7 +2720,7 @@
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-18T13:51:49.452Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
    "status": "active",
    "closedAt": null
   },
@@ -2287,7 +2770,7 @@
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-18T13:51:49.452Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
    "status": "active",
    "closedAt": null
   },
@@ -2337,7 +2820,7 @@
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-18T13:51:49.452Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
    "status": "active",
    "closedAt": null
   },
@@ -2387,7 +2870,7 @@
     }
    ],
    "firstSeenAt": "2026-11-23T21:47:40.592Z",
-   "lastSeenAt": "2026-12-18T13:51:49.452Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
    "status": "active",
    "closedAt": null
   },
@@ -2487,7 +2970,7 @@
     }
    ],
    "firstSeenAt": "2026-11-23T21:49:21.544Z",
-   "lastSeenAt": "2026-12-18T13:51:49.452Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
    "status": "active",
    "closedAt": null
   },
@@ -2538,7 +3021,7 @@
     }
    ],
    "firstSeenAt": "2026-12-11T13:28:24.253Z",
-   "lastSeenAt": "2026-12-18T13:51:49.452Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
    "status": "active",
    "closedAt": null
   },
@@ -2555,51 +3038,51 @@
    "term": "Summer 2027",
    "termInferred": false,
    "locations": [
-    "New York, NY",
-    "Camden, NJ"
+    "Camden, NJ",
+    "New York, NY"
    ],
    "regions": [
-    "nyc",
-    "nj"
+    "nj",
+    "nyc"
    ],
    "workplace": "",
    "postedAt": "2026-09-01T15:35:44.000Z",
-   "applyUrl": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218443007",
-   "postingUrl": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218443007",
+   "applyUrl": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218450007",
+   "postingUrl": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218450007",
    "pay": null,
    "eligibility": [
     "Candidates must be a rising junior and/or senior in their respective major",
     "Candidates must be actively enrolled in college"
    ],
    "employmentType": "",
-   "description": "Foundation Risk Partners – This internship is located onsite in our New York, NY office.\n\nFoundation Risk Partners , one of the fastest-growing insurance brokerage and consulting firms in the United States, is excited to welcome applicants for its 2027 Summer Internship Program located in New York, NY.\n\nThe eight-week program , beginning in June 2027 , is designed to provide students with an introduction into the business insurance industry and help prepare them for a career post-graduation. Interns will participate and contribute both individually and as a part of a team working on project-based assignments that involve meaningful professional experiences with case studies through multiple departments of an insurance brokerage firm as well as collaborative sales projects and competitive presentations with other regional internship programs.\n\nThroughout the program, interns will gain hands-on experience and develop professional skills in key areas such as:\n\n• Employee Benefit Sales and Operations\n\n• Risk Management Services\n\n• Partnerships with Key Insurance Carrier and Wholesale Brokers\n\n• Commercial Property & Casualty Insurance Sales and Operations\n\nInterns will collaborate closely with Regional Division Leaders and be supported by dedicated mentors, engaging in structured training sessions and industry-specific projects. By the end of the program, participants will have a solid understanding of Foundation Risk Partners’ services, internal departments, specialty divisions, along with a broader perspective of the commercial insurance industry.\n\nEducation:\n\n• Candidates must be actively enrolled in college\n\n• Candidates must be a rising junior and/or senior in their respective major\n\n• Candidates interested in exploring a career in the insurance industry\n\nCompetencies & Attributes:\n\n• Communication, collaboration and leadership abilities\n\n• Initiative and motivation to succeed\n\n• Strong analytical and problem-solving skills\n\n• Involvement in school organizations and activities\n\n• Proficient in Microsoft Office products\n\nThis range represents the estimated low and high end of the salary range for this position. Actual salaries will vary and may be above or below the range based on factors including but not limited to performance, location, and experience. The range listed is just one component of FRP's total compensation package for employees.\n\nPay Transparency Range\n$16 — $17 USD\n\nDisclaimer:\n\nWhile this job description is intended to be an accurate reflection of the job requirements, management reserves the right to modify, add, or remove duties from particular jobs and to assign other duties as necessary.\n\nEqual Employment Opportunity (EEO):\n\nFRP provides equal employment opportunity to qualified persons regardless of race, color, sex, religion, national origin, age, sexual orientation, gender identity, disability, veteran status, or any other classifications protected by law.\n\nBenefits:\n\nFRP offers a comprehensive range of health-related benefit options including medical, vision, and dental. We offer a 401(k) with company match, company paid life insurance, STD, LTD and a generous PTO policy starting at 18 days per year plus 10 paid holidays & 2 floating holidays!",
+   "description": "Foundation Risk Partners – This internship is located onsite in our Camden, NJ office.\n\nFoundation Risk Partners , one of the fastest-growing insurance brokerage and consulting firms in the United States, is excited to welcome applicants for its 2027 Summer Internship Program located in Camden, NJ.\n\nThe eight-week program , beginning in June 2027 , is designed to provide students with an introduction into the business insurance industry and help prepare them for a career post-graduation. Interns will participate and contribute both individually and as a part of a team working on project-based assignments that involve meaningful professional experiences with case studies through multiple departments of an insurance brokerage firm as well as collaborative sales projects and competitive presentations with other regional internship programs.\n\nThroughout the program, interns will gain hands-on experience and develop professional skills in key areas such as:\n\n• Employee Benefit Sales and Operations\n\n• Risk Management Services\n\n• Partnerships with Key Insurance Carrier and Wholesale Brokers\n\n• Commercial Property & Casualty Insurance Sales and Operations\n\nInterns will collaborate closely with Regional Division Leaders and be supported by dedicated mentors, engaging in structured training sessions and industry-specific projects. By the end of the program, participants will have a solid understanding of Foundation Risk Partners’ services, internal departments, specialty divisions, along with a broader perspective of the commercial insurance industry.\n\nEducation:\n\n• Candidates must be actively enrolled in college\n\n• Candidates must be a rising junior and/or senior in their respective major\n\n• Candidates interested in exploring a career in the insurance industry\n\nCompetencies & Attributes:\n\n• Communication, collaboration and leadership abilities\n\n• Initiative and motivation to succeed\n\n• Strong analytical and problem-solving skills\n\n• Involvement in school organizations and activities\n\n• Proficient in Microsoft Office products\n\nThis range represents the estimated low and high end of the salary range for this position. Actual salaries will vary and may be above or below the range based on factors including but not limited to performance, location, and experience. The range listed is just one component of FRP's total compensation package for employees.\n\nPay Transparency Range\n$16 — $17 USD\n\nDisclaimer:\n\nWhile this job description is intended to be an accurate reflection of the job requirements, management reserves the right to modify, add, or remove duties from particular jobs and to assign other duties as necessary.\n\nEqual Employment Opportunity (EEO):\n\nFRP provides equal employment opportunity to qualified persons regardless of race, color, sex, religion, national origin, age, sexual orientation, gender identity, disability, veteran status, or any other classifications protected by law.\n\nBenefits:\n\nFRP offers a comprehensive range of health-related benefit options including medical, vision, and dental. We offer a 401(k) with company match, company paid life insurance, STD, LTD and a generous PTO policy starting at 18 days per year plus 10 paid holidays & 2 floating holidays!",
    "source": {
     "key": "greenhouse:foundationriskpartners",
-    "jobId": "5218443007"
+    "jobId": "5218450007"
    },
    "key": "foundation-risk-partners|summer 2027 internship|Summer 2027",
    "applyLinks": [
     {
-     "label": "New York, NY",
-     "url": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218443007"
-    },
-    {
      "label": "Camden, NJ",
      "url": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218450007"
+    },
+    {
+     "label": "New York, NY",
+     "url": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5218443007"
     }
    ],
    "sources": [
     {
      "key": "greenhouse:foundationriskpartners",
-     "jobId": "5218443007"
+     "jobId": "5218450007"
     },
     {
      "key": "greenhouse:foundationriskpartners",
-     "jobId": "5218450007"
+     "jobId": "5218443007"
     }
    ],
    "firstSeenAt": "2026-12-03T13:42:38.521Z",
-   "lastSeenAt": "2026-12-18T13:51:49.452Z",
+   "lastSeenAt": "2026-12-19T13:38:51.837Z",
    "status": "active",
    "closedAt": null
   },
