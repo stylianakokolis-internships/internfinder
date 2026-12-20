@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-19T13:38:51.837Z",
+ "startedAt": "2026-12-20T13:51:45.163Z",
  "employers": [
   {
    "employer": "Glossier",
@@ -47,11 +47,7 @@
    "ok": true,
    "jobsOnBoard": 75,
    "matched": [],
-   "skippedInternships": {
-    "outside allowed locations or unverifiable": [
-     "Ingeniero de Procesos Intern — [\"Spain\"]"
-    ]
-   }
+   "skippedInternships": {}
   },
   {
    "employer": "Bubble Skincare",
@@ -156,7 +152,7 @@
    "employer": "Mejuri",
    "key": "greenhouse:mejuri",
    "ok": true,
-   "jobsOnBoard": 134,
+   "jobsOnBoard": 133,
    "matched": [],
    "skippedInternships": {}
   },
@@ -288,7 +284,7 @@
    "employer": "Robinhood",
    "key": "greenhouse:robinhood",
    "ok": true,
-   "jobsOnBoard": 214,
+   "jobsOnBoard": 215,
    "matched": [
     "Crypto Partnership Intern (Summer 2027)",
     "Internal Communications Intern (Summer 2027)"
@@ -375,7 +371,7 @@
    "employer": "Affirm",
    "key": "greenhouse:affirm",
    "ok": true,
-   "jobsOnBoard": 219,
+   "jobsOnBoard": 218,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -550,7 +546,7 @@
    "employer": "Mercury",
    "key": "greenhouse:mercury",
    "ok": true,
-   "jobsOnBoard": 61,
+   "jobsOnBoard": 60,
    "matched": [],
    "skippedInternships": {}
   },
@@ -558,7 +554,7 @@
    "employer": "Payoneer",
    "key": "greenhouse:payoneer",
    "ok": true,
-   "jobsOnBoard": 97,
+   "jobsOnBoard": 96,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -813,7 +809,7 @@
    "employer": "DEPT",
    "key": "greenhouse:dept",
    "ok": true,
-   "jobsOnBoard": 228,
+   "jobsOnBoard": 229,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1299,7 +1295,7 @@
    "employer": "Roblox",
    "key": "greenhouse:roblox",
    "ok": true,
-   "jobsOnBoard": 258,
+   "jobsOnBoard": 257,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1510,7 +1506,7 @@
    "employer": "Fanatics Collectibles",
    "key": "greenhouse:fanaticscollectibles",
    "ok": true,
-   "jobsOnBoard": 200,
+   "jobsOnBoard": 198,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1670,7 +1666,7 @@
    "employer": "Attentive",
    "key": "greenhouse:attentive",
    "ok": true,
-   "jobsOnBoard": 35,
+   "jobsOnBoard": 34,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1813,7 +1809,7 @@
    "employer": "Airbnb",
    "key": "greenhouse:airbnb",
    "ok": true,
-   "jobsOnBoard": 189,
+   "jobsOnBoard": 190,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1861,7 +1857,7 @@
    "employer": "Flatiron Health",
    "key": "greenhouse:flatironhealth",
    "ok": true,
-   "jobsOnBoard": 34,
+   "jobsOnBoard": 38,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1869,7 +1865,7 @@
    "employer": "HelloFresh",
    "key": "greenhouse:hellofresh",
    "ok": true,
-   "jobsOnBoard": 342,
+   "jobsOnBoard": 340,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1892,7 +1888,7 @@
    "employer": "Olipop",
    "key": "greenhouse:olipop",
    "ok": true,
-   "jobsOnBoard": 30,
+   "jobsOnBoard": 29,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1930,7 +1926,7 @@
    "employer": "Equinox",
    "key": "smartrecruiters:Equinox",
    "ok": true,
-   "jobsOnBoard": 782,
+   "jobsOnBoard": 781,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1950,7 +1946,7 @@
    "employer": "Away",
    "key": "ashby:away",
    "ok": true,
-   "jobsOnBoard": 13,
+   "jobsOnBoard": 14,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1966,7 +1962,7 @@
    "employer": "Notion",
    "key": "ashby:notion",
    "ok": true,
-   "jobsOnBoard": 173,
+   "jobsOnBoard": 172,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -2049,7 +2045,7 @@
    "employer": "DoorDash",
    "key": "greenhouse:doordashusa",
    "ok": true,
-   "jobsOnBoard": 389,
+   "jobsOnBoard": 388,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -2078,5 +2074,5 @@
    "skippedInternships": {}
   }
  ],
- "finishedAt": "2026-12-19T13:38:59.297Z"
+ "finishedAt": "2026-12-20T13:51:52.755Z"
 }
