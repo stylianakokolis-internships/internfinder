@@ -1,11 +1,11 @@
 {
- "startedAt": "2026-12-24T13:57:58.019Z",
+ "startedAt": "2026-12-25T13:52:12.784Z",
  "employers": [
   {
    "employer": "Glossier",
    "key": "greenhouse:glossier",
    "ok": true,
-   "jobsOnBoard": 9,
+   "jobsOnBoard": 10,
    "matched": [],
    "skippedInternships": {}
   },
@@ -13,7 +13,7 @@
    "employer": "Sol de Janeiro",
    "key": "greenhouse:soldejaneiro",
    "ok": true,
-   "jobsOnBoard": 19,
+   "jobsOnBoard": 20,
    "matched": [],
    "skippedInternships": {}
   },
@@ -111,7 +111,7 @@
    "employer": "Everlane",
    "key": "greenhouse:everlane",
    "ok": true,
-   "jobsOnBoard": 25,
+   "jobsOnBoard": 24,
    "matched": [],
    "skippedInternships": {}
   },
@@ -127,7 +127,7 @@
    "employer": "Veronica Beard",
    "key": "greenhouse:veronicabeard",
    "ok": true,
-   "jobsOnBoard": 73,
+   "jobsOnBoard": 72,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -147,7 +147,7 @@
    "employer": "Cuyana",
    "key": "greenhouse:cuyana",
    "ok": true,
-   "jobsOnBoard": 0,
+   "jobsOnBoard": 1,
    "matched": [],
    "skippedInternships": {}
   },
@@ -239,7 +239,7 @@
    "employer": "FARFETCH",
    "key": "lever:farfetch",
    "ok": true,
-   "jobsOnBoard": 47,
+   "jobsOnBoard": 51,
    "matched": [],
    "skippedInternships": {}
   },
@@ -327,7 +327,7 @@
    "employer": "Stripe",
    "key": "greenhouse:stripe",
    "ok": true,
-   "jobsOnBoard": 723,
+   "jobsOnBoard": 721,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -336,11 +336,11 @@
      "High School Internship, Software Engineering (Summer 2027) — [\"Seattle, San Francisco\"]",
      "Product Design Intern — [\"Toronto\"]",
      "Product Design Intern — [\"San Francisco, Seattle, New York City\"]",
-     "Software Engineer, Intern — [\"London\"]",
      "Software Engineer, Intern — [\"Singapore\"]",
+     "Software Engineer, Intern — [\"London\"]",
      "Software Engineer, Intern — [\"Bucharest\"]",
-     "Software Engineer, Intern (Summer) — [\"San Francisco, Seattle, New York City\"]",
      "Software Engineer, Intern (Summer) — [\"Toronto\"]",
+     "Software Engineer, Intern (Summer) — [\"San Francisco, Seattle, New York City\"]",
      "Software Engineer, Intern (Summer or Winter) — [\"Dublin\"]"
     ],
     "graduate students only": [
@@ -355,7 +355,7 @@
    "employer": "Brex",
    "key": "greenhouse:brex",
    "ok": true,
-   "jobsOnBoard": 278,
+   "jobsOnBoard": 283,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -368,7 +368,7 @@
    "employer": "Affirm",
    "key": "greenhouse:affirm",
    "ok": true,
-   "jobsOnBoard": 203,
+   "jobsOnBoard": 202,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -397,7 +397,7 @@
    "employer": "Betterment",
    "key": "greenhouse:betterment",
    "ok": true,
-   "jobsOnBoard": 15,
+   "jobsOnBoard": 14,
    "matched": [],
    "skippedInternships": {}
   },
@@ -405,7 +405,7 @@
    "employer": "Point72",
    "key": "greenhouse:point72",
    "ok": true,
-   "jobsOnBoard": 197,
+   "jobsOnBoard": 202,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -416,6 +416,9 @@
      "Corporate Access Intern — [\"Hong Kong\"]",
      "Long/Short Equity Support Research Intern, Hong Kong — [\"Hong Kong\"]",
      "Macro Data Analyst Internship — [\"London, UK\"]",
+     "Quantitative Researcher Intern — [\"London, Paris, Hong Kong\"]",
+     "Quantitative Researcher Intern — [\"Singapore\"]",
+     "Quantitative Researcher Intern — [\"Singapore\"]",
      "Quantitative Researcher - Intern — [\"London, Paris, Hong Kong, Tokyo\"]"
     ],
     "graduate students only": [
@@ -488,7 +491,7 @@
    "employer": "Galaxy",
    "key": "greenhouse:galaxydigitalservices",
    "ok": true,
-   "jobsOnBoard": 60,
+   "jobsOnBoard": 59,
    "matched": [
     "2027 Sales and Trading Internships - NYC"
    ],
@@ -502,7 +505,6 @@
      "2027 Digital Infrastructure Intern - NYC — [\"New York\"]",
      "2027 Finance (Internal Audit) Intern - NYC — [\"New York\"]",
      "2027 Research Intern - NYC — [\"New York\"]",
-     "2027 Risk Intern - NYC — [\"New York\"]",
      "2027 Ventures Intern - NYC — [\"New York\"]"
     ]
    }
@@ -551,7 +553,7 @@
    "employer": "Payoneer",
    "key": "greenhouse:payoneer",
    "ok": true,
-   "jobsOnBoard": 106,
+   "jobsOnBoard": 107,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -563,7 +565,7 @@
    "employer": "AQR Capital Management",
    "key": "greenhouse:aqr",
    "ok": true,
-   "jobsOnBoard": 43,
+   "jobsOnBoard": 42,
    "matched": [],
    "skippedInternships": {}
   },
@@ -587,7 +589,7 @@
    "employer": "Carta",
    "key": "greenhouse:carta",
    "ok": true,
-   "jobsOnBoard": 61,
+   "jobsOnBoard": 60,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -640,7 +642,7 @@
    "employer": "Paxos",
    "key": "ashby:paxos",
    "ok": true,
-   "jobsOnBoard": 25,
+   "jobsOnBoard": 23,
    "matched": [],
    "skippedInternships": {}
   },
@@ -688,7 +690,7 @@
    "employer": "General Atlantic",
    "key": "greenhouse:generalatlantic",
    "ok": true,
-   "jobsOnBoard": 12,
+   "jobsOnBoard": 13,
    "matched": [],
    "skippedInternships": {}
   },
@@ -789,7 +791,7 @@
    "employer": "R/GA",
    "key": "greenhouse:rga",
    "ok": true,
-   "jobsOnBoard": 14,
+   "jobsOnBoard": 15,
    "matched": [],
    "skippedInternships": {}
   },
@@ -805,11 +807,10 @@
    "employer": "DEPT",
    "key": "greenhouse:dept",
    "ok": true,
-   "jobsOnBoard": 232,
+   "jobsOnBoard": 229,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
-     "Intern Backend Developer — [\"Amsterdam, Rotterdam\"]",
      "Intern Research & Digital Strategy — [\"Amsterdam, Rotterdam\"]"
     ]
    }
@@ -1191,7 +1192,7 @@
    "employer": "Insider",
    "key": "greenhouse:insider",
    "ok": true,
-   "jobsOnBoard": 4,
+   "jobsOnBoard": 5,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1199,7 +1200,7 @@
    "employer": "Hearst",
    "key": "greenhouse:hearst",
    "ok": true,
-   "jobsOnBoard": 408,
+   "jobsOnBoard": 406,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1283,7 +1284,7 @@
    "employer": "Roblox",
    "key": "greenhouse:roblox",
    "ok": true,
-   "jobsOnBoard": 256,
+   "jobsOnBoard": 255,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1601,7 +1602,7 @@
    "employer": "MongoDB",
    "key": "greenhouse:mongodb",
    "ok": true,
-   "jobsOnBoard": 444,
+   "jobsOnBoard": 441,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1625,7 +1626,7 @@
    "employer": "Datadog",
    "key": "greenhouse:datadog",
    "ok": true,
-   "jobsOnBoard": 378,
+   "jobsOnBoard": 375,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -1633,8 +1634,8 @@
      "Research Science Intern (PhD) — [\"New York, New York, USA; Pittsburgh, Pennsylvania, USA\"]"
     ],
     "outside allowed locations or unverifiable": [
-     "Software Engineering Intern — [\"Madrid, Spain\"]",
-     "Software Engineering Intern — [\"Paris, France\"]"
+     "Software Engineering Intern — [\"Paris, France\"]",
+     "Software Engineering Intern — [\"Madrid, Spain\"]"
     ]
    }
   },
@@ -1698,7 +1699,7 @@
    "employer": "Pinterest",
    "key": "greenhouse:pinterest",
    "ok": true,
-   "jobsOnBoard": 130,
+   "jobsOnBoard": 137,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1781,7 +1782,7 @@
    "employer": "Later",
    "key": "greenhouse:later",
    "ok": true,
-   "jobsOnBoard": 25,
+   "jobsOnBoard": 26,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1825,7 +1826,7 @@
    "employer": "Zocdoc",
    "key": "greenhouse:zocdoc",
    "ok": true,
-   "jobsOnBoard": 62,
+   "jobsOnBoard": 63,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1833,7 +1834,7 @@
    "employer": "Oscar Health",
    "key": "greenhouse:oscar",
    "ok": true,
-   "jobsOnBoard": 161,
+   "jobsOnBoard": 160,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -1921,7 +1922,7 @@
    "employer": "Equinox",
    "key": "smartrecruiters:Equinox",
    "ok": true,
-   "jobsOnBoard": 777,
+   "jobsOnBoard": 775,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -2040,7 +2041,7 @@
    "employer": "DoorDash",
    "key": "greenhouse:doordashusa",
    "ok": true,
-   "jobsOnBoard": 394,
+   "jobsOnBoard": 395,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -2069,5 +2070,5 @@
    "skippedInternships": {}
   }
  ],
- "finishedAt": "2026-12-24T13:58:30.707Z"
+ "finishedAt": "2026-12-25T13:52:20.411Z"
 }
