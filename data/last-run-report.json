@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-25T13:52:12.784Z",
+ "startedAt": "2026-12-26T17:33:25.826Z",
  "employers": [
   {
    "employer": "Glossier",
@@ -103,7 +103,7 @@
    "employer": "Reformation",
    "key": "greenhouse:reformation",
    "ok": true,
-   "jobsOnBoard": 137,
+   "jobsOnBoard": 136,
    "matched": [],
    "skippedInternships": {}
   },
@@ -287,7 +287,7 @@
    "employer": "Robinhood",
    "key": "greenhouse:robinhood",
    "ok": true,
-   "jobsOnBoard": 218,
+   "jobsOnBoard": 217,
    "matched": [
     "Crypto Partnership Intern (Summer 2027)",
     "Internal Communications Intern (Summer 2027)"
@@ -334,18 +334,18 @@
      "Finance & Strategy Intern — [\"San Francisco, New York\"]",
      "Financial Data Analyst Intern, Technical Operations — [\"Singapore\"]",
      "High School Internship, Software Engineering (Summer 2027) — [\"Seattle, San Francisco\"]",
-     "Product Design Intern — [\"Toronto\"]",
      "Product Design Intern — [\"San Francisco, Seattle, New York City\"]",
+     "Product Design Intern — [\"Toronto\"]",
      "Software Engineer, Intern — [\"Singapore\"]",
      "Software Engineer, Intern — [\"London\"]",
      "Software Engineer, Intern — [\"Bucharest\"]",
-     "Software Engineer, Intern (Summer) — [\"Toronto\"]",
      "Software Engineer, Intern (Summer) — [\"San Francisco, Seattle, New York City\"]",
+     "Software Engineer, Intern (Summer) — [\"Toronto\"]",
      "Software Engineer, Intern (Summer or Winter) — [\"Dublin\"]"
     ],
     "graduate students only": [
-     "Master's Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]",
      "Master's Machine Learning Engineer, Intern — [\"Toronto\"]",
+     "Master's Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]",
      "PhD Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]",
      "PhD Machine Learning Engineer, Intern — [\"Toronto\"]"
     ]
@@ -416,9 +416,9 @@
      "Corporate Access Intern — [\"Hong Kong\"]",
      "Long/Short Equity Support Research Intern, Hong Kong — [\"Hong Kong\"]",
      "Macro Data Analyst Internship — [\"London, UK\"]",
+     "Quantitative Researcher Intern — [\"Singapore\"]",
+     "Quantitative Researcher Intern — [\"Singapore\"]",
      "Quantitative Researcher Intern — [\"London, Paris, Hong Kong\"]",
-     "Quantitative Researcher Intern — [\"Singapore\"]",
-     "Quantitative Researcher Intern — [\"Singapore\"]",
      "Quantitative Researcher - Intern — [\"London, Paris, Hong Kong, Tokyo\"]"
     ],
     "graduate students only": [
@@ -464,17 +464,17 @@
      "2027 Cybersecurity Operations Intern — [\"New York, New York, United States\"]"
     ],
     "outside allowed locations or unverifiable": [
-     "2027 Core Operations Intern — [\"Miami, Florida, United States\"]",
      "2027 Core Operations Intern — [\"Singapore, Central, Singapore\"]",
+     "2027 Core Operations Intern — [\"Miami, Florida, United States\"]",
      "2027 Enterprise Data Intern — [\"Singapore, Central, Singapore\"]",
      "2027 Equity Middle Office Intern — [\"Hong Kong, Hong Kong\"]",
      "2027 Equity Middle Office Operations Intern — [\"Greenwich, Connecticut, United States\"]",
      "2027 LATAM Investment Analyst Intern — [\"São Paulo, Brazil\"]",
      "2027 Quantitative C++ Developer Intern — [\"Hong Kong, Hong Kong\"]",
      "2027 Quantitative Research Intern — [\"Greenwich, Connecticut, United States\"]",
-     "2027 Software Engineering Intern — [\"Singapore, Central, Singapore\"]",
      "2027 Software Engineering Intern — [\"Greenwich, Connecticut, United States\"]",
      "2027 Software Engineering Intern — [\"Hong Kong, Hong Kong\"]",
+     "2027 Software Engineering Intern — [\"Singapore, Central, Singapore\"]",
      "2027 Systematic COO Intern — [\"Hong Kong, Hong Kong\"]"
     ]
    }
@@ -1101,7 +1101,7 @@
    "employer": "NBCUniversal",
    "key": "smartrecruiters:NBCUniversal3",
    "ok": true,
-   "jobsOnBoard": 422,
+   "jobsOnBoard": 421,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1265,8 +1265,8 @@
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
-     "AI Engineering Internship Program (Summer 2027) — [\"Cambridge, United Kingdom\"]",
      "AI Engineering Internship Program (Summer 2027) — [\"Manchester, United Kingdom\"]",
+     "AI Engineering Internship Program (Summer 2027) — [\"Cambridge, United Kingdom\"]",
      "Software Engineering Internship Program (Summer 2027) — [\"Manchester, United Kingdom\"]",
      "Software Engineering Internship Program (Summer 2027) — [\"Cambridge, United Kingdom\"]"
     ]
@@ -1284,7 +1284,7 @@
    "employer": "Roblox",
    "key": "greenhouse:roblox",
    "ok": true,
-   "jobsOnBoard": 255,
+   "jobsOnBoard": 254,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1307,9 +1307,9 @@
     "outside allowed locations or unverifiable": [
      "AI Programmer Intern — [\"Cary,North Carolina,United States\"]",
      "Level Design Intern — [\"Cary,North Carolina,United States\"]",
+     "Machine Learning Intern — [\"London,England,United Kingdom\"]",
      "Machine Learning Intern — [\"BLANK,BLANK,Multiple Locations\"]",
-     "Machine Learning Intern — [\"Montreal,Quebec,Canada\"]",
-     "Machine Learning Intern — [\"London,England,United Kingdom\"]"
+     "Machine Learning Intern — [\"Montreal,Quebec,Canada\"]"
     ],
     "graduate students only": [
      "Player Marketing Intern (MBA) — [\"Cary,North Carolina,United States\"]"
@@ -1495,7 +1495,7 @@
    "employer": "Fanatics Collectibles",
    "key": "greenhouse:fanaticscollectibles",
    "ok": true,
-   "jobsOnBoard": 182,
+   "jobsOnBoard": 181,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1643,7 +1643,7 @@
    "employer": "Braze",
    "key": "greenhouse:braze",
    "ok": true,
-   "jobsOnBoard": 387,
+   "jobsOnBoard": 386,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1667,7 +1667,7 @@
    "employer": "Klaviyo",
    "key": "greenhouse:klaviyo",
    "ok": true,
-   "jobsOnBoard": 114,
+   "jobsOnBoard": 113,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1699,7 +1699,7 @@
    "employer": "Pinterest",
    "key": "greenhouse:pinterest",
    "ok": true,
-   "jobsOnBoard": 137,
+   "jobsOnBoard": 135,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -2070,5 +2070,5 @@
    "skippedInternships": {}
   }
  ],
- "finishedAt": "2026-12-25T13:52:20.411Z"
+ "finishedAt": "2026-12-26T17:33:32.857Z"
 }
