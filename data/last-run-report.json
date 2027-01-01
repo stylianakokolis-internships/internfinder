@@ -1,11 +1,11 @@
 {
- "startedAt": "2026-12-31T19:42:05.060Z",
+ "startedAt": "2027-01-01T19:39:36.053Z",
  "employers": [
   {
    "employer": "Glossier",
    "key": "greenhouse:glossier",
    "ok": true,
-   "jobsOnBoard": 11,
+   "jobsOnBoard": 10,
    "matched": [],
    "skippedInternships": {}
   },
@@ -187,7 +187,7 @@
    "employer": "Alo Yoga",
    "key": "greenhouse:aloyoga",
    "ok": true,
-   "jobsOnBoard": 429,
+   "jobsOnBoard": 431,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -271,7 +271,7 @@
    "employer": "Brilliant Earth",
    "key": "greenhouse:brilliantearth",
    "ok": true,
-   "jobsOnBoard": 83,
+   "jobsOnBoard": 82,
    "matched": [],
    "skippedInternships": {}
   },
@@ -287,38 +287,21 @@
    "employer": "Robinhood",
    "key": "greenhouse:robinhood",
    "ok": true,
-   "jobsOnBoard": 215,
+   "jobsOnBoard": 201,
    "matched": [
-    "Crypto Partnership Intern (Summer 2027)",
-    "Internal Communications Intern (Summer 2027)"
+    "Crypto Partnership Intern (Summer 2027)"
    ],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
-     "Capital Markets Intern (Summer 2027) — [\"New York, NY\"]",
      "Corporate Finance Intern (Summer 2027) — [\"New York, NY\"]",
-     "Crypto Compliance Intern (Summer 2027) — [\"New York, NY\"]",
      "External Affairs Intern (Summer 2027) — [\"New York, NY; Washington, DC\"]",
-     "Financial Analyst Intern (Summer 2027) — [\"New York, NY\"]",
      "Investor Relations Intern (Summer 2027) — [\"New York, NY\"]",
-     "Product Design Intern (Summer 2027) — [\"New York, NY\"]",
      "Product Regulatory and Privacy Intern (Summer 2027) — [\"New York, NY; Washington, DC\"]"
     ],
     "graduate students only": [
-     "Corporate and Commercial Legal Intern (Summer 2027) — [\"Washington, DC\"]",
-     "Corporate Systems Intern (Summer 2027) — [\"Menlo Park, CA\"]",
-     "Corporate Treasury Operations Intern (Summer 2027) — [\"New York, NY; Washington, DC\"]",
-     "Crypto Legal Intern (Summer 2027) — [\"Washington, DC\"]",
      "Enterprise Risk Management Intern (Summer 2027) — [\"Washington, DC\"]",
-     "Enterprise Security Intern (Summer 2027) — [\"Menlo Park, CA\"]",
      "Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027) — [\"Menlo Park, CA\"]",
      "People Partner Intern (Summer 2027) — [\"New York, NY\"]"
-    ],
-    "outside allowed locations or unverifiable": [
-     "Financial Reporting Intern (Summer 2027) — [\"Menlo Park, CA\"]",
-     "Government Affairs Intern (Summer 2027) — [\"Washington, DC\"]",
-     "Internal Audit Intern (Summer 2027) — [\"Chicago, IL; Menlo Park, CA\"]",
-     "Security Risk Management Intern (Summer 2027) — [\"Menlo Park, CA\"]",
-     "Software Engineering Intern, iOS (Summer 2027) — [\"Menlo Park, CA\"]"
     ]
    }
   },
@@ -345,8 +328,8 @@
     "graduate students only": [
      "Master's Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]",
      "Master's Machine Learning Engineer, Intern — [\"Toronto\"]",
-     "PhD Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]",
-     "PhD Machine Learning Engineer, Intern — [\"Toronto\"]"
+     "PhD Machine Learning Engineer, Intern — [\"Toronto\"]",
+     "PhD Machine Learning Engineer, Intern — [\"San Francisco, New York City, Seattle\"]"
     ]
    }
   },
@@ -470,8 +453,8 @@
      "2027 LATAM Investment Analyst Intern — [\"São Paulo, Brazil\"]",
      "2027 Quantitative C++ Developer Intern — [\"Hong Kong, Hong Kong\"]",
      "2027 Quantitative Research Intern — [\"Greenwich, Connecticut, United States\"]",
-     "2027 Software Engineering Intern — [\"Singapore, Central, Singapore\"]",
      "2027 Software Engineering Intern — [\"Greenwich, Connecticut, United States\"]",
+     "2027 Software Engineering Intern — [\"Singapore, Central, Singapore\"]",
      "2027 Software Engineering Intern — [\"Hong Kong, Hong Kong\"]",
      "2027 Systematic COO Intern — [\"Hong Kong, Hong Kong\"]"
     ]
@@ -751,8 +734,8 @@
    ],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
-     "FRP Internship - Summer 2027 — [\"Ormond Beach, Florida, United States\"]",
      "FRP Internship - Summer 2027 — [\"Sunrise, Florida, United States\"]",
+     "FRP Internship - Summer 2027 — [\"Ormond Beach, Florida, United States\"]",
      "FRP Summer 2027 Intern — [\"Orange, California, United States\"]",
      "Summer 2027 Internship — [\"Louisville, Kentucky, United States\"]"
     ]
@@ -881,8 +864,8 @@
      "Design Intern — [\"Shanghai\"]",
      "Springboard Internship - Architecture — [\"Mumbai\"]",
      "Springboard Internship - Client Services — [\"Delhi\"]",
-     "Springboard Internship - Creative 2D — [\"Delhi\"]",
      "Springboard Internship - Creative 2D — [\"Mumbai\"]",
+     "Springboard Internship - Creative 2D — [\"Delhi\"]",
      "Springboard Internship - Strategy — [\"Mumbai\"]",
      "Strategy Intern — [\"Shanghai\"]"
     ]
@@ -1042,7 +1025,7 @@
    "employer": "Orchestra",
    "key": "greenhouse:orchestra",
    "ok": true,
-   "jobsOnBoard": 45,
+   "jobsOnBoard": 44,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1095,7 +1078,7 @@
    "employer": "NBCUniversal",
    "key": "smartrecruiters:NBCUniversal3",
    "ok": true,
-   "jobsOnBoard": 422,
+   "jobsOnBoard": 421,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1150,7 +1133,7 @@
    "employer": "The New York Times",
    "key": "greenhouse:thenewyorktimes",
    "ok": true,
-   "jobsOnBoard": 122,
+   "jobsOnBoard": 121,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -1195,7 +1178,7 @@
    "employer": "Hearst",
    "key": "greenhouse:hearst",
    "ok": true,
-   "jobsOnBoard": 399,
+   "jobsOnBoard": 397,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1254,14 +1237,14 @@
    "employer": "Roku",
    "key": "greenhouse:roku",
    "ok": true,
-   "jobsOnBoard": 88,
+   "jobsOnBoard": 89,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
      "AI Engineering Internship Program (Summer 2027) — [\"Cambridge, United Kingdom\"]",
      "AI Engineering Internship Program (Summer 2027) — [\"Manchester, United Kingdom\"]",
-     "Software Engineering Internship Program (Summer 2027) — [\"Manchester, United Kingdom\"]",
-     "Software Engineering Internship Program (Summer 2027) — [\"Cambridge, United Kingdom\"]"
+     "Software Engineering Internship Program (Summer 2027) — [\"Cambridge, United Kingdom\"]",
+     "Software Engineering Internship Program (Summer 2027) — [\"Manchester, United Kingdom\"]"
     ]
    }
   },
@@ -1277,7 +1260,7 @@
    "employer": "Roblox",
    "key": "greenhouse:roblox",
    "ok": true,
-   "jobsOnBoard": 251,
+   "jobsOnBoard": 250,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1300,9 +1283,9 @@
     "outside allowed locations or unverifiable": [
      "AI Programmer Intern — [\"Cary,North Carolina,United States\"]",
      "Level Design Intern — [\"Cary,North Carolina,United States\"]",
-     "Machine Learning Intern — [\"London,England,United Kingdom\"]",
      "Machine Learning Intern — [\"BLANK,BLANK,Multiple Locations\"]",
-     "Machine Learning Intern — [\"Montreal,Quebec,Canada\"]"
+     "Machine Learning Intern — [\"Montreal,Quebec,Canada\"]",
+     "Machine Learning Intern — [\"London,England,United Kingdom\"]"
     ],
     "graduate students only": [
      "Player Marketing Intern (MBA) — [\"Cary,North Carolina,United States\"]"
@@ -1373,7 +1356,7 @@
    "employer": "Philadelphia Eagles",
    "key": "greenhouse:philadelphiaeagles",
    "ok": true,
-   "jobsOnBoard": 1,
+   "jobsOnBoard": 0,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1585,17 +1568,15 @@
    "employer": "Sotheby's",
    "key": "greenhouse:sothebys",
    "ok": true,
-   "jobsOnBoard": 60,
-   "matched": [
-    "2027 Summer Intern Program (New York)"
-   ],
+   "jobsOnBoard": 59,
+   "matched": [],
    "skippedInternships": {}
   },
   {
    "employer": "MongoDB",
    "key": "greenhouse:mongodb",
    "ok": true,
-   "jobsOnBoard": 431,
+   "jobsOnBoard": 426,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1622,8 +1603,8 @@
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
-     "Research Science Intern (PhD) — [\"New York, New York, USA\"]",
-     "Research Science Intern (PhD) — [\"New York, New York, USA; Pittsburgh, Pennsylvania, USA\"]"
+     "Research Science Intern (PhD) — [\"New York, New York, USA; Pittsburgh, Pennsylvania, USA\"]",
+     "Research Science Intern (PhD) — [\"New York, New York, USA\"]"
     ],
     "outside allowed locations or unverifiable": [
      "Software Engineering Intern — [\"Madrid, Spain\"]",
@@ -1662,7 +1643,7 @@
    "employer": "Klaviyo",
    "key": "greenhouse:klaviyo",
    "ok": true,
-   "jobsOnBoard": 112,
+   "jobsOnBoard": 111,
    "matched": [],
    "skippedInternships": {}
   },
@@ -1694,7 +1675,7 @@
    "employer": "Pinterest",
    "key": "greenhouse:pinterest",
    "ok": true,
-   "jobsOnBoard": 135,
+   "jobsOnBoard": 136,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -1829,7 +1810,7 @@
    "employer": "Oscar Health",
    "key": "greenhouse:oscar",
    "ok": true,
-   "jobsOnBoard": 168,
+   "jobsOnBoard": 166,
    "matched": [],
    "skippedInternships": {
     "graduate students only": [
@@ -1918,7 +1899,7 @@
    "employer": "Equinox",
    "key": "smartrecruiters:Equinox",
    "ok": true,
-   "jobsOnBoard": 786,
+   "jobsOnBoard": 785,
    "matched": [],
    "skippedInternships": {
     "not a marketing / social / brand / sales role": [
@@ -2037,7 +2018,7 @@
    "employer": "DoorDash",
    "key": "greenhouse:doordashusa",
    "ok": true,
-   "jobsOnBoard": 393,
+   "jobsOnBoard": 394,
    "matched": [],
    "skippedInternships": {
     "outside allowed locations or unverifiable": [
@@ -2066,5 +2047,5 @@
    "skippedInternships": {}
   }
  ],
- "finishedAt": "2026-12-31T19:42:22.835Z"
+ "finishedAt": "2027-01-01T19:39:42.663Z"
 }
